@@ -1,0 +1,34 @@
+# Render Blueprint: one free web service built from the Dockerfile.
+services:
+  - type: web
+    name: studyflow
+    runtime: docker
+    plan: free
+    healthCheckPath: /manifest.json
+    autoDeploy: true
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: LITESTREAM_BUCKET
+        sync: false
+      - key: LITESTREAM_ENDPOINT
+        sync: false
+      - key: LITESTREAM_ACCESS_KEY_ID
+        sync: false
+      - key: LITESTREAM_SECRET_ACCESS_KEY
+        sync: false
+      # Live Google Sheet (see google_sheet/SETUP.md)
+      - key: STUDYFLOW_SHEET_URL
+        sync: false
+      - key: STUDYFLOW_SHEET_SECRET
+        sync: false
+      - key: DAILY_AI_LIMIT
+        value: "40"
+      # Default AI model for students who haven't picked one (each student's choice only changes their own).
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash
+      # How many AI requests a day may use the shared key in total; after that students add their own free key.
+      - key: SERVER_AI_DAILY_LIMIT
+        value: "400"
+      - key: TZ
+        value: Asia/Kolkata

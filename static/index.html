@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#07080d">
+    <link rel="manifest" href="manifest.json">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="StudyFlow">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" integrity="sha384-9nhczxUqK87bcKHh20fSQcTGD4qq5GhayNYSYWqwBkINBhOfQLg/P5HG5lF1urn4" crossorigin="anonymous"></script>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha384-Yv5O+t3uE3hunW8uyrbpPW3iw6/5/Y7HitWJBLgqfMoA36NogMmy+8wWZMpn3HWc" crossorigin="anonymous"></script>
+    
+    <!-- MATHJAX INTEGRATION FOR PERFECT MATH SYMBOLS -->
+    <script>
+        MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['$$', '$$'], ['\\[', '\\]']]
+          },
+          svg: {
+            fontCache: 'local'  // each formula carries its own glyphs, so the PDF copy (html2canvas) draws them
+          },
+          startup: {
+            ready() {
+              MathJax.startup.defaultReady();
+              // A bare rupee sign inside a formula breaks MathJax ("Math input error"): show it as text instead.
+              MathJax.startup.document.inputJax.forEach(jax => {
+                if (jax.name === 'TeX') jax.preFilters.add(({ math }) => {
+                  math.math = math.math.replace(/(\\text\{[^{}]*\})|₹/g, (m, t) => t || '\\text{₹}');
+                });
+              });
+            }
+          }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-svg.js" integrity="sha384-msWocAZtTDh+149KSxjbRTGVfGbDjiff/j0JX1iu/A/GxxTWSu6ozNemlfkag/8d" crossorigin="anonymous"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: { colors: { background: '#07080d', surface: '#0f1118', surfaceHighlight: '#161a24', border: '#252a36', accent: '#4f7cff' },
+                    fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] } }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css?v=20261207m">
+    <link rel="stylesheet" href="calendar.css?v=20261207x">
+</head>
+<body class="h-screen w-screen overflow-hidden antialiased font-sans text-gray-100 bg-background selection:bg-accent selection:text-white relative">
+
+    <div id="toast" role="status" aria-live="polite" class="fixed top-5 right-5 z-[9999999] flex items-center gap-3 max-w-sm px-5 py-3 rounded-2xl font-semibold text-sm text-white">
+        <span class="toast-icon">✓</span><span id="toast-text">Notification</span>
+    </div>
+
+    <!-- 1. HARDLOCKED API KEY SCREEN -->
+    <div id="api-key-screen" style="display:none" class="fixed inset-0 z-[9999999] bg-background flex flex-col items-center overflow-y-auto overscroll-contain p-4 sm:p-6">
+        <div class="bg-surface w-full max-w-md rounded-2xl p-6 sm:p-8 my-auto border border-border text-center relative z-10">
+            <div class="w-16 h-16 rounded-xl bg-accent flex items-center justify-center mx-auto mb-6" role="img" aria-label="StudyFlow logo"><svg viewBox="0 0 48 48" class="w-11 h-11" fill="#fff" aria-hidden="true"><rect x="9" y="32" width="30" height="7" rx="2"/><rect x="12" y="22.5" width="24" height="7" rx="2"/><rect x="15" y="13" width="20" height="7" rx="2" transform="rotate(-14 25 16.5)"/></svg></div>
+            <h2 class="text-2xl font-bold text-white mb-2">Add your Gemini key</h2>
+            <p class="text-gray-400 text-sm mb-8">StudyFlow uses a free Google Gemini key for quizzes, marking and practice papers. The key is kept on the StudyFlow server, not in your browser.</p>
+            
+            <div class="mb-5 text-left space-y-1">
+                <label for="key-model-select" class="text-xs font-semibold text-gray-400 uppercase tracking-wider">AI model</label>
+                <select id="key-model-select" class="w-full bg-surfaceHighlight border border-border rounded-lg px-4 py-3 text-white focus:border-accent outline-none transition-colors"></select>
+                <p id="key-model-msg" class="text-xs text-gray-500 min-h-[1rem]"></p>
+            </div>
+            <div id="recent-key-box" class="hidden mb-5">
+                <button type="button" id="use-recent-key-btn" class="w-full flex items-center justify-between gap-3 bg-accent/10 border border-accent/40 hover:bg-accent/20 rounded-xl px-4 py-3 text-left transition-all">
+                    <span class="flex items-center gap-3">
+                        <span>
+                            <span class="block text-white font-bold text-sm">Use your last key</span>
+                            <span class="block text-gray-400 text-xs">Key ending in <span id="recent-key-hint" class="font-mono text-gray-200"></span></span>
+                        </span>
+                    </span>
+                    <span class="text-accent font-bold text-sm">Connect &rarr;</span>
+                </button>
+                <div class="flex items-center justify-between mt-2 text-xs">
+                    <span id="recent-key-error" class="text-red-400 font-bold"></span>
+                    <button type="button" id="forget-recent-key-btn" class="text-gray-500 hover:text-red-400 font-bold transition-colors">Forget this key</button>
+                </div>
+                <div class="flex items-center gap-3 mt-4 text-gray-600 text-xs uppercase tracking-wider"><span class="flex-1 h-px bg-border"></span>or paste a new key<span class="flex-1 h-px bg-border"></span></div>
+            </div>
+
+            <form id="api-key-form" class="space-y-4">
+                <div class="space-y-2 text-left">
+                    <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider flex justify-between">
+                        Gemini API Key
+                        <a href="https://aistudio.google.com/app/apikey" target="_blank" class="text-accent hover:underline lowercase">Get free key</a>
+                    </label>
+                    <input type="password" id="gemini-key-input" placeholder="Paste your key" required class="w-full bg-surfaceHighlight border border-border rounded-lg px-4 py-3 text-white focus:border-accent outline-none transition-colors">
+                    <label class="flex items-center gap-2 text-sm text-gray-400 cursor-pointer select-none pt-1">
+                        <input type="checkbox" id="remember-key-check" checked class="accent-[#4f7cff] w-4 h-4">
+                        Remember this key on this computer
+                    </label>
+                </div>
+                <p id="api-key-error" class="text-red-400 text-sm font-bold min-h-[1.25rem] text-left"></p>
+                <button type="submit" class="w-full bg-accent text-white font-bold rounded-lg px-4 py-3 hover:bg-blue-600 transition-all mt-4 disabled:opacity-50">
+                    Connect
+                </button>
+                <button type="button" id="skip-key-btn" class="w-full text-gray-500 hover:text-white text-sm font-bold py-2 transition-colors">
+                    Skip for now
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ZEN MODE: overlay shown when focus is lost, and a small status bar -->
+    <div id="zen-overlay" class="hidden fixed inset-0 z-[999998] bg-black/95 flex-col items-center justify-center p-6 text-center">
+        <h2 class="text-3xl font-bold text-white mb-2">Zen mode paused</h2>
+        <p id="zen-overlay-text" class="text-gray-400 mb-6 max-w-md">You left the screen. Come back and keep studying.</p>
+        <div class="flex gap-3">
+            <button id="zen-return-btn" class="bg-accent text-white font-bold rounded-xl px-5 py-3 hover:bg-blue-600 transition-all disabled:opacity-60">Return to Zen</button>
+            <button id="zen-exit-btn" class="bg-surface border border-border text-gray-300 font-bold rounded-xl px-5 py-3 hover:text-white hover:border-accent transition-all">Exit with PIN</button>
+        </div>
+    </div>
+    <div id="zen-hud" class="hidden fixed bottom-4 left-4 z-[999990] bg-black/70 border border-border text-gray-300 text-xs font-bold px-3 py-2 rounded-full">
+        Zen <span id="zen-hud-time">00:00</span> · distractions <span id="zen-hud-count">0</span>
+    </div>
+
+    <!-- ZEN MODE PIN LOCK MODAL -->
+    <div id="zen-pin-modal" class="hidden fixed inset-0 z-[999999] bg-background/95 flex flex-col items-center overflow-y-auto p-4">
+        <div class="bg-surface w-full max-w-sm rounded-2xl p-8 my-auto border border-border text-center relative z-10">
+            <div class="w-16 h-16 rounded-xl bg-red-500/10 border border-red-500/30 flex items-center justify-center font-bold text-3xl mx-auto mb-6 text-red-500">🔒</div>
+            <h2 id="zen-pin-title" class="text-2xl font-bold text-white mb-2">Zen mode is on</h2>
+            <p id="zen-pin-text" class="text-gray-400 text-sm mb-6">Enter your PIN to leave Zen mode.</p>
+            <input type="password" id="zen-pin-input" placeholder="••••" inputmode="numeric" maxlength="8" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-center text-white text-2xl tracking-[1em] focus:border-red-500 outline-none transition-colors mb-6">
+            <div class="flex gap-3">
+                <button id="cancel-zen-pin" class="flex-1 bg-surfaceHighlight border border-border text-white font-bold rounded-xl py-3 hover:bg-gray-800 transition-all">Cancel</button>
+                <button id="submit-zen-pin" class="flex-1 bg-red-600 text-white font-bold rounded-xl py-3 hover:bg-red-500 transition-all">Unlock</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. PRE-QUIZ SETUP MODAL -->
+    <div id="pre-quiz-modal" class="hidden fixed inset-0 z-[150] bg-background flex items-center justify-center overflow-y-auto p-4">
+        <div class="bg-surface w-full max-w-lg rounded-2xl p-6 sm:p-8 my-auto border border-border shadow-2xl">
+            <h2 class="text-2xl font-bold text-white mb-2">Quiz settings</h2>
+            <p class="text-gray-400 text-sm mb-6">Choose how many questions and which types.</p>
+            
+            <form id="pre-quiz-form" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-bold text-gray-300 mb-3">Questions</label>
+                    <div class="flex items-center gap-4">
+                        <input type="range" id="quiz-count-slider" min="3" max="10" value="5" class="w-full">
+                        <span id="quiz-count-display" class="font-black text-xl text-accent bg-accent/10 px-3 py-1 rounded-lg">5</span>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-bold text-gray-300 mb-3">Question types (pick at least one)</label>
+                    <div class="grid grid-cols-2 gap-3">
+                        <label class="flex items-center gap-3 p-3 bg-surfaceHighlight border border-border rounded-xl cursor-pointer hover:border-accent/50 transition-colors">
+                            <input type="checkbox" class="type-check" value="mcq" checked>
+                            <span class="text-sm font-medium text-gray-200">MCQ (1 mark)</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 bg-surfaceHighlight border border-border rounded-xl cursor-pointer hover:border-accent/50 transition-colors">
+                            <input type="checkbox" class="type-check" value="short">
+                            <span class="text-sm font-medium text-gray-200">Short answer (2 marks)</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 bg-surfaceHighlight border border-border rounded-xl cursor-pointer hover:border-accent/50 transition-colors">
+                            <input type="checkbox" class="type-check" value="long">
+                            <span class="text-sm font-medium text-gray-200">Long answer (3-4 marks)</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 bg-surfaceHighlight border border-border rounded-xl cursor-pointer hover:border-accent/50 transition-colors">
+                            <input type="checkbox" class="type-check" value="prove">
+                            <span class="text-sm font-medium text-gray-200">Prove or derive (4-5 marks)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="flex gap-3 pt-4 border-t border-border">
+                    <button type="button" id="cancel-pre-quiz" class="flex-1 bg-surfaceHighlight border border-border text-white font-bold rounded-xl px-4 py-3 hover:bg-gray-800 transition-all">Cancel</button>
+                    <button type="submit" class="flex-1 bg-accent text-white font-bold rounded-xl px-4 py-3 hover:bg-blue-600 transition-all">Start quiz</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 3. MAIN QUIZ MODAL -->
+    <div id="quiz-modal" class="hidden fixed inset-0 z-[100] bg-background flex items-center justify-center p-4">
+        <div class="bg-surface w-full max-w-3xl rounded-2xl overflow-hidden flex flex-col max-h-[90vh] border border-border shadow-2xl" id="quiz-container">
+            <div class="p-6 border-b border-border flex justify-between items-center bg-surface">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-accent mb-1 block" id="quiz-chapter-name">Chapter Name</span>
+                    <h2 class="text-xl font-bold text-white">Practice quiz</h2>
+                    <p class="text-xs text-gray-500 mt-1">Questions are written by AI and can contain mistakes. Check answers against your textbook or teacher.</p>
+                </div>
+                <button id="close-quiz-btn" class="w-10 h-10 rounded-full bg-surfaceHighlight border border-border flex items-center justify-center text-gray-400 hover:text-white hover:bg-red-500/20 hover:border-red-500 transition-colors">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <div class="p-8 overflow-y-auto custom-scrollbar flex-1" id="quiz-body"></div>
+            <div class="p-6 border-t border-border bg-surface flex justify-between items-center hidden" id="quiz-footer">
+                <span id="quiz-feedback" class="text-sm font-bold"></span>
+                <button id="next-question-btn" class="bg-white text-black px-8 py-3 rounded-xl font-bold hover:bg-gray-200 transition-colors shadow-lg">Next question</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN APP LOGIN & CONTENT -->
+    <div id="auth-flow" class="absolute inset-0 z-[99] bg-background">
+        <section id="login-screen" class="w-full h-full flex">
+            <div id="login-art" class="hidden lg:flex w-1/2 relative overflow-hidden flex-col justify-between p-12 border-r border-border pointer-events-none">
+                <div class="relative z-10 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-accent flex items-center justify-center " role="img" aria-label="StudyFlow logo"><svg viewBox="0 0 48 48" class="w-7 h-7" fill="#fff" aria-hidden="true"><rect x="9" y="32" width="30" height="7" rx="2"/><rect x="12" y="22.5" width="24" height="7" rx="2"/><rect x="15" y="13" width="20" height="7" rx="2" transform="rotate(-14 25 16.5)"/></svg></div>
+                    <span class="font-bold text-xl tracking-wide text-white">StudyFlow</span>
+                </div>
+                <div class="relative z-10 mb-12">
+                    <h2 class="text-5xl font-bold text-white mb-6 leading-tight">Your study plan, <br><span class="text-gradient">built around your week.</span></h2>
+                    <ul class="space-y-3 max-w-md">
+                        <li class="login-feature"><span class="login-chip chip-blue"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></span><span><b>Study calendar</b><small>Built around your free time</small></span></li>
+                        <li class="login-feature"><span class="login-chip chip-teal"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></span><span><b>Short quizzes</b><small>After each session, to check it stuck</small></span></li>
+                        <li class="login-feature"><span class="login-chip chip-amber"><svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg></span><span><b>Progress and mistakes</b><small>Charts and a notebook of what to fix</small></span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="w-full lg:w-1/2 flex items-center justify-center p-8 bg-background">
+                <div class="w-full max-w-md">
+                    <div class="text-center lg:text-left mb-6">
+                        <h1 id="auth-title" class="text-3xl font-bold text-white mb-2">Welcome back</h1>
+                        <p id="auth-subtitle" class="text-gray-400 text-sm">Sign in to continue your study plan.</p>
+                    </div>
+                    <div class="flex gap-2 mb-6 bg-surfaceHighlight/50 p-1 rounded-xl border border-border">
+                        <button type="button" id="tab-signin" class="flex-1 py-2 rounded-lg text-sm font-bold bg-accent text-white">Sign in</button>
+                        <button type="button" id="tab-register" class="flex-1 py-2 rounded-lg text-sm font-bold text-gray-400 hover:text-white">Create account</button>
+                    </div>
+
+                    <form id="login-form" class="space-y-5">
+                        <div class="space-y-1">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Email</label>
+                            <input type="email" id="login-email" autocomplete="email" placeholder="student@school.com" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Password</label>
+                            <input type="password" id="login-password" autocomplete="current-password" placeholder="Your password" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                        </div>
+                        <p id="login-error" class="text-red-400 text-sm font-bold min-h-[1.25rem]"></p>
+                        <button type="submit" id="login-submit-btn" class="w-full bg-white text-black font-bold rounded-xl px-4 py-3 hover:bg-gray-200 transition-all shadow-lg shadow-white/10 disabled:opacity-60">
+                            Sign in
+                        </button>
+                        <button type="button" id="link-forgot" class="w-full text-sm font-bold text-gray-500 hover:text-white transition-colors">Forgot password?</button>
+                        <p class="text-center text-xs text-gray-500"><a href="privacy.html" target="_blank" rel="noopener" class="underline hover:text-white">Privacy note</a></p>
+                    </form>
+
+                    <form id="register-form" class="hidden space-y-4">
+                        <div class="space-y-1">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Your name</label>
+                            <input type="text" id="reg-name" maxlength="80" autocomplete="name" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="space-y-1">
+                                <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Age</label>
+                                <input type="number" id="reg-age" min="5" max="100" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                            </div>
+                            <div class="space-y-1">
+                                <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Class</label>
+                                <select id="reg-class" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                                    <option>Class 9 (ICSE)</option>
+                                    <option selected>Class 10 (ICSE)</option>
+                                    <option>Class 11</option>
+                                    <option>Class 12</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Email</label>
+                            <input type="email" id="reg-email" autocomplete="email" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Password (8+ characters)</label>
+                            <input type="password" id="reg-password" minlength="8" autocomplete="new-password" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                        </div>
+                        <div class="space-y-3 rounded-xl border border-border bg-surface p-4">
+                            <label class="flex items-start gap-3 text-sm text-gray-300 cursor-pointer">
+                                <input type="checkbox" id="reg-privacy" class="mt-1 w-4 h-4 accent-[#4f7cff] shrink-0">
+                                <span>I have read the <a href="privacy.html" target="_blank" rel="noopener" class="text-accent font-bold underline">privacy note</a> and agree to it.</span>
+                            </label>
+                            <label id="reg-parent-row" class="flex items-start gap-3 text-sm text-gray-300 cursor-pointer">
+                                <input type="checkbox" id="reg-parent" class="mt-1 w-4 h-4 accent-[#4f7cff] shrink-0">
+                                <span>I am under 18, and my parent or guardian has read the privacy note and agrees to me using StudyFlow.</span>
+                            </label>
+                        </div>
+                        <p id="reg-error" class="text-red-400 text-sm font-bold min-h-[1.25rem]"></p>
+                        <button type="submit" id="reg-submit-btn" class="w-full bg-white text-black font-bold rounded-xl px-4 py-3 hover:bg-gray-200 transition-all disabled:opacity-60">Create my account</button>
+                        <p class="text-xs text-gray-500">Your name, age, class, email and scores are stored so you can pick up where you left off. You can download or delete them any time in Settings. <a href="privacy.html" target="_blank" rel="noopener" class="underline hover:text-white">Privacy note</a></p>
+                    </form>
+
+                    <form id="recover-form" class="hidden space-y-4">
+                        <p class="text-sm text-gray-400">Enter the recovery code you were shown when you created your account, and choose a new password.</p>
+                        <div class="space-y-1">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Email</label>
+                            <input type="email" id="rec-email" autocomplete="email" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Recovery code</label>
+                            <input type="text" id="rec-code" placeholder="XXXX-XXXX-XXXX-XXXX" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none uppercase tracking-widest">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">New password (8+ characters)</label>
+                            <input type="password" id="rec-password" minlength="8" autocomplete="new-password" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                        </div>
+                        <p id="rec-error" class="text-red-400 text-sm font-bold min-h-[1.25rem]"></p>
+                        <button type="submit" id="rec-submit-btn" class="w-full bg-white text-black font-bold rounded-xl px-4 py-3 hover:bg-gray-200 transition-all disabled:opacity-60">Reset password</button>
+                        <button type="button" id="link-back-signin" class="w-full text-sm font-bold text-gray-500 hover:text-white transition-colors">Back to sign in</button>
+                        <p class="text-xs text-gray-500">Lost your code too? Ask your teacher to reset your password.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="details-screen" class="hidden w-full h-full flex-col items-center p-4 sm:p-8 bg-background overflow-y-auto">
+            <div class="glass-card w-full max-w-3xl rounded-2xl p-6 sm:p-8 shadow-2xl my-auto">
+                <div class="flex justify-end -mt-2 mb-2"><button type="button" id="details-logout" class="text-xs font-bold text-gray-500 hover:text-white">Sign out</button></div>
+                <h2 class="text-3xl font-bold text-white mb-2">Set up your profile</h2>
+                <p class="text-gray-400 text-sm mb-8">Your target and your subjects.</p>
+                <form id="details-form" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Name</label>
+                            <input type="text" id="user-name" placeholder="e.g. Akhil" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none transition-colors">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Target percentage</label>
+                            <input type="number" id="user-target" placeholder="e.g. 95" required class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none transition-colors">
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-3 pt-6 border-t border-border/50">
+                        <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Subjects</label>
+                        <div class="flex flex-wrap gap-3" id="core-subjects-container"></div>
+                    </div>
+
+                    <div class="space-y-3 pt-4 border-t border-border/50">
+                        <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Second language and elective</label>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <select id="second-language-select" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-gray-400 focus:border-accent focus:text-white outline-none">
+                                <option value="">Second language</option>
+                                <option value="Second Language (Tamil)">Tamil</option>
+                                <option value="Second Language (Hindi)">Hindi</option>
+                                <option value="Second Language (French)">French</option>
+                                <option value="Second Language (Bengali)">Bengali</option>
+                                <option value="Second Language (Kannada)">Kannada</option>
+                                <option value="Second Language (Malayalam)">Malayalam</option>
+                                <option value="Second Language (Marathi)">Marathi</option>
+                                <option value="Second Language (Telugu)">Telugu</option>
+                                <option value="Second Language (Sanskrit)">Sanskrit</option>
+                                <option value="Second Language (Spanish)">Spanish</option>
+                                <option value="Second Language (German)">German</option>
+                            </select>
+                            <select id="elective-select" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-gray-400 focus:border-accent focus:text-white outline-none">
+                                <option value="">Elective (Group II or III)</option>
+                                <optgroup label="Group III">
+                                <option value="Computer Applications">Computer Applications</option>
+                                <option value="Art (Group III)">Art</option>
+                                <option value="Physical Education">Physical Education</option>
+                                <option value="Home Science">Home Science</option>
+                                <option value="Economic Applications">Economic Applications</option>
+                                <option value="Commercial Applications">Commercial Applications</option>
+                                </optgroup>
+                                <optgroup label="Group II">
+                                <option value="Economics">Economics</option>
+                                <option value="Commercial Studies">Commercial Studies</option>
+                                <option value="Environmental Science">Environmental Science</option>
+                                </optgroup>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full mt-8 bg-accent text-white font-bold rounded-xl px-4 py-4 hover:bg-blue-600 transition-all">
+                        Next: chapters done
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section id="audit-screen" class="hidden w-full h-full flex-col p-4 sm:p-8 bg-background overflow-y-auto">
+            <div class="text-center mb-10 pt-10">
+                <h2 class="text-4xl font-bold text-white mb-2">Which chapters have you finished?</h2>
+                <p class="text-gray-400">Tick only the chapters you have fully finished. Your plan starts from here.</p>
+            </div>
+            <div id="audit-subjects-container" class="space-y-8 pb-32 max-w-5xl mx-auto w-full"></div>
+            <div class="fixed bottom-0 left-0 right-0 bg-background/80 backdrop-blur-xl p-6 border-t border-border z-50">
+                <div class="w-full max-w-md mx-auto flex gap-3">
+                    <button type="button" id="audit-back-btn" class="shrink-0 bg-surfaceHighlight border border-border text-gray-300 font-bold rounded-xl px-4 py-4 hover:text-white transition-all">&larr; Back</button>
+                    <button id="finalize-audit-btn" class="flex-1 bg-accent text-white font-bold rounded-xl px-4 py-4 hover:bg-blue-600 transition-all">
+                        Build my plan
+                    </button>
+                </div>
+                <div class="text-center mt-2"><button type="button" id="audit-logout" class="text-xs font-bold text-gray-500 hover:text-white">Sign out</button></div>
+            </div>
+        </section>
+    </div>
+
+    <div id="ambient-bg" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div id="main-app" class="hidden w-full h-full flex relative">
+        <aside id="sidebar" class="w-64 h-full shrink-0 border-r border-border/70 bg-surface/60 backdrop-blur-xl flex-col hidden md:flex z-40">
+            <div class="px-5 pt-6 pb-4 flex-1 min-h-0 overflow-y-auto custom-scrollbar sidebar-scroll">
+                <div class="flex items-center justify-between gap-3 mb-7 text-white">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-accent flex items-center justify-center " role="img" aria-label="StudyFlow logo"><svg viewBox="0 0 48 48" class="w-6 h-6" fill="#fff" aria-hidden="true"><rect x="9" y="32" width="30" height="7" rx="2"/><rect x="12" y="22.5" width="24" height="7" rx="2"/><rect x="15" y="13" width="20" height="7" rx="2" transform="rotate(-14 25 16.5)"/></svg></div>
+                        <span class="font-semibold tracking-wide">StudyFlow</span>
+                    </div>
+                    <div class="flex items-center gap-1 bg-orange-500/10 text-orange-400 border border-orange-500/20 px-2 py-1 rounded-full text-xs font-bold" title="Day streak">
+                        🔥 <span id="ui-streak-count">1</span>
+                    </div>
+                </div>
+                <nav class="space-y-1" id="main-nav">
+                    <button data-target="dashboard" class="nav-btn active w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer">
+                        <svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+                        Dashboard
+                    </button>
+                    <button data-target="paper-maker" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer">
+                        <svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                        Paper Maker
+                    </button>
+                    <button data-target="ai-planner" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer">
+                        <svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
+                        Planner
+                    </button>
+                    <button data-target="subjects" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer">
+                        <svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                        Subjects
+                    </button>
+                    <button data-target="calendar" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer"><svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg> Study Calendar</button>
+                    <button data-target="exams" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer"><svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Exam Countdown</button>
+                    <button data-target="mistakes" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer"><svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg> Mistake Notebook</button>
+                    <button data-target="flashcards" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer"><svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg> Flashcards <span id="nav-cards-due" class="hidden ml-auto text-[10px] px-1.5 py-0.5 rounded-full bg-accent/20 text-blue-300"></span></button>
+                    <button data-target="formula-sheets" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer"><svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg> Formula Sheets</button>
+                    <button data-target="progress" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer"><svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg> Progress</button>
+                    <button data-target="settings" class="nav-btn w-full flex items-center gap-3 px-4 py-2.5 text-sm font-bold rounded-xl transition-colors cursor-pointer"><svg class="w-5 h-5 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065zM15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Settings</button>
+                </nav>
+            </div>
+            <div class="shrink-0 px-5 py-4 border-t border-border/60">
+                <div class="user-card flex items-center gap-3 p-3 rounded-2xl bg-surfaceHighlight/70 border border-border">
+                    <div id="ui-avatar" class="w-10 h-10 shrink-0 rounded-full bg-accent flex items-center justify-center font-bold text-white">A</div>
+                    <div class="flex flex-col text-left overflow-hidden">
+                        <span id="ui-sidebar-name" class="text-sm font-bold text-white truncate">User</span>
+                        <span id="ui-sidebar-class" class="text-xs text-gray-500 truncate">&nbsp;</span>
+                    </div>
+                </div>
+                <button type="button" id="logout-btn" class="mt-2 w-full py-1.5 rounded-lg text-xs font-bold text-gray-500 hover:text-white hover:bg-white/5 transition-colors">Sign out</button>
+                <p id="ui-ai-left" class="mt-1 text-center text-[11px] text-gray-600"></p>
+            </div>
+        </aside>
+
+        <main class="flex-1 min-w-0 overflow-y-auto relative transition-all duration-500 custom-scrollbar pb-36 md:pb-0" id="main-content-area">
+            
+            <header id="main-header" class="border-b border-border/50 flex justify-between items-center gap-6 px-4 pt-4 pb-3 sm:px-5 sm:pt-6 sm:pb-5 md:px-8 md:pt-8 xl:px-10 xl:pt-10 xl:pb-6">
+                <div>
+                    <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-white tracking-tight"><span id="ui-greeting-time">Good evening</span>, <span id="ui-greeting-name" class="text-gradient">User</span></h1>
+                </div>
+                <div class="hidden md:block text-right max-w-sm">
+                    <p class="text-sm text-gray-500" id="daily-quote"></p>
+                </div>
+            </header>
+
+            <section id="dashboard" class="app-view p-5 md:p-8 xl:p-10 block">
+                <div class="max-w-6xl mx-auto space-y-6">
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <div class="lg:col-span-2 glass-card rounded-2xl p-6 md:p-8 flex flex-col justify-center">
+                            <div class="flex justify-between items-end gap-4 mb-5">
+                                <div>
+                                    <h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-2">Syllabus done</h2>
+                                    <p class="text-gray-300 text-sm" id="progress-text-status">Loading…</p>
+                                </div>
+                                <span class="text-4xl font-bold text-white" id="progress-percentage">0%</span>
+                            </div>
+                            <div class="w-full bg-gray-900 rounded-full h-3 overflow-hidden border border-gray-800">
+                                <div id="progress-bar-fill" class="bg-accent h-3 rounded-full transition-all duration-1000 ease-out" style="width: 0%"></div>
+                            </div>
+                        </div>
+
+                        <div class="glass-card rounded-2xl p-6 md:p-8 flex flex-col items-center justify-center text-center">
+                            <h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-2">Focus timer</h2>
+                            <div class="text-5xl font-bold text-white tracking-widest mb-4 font-mono" id="pomodoro-display">25:00</div>
+                            <div class="flex gap-2 mb-4">
+                                <button id="pomo-start" class="px-5 py-2 bg-accent text-white font-bold rounded-lg hover:bg-blue-600 transition-all border border-accent">Start</button>
+                                <button id="pomo-pause" class="px-5 py-2 bg-accent text-white font-bold rounded-lg hover:bg-blue-600 transition-all border border-accent hidden">Pause</button>
+                                <button id="pomo-reset" class="px-5 py-2 bg-surface text-gray-300 font-bold rounded-lg hover:text-white transition-all border border-border">Reset</button>
+                            </div>
+                            <button id="zen-mode-toggle" class="text-xs font-bold text-gray-500 hover:text-white transition-colors">Start Zen mode</button>
+                        </div>
+                    </div>
+
+                    <!-- Chapters due for spaced revision (filled by boost.js) -->
+                    <div id="boost-dash" class="grid grid-cols-1 gap-6"></div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <div class="glass-card rounded-2xl p-6 md:p-8">
+                            <h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Study tasks</h2>
+                            <div class="rounded-2xl overflow-hidden border border-border" id="ui-task-list">
+                                <div class="p-6 text-gray-500 text-center text-sm">Loading…</div>
+                            </div>
+                        </div>
+                        <div class="space-y-6">
+                            <div class="glass-card rounded-2xl p-6 md:p-8">
+                                <h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Notes</h2>
+                                <textarea id="quick-notes" class="w-full h-32 bg-surface/50 border border-border rounded-xl text-gray-300 p-4 resize-none outline-none focus:border-accent custom-scrollbar placeholder-gray-600 text-sm" placeholder="Formulas, reminders, anything. Saved automatically."></textarea>
+                            </div>
+
+                            <div class="glass-card rounded-2xl p-6 md:p-8">
+                                <h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Needs attention</h2>
+                                <div id="ui-focus-areas"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="paper-maker" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div class="max-w-6xl mx-auto space-y-8">
+                    <header class="pb-6 border-b border-border/50 flex justify-between items-end">
+                        <div>
+                            <h1 class="text-3xl font-bold text-white tracking-tight mb-1">Paper Maker</h1>
+                            <p class="text-gray-400 text-sm">Practice papers in the board exam format, written by AI. They are not official board papers.</p>
+                        </div>
+                    </header>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                        <div class="glass-card rounded-2xl p-6 md:p-8 space-y-5">
+                            <h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider">Paper settings</h2>
+                            <div class="space-y-2">
+                                <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Subject</label>
+                                <select id="paper-subject-select" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                                    <option value="">Choose subject</option>
+                                </select>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Format</label>
+                                <select id="paper-marks-select" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                                    <option value="80">Full board paper</option>
+                                    <option value="20">Chapter test (20 marks, 30 min)</option>
+                                </select>
+                            </div>
+                            <div class="space-y-2" data-check-group>
+                                <div class="flex items-center justify-between gap-3">
+                                    <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Chapters</label>
+                                    <span class="flex items-center gap-2 text-xs font-bold normal-case tracking-normal whitespace-nowrap shrink-0"><button type="button" data-check-all="1" class="text-accent hover:underline">Select all</button><span class="text-gray-600">&middot;</span><button type="button" data-check-all="0" class="text-gray-400 hover:text-white">Clear all</button></span>
+                                </div>
+                                <div id="paper-chapters-container" class="space-y-2 max-h-60 overflow-y-auto custom-scrollbar p-2 bg-surface/50 border border-border rounded-xl">
+                                    <p class="text-gray-500 text-xs p-2">Choose a subject first.</p>
+                                </div>
+                            </div>
+                            <button id="generate-full-paper-btn" class="w-full bg-accent hover:bg-blue-600 text-white font-bold py-3 rounded-xl transition-all">
+                                Make paper
+                            </button>
+                        </div>
+
+                        <div class="lg:col-span-2 glass-card rounded-2xl p-6 md:p-8 relative flex flex-col min-h-[500px]" id="paper-output-wrapper">
+                            <div id="paper-placeholder" class="m-auto text-center space-y-2">
+                                <h3 class="text-xl font-bold text-white">No paper yet</h3>
+                                <p class="text-gray-500 text-sm max-w-md">Choose a subject and chapters, then press Make paper.</p>
+                            </div>
+
+                            <div id="paper-display-area" class="hidden flex-1 flex flex-col">
+                                <div class="flex justify-between items-center mb-6 pb-4 border-b border-border/50">
+                                    <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/30">Paper ready</span>
+                                    <div class="flex gap-3">
+                                        <button id="paper-done-btn" class="bg-accent hover:bg-blue-600 text-white px-4 py-2 rounded-xl text-sm font-bold transition-all">Save my marks</button>
+                                        <button id="print-paper-btn" class="bg-surface hover:bg-surfaceHighlight border border-border text-white px-4 py-2 rounded-xl text-sm font-bold transition-all flex items-center gap-2">Print or save PDF</button>
+                                    </div>
+                                </div>
+                                
+                                <div id="printable-paper-area" class="bg-white text-black p-10 rounded-2xl shadow-2xl font-serif text-sm leading-relaxed overflow-y-auto max-h-[600px] custom-scrollbar">
+                                    <!-- Rendered ICSE Paper Layout -->
+                                </div>
+                                <div id="paper-done-box" class="hidden mt-6"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="ai-planner" class="app-view p-5 md:p-8 xl:p-10 hidden h-full flex-col">
+                <div class="max-w-6xl mx-auto w-full flex-1 flex flex-col">
+                    <header class="flex justify-between items-end pb-6 border-b border-border/50 mb-8">
+                        <div>
+                            <h1 class="text-3xl font-bold text-white tracking-tight mb-1">Planner</h1>
+                            <p class="text-gray-400 text-sm">Drag tasks between columns, or use the buttons on each card. Finishing a task adds a review quiz.</p>
+                        </div>
+                    </header>
+                    <div class="flex-1 grid grid-cols-1 md:grid-cols-3 gap-6 overflow-hidden pb-6">
+                        <div class="kanban-col flex flex-col glass-card rounded-2xl p-5 border-t-4 border-t-gray-500">
+                            <h3 class="font-bold text-white mb-5 flex items-center gap-2">To Do</h3>
+                            <div class="kanban-dropzone space-y-4 flex-1 overflow-y-auto custom-scrollbar pr-2" data-status="todo"></div>
+                        </div>
+                        <div class="kanban-col flex flex-col glass-card rounded-2xl p-5 border-t-4 border-t-blue-500">
+                            <h3 class="font-bold text-white mb-5 flex items-center gap-2">In Progress</h3>
+                            <div class="kanban-dropzone space-y-4 flex-1 overflow-y-auto custom-scrollbar pr-2" data-status="progress"></div>
+                        </div>
+                        <div class="kanban-col flex flex-col glass-card rounded-2xl p-5 border-t-4 border-t-emerald-500">
+                            <h3 class="font-bold text-white mb-5 flex items-center gap-2">Done</h3>
+                            <div class="kanban-dropzone space-y-4 flex-1 overflow-y-auto custom-scrollbar pr-2" data-status="done"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section id="subjects" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div class="max-w-6xl mx-auto space-y-8">
+                    <header class="pb-6 border-b border-border/50">
+                        <h1 class="text-3xl font-bold text-white tracking-tight mb-1">Subjects</h1>
+                        <p class="text-gray-400 text-sm">Which subjects are on track and which are slipping, based on the last 14 days.</p>
+                    </header>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="ui-subjects-grid"></div>
+                </div>
+            </section>
+
+            <!-- ============ STUDY CALENDAR ============ -->
+            <section id="calendar" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div class="max-w-[1500px] mx-auto space-y-6">
+                    <header class="pb-6 border-b border-border/50 flex flex-wrap justify-between items-end gap-4">
+                        <div>
+                            <h1 class="text-3xl font-bold text-white tracking-tight mb-1">Study Calendar</h1>
+                            <p class="text-gray-400 text-sm max-w-2xl">Set your free times and StudyFlow fills them with chapters, weakest subjects first. Click or drag on the calendar to add your own events, and drag sessions to move them.</p>
+                        </div>
+                        <div class="flex gap-3">
+                            <button id="cal-toggle-setup" class="bg-surface border border-border text-gray-300 font-bold rounded-xl px-5 py-3 hover:text-white hover:border-accent transition-all">My free times</button>
+                            <button id="cal-rebuild" class="bg-surface border border-border text-gray-300 font-bold rounded-xl px-5 py-3 hover:text-white hover:border-accent transition-all">Rebuild plan</button>
+                        </div>
+                    </header>
+                    <p id="cal-notice" class="hidden text-sm font-bold rounded-xl px-4 py-3 border"></p>
+
+                    <div id="cal-setup" class="hidden glass-card rounded-2xl p-5 border border-border space-y-4">
+                        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                            <h2 class="text-lg font-bold text-white">When can you study?</h2>
+                            <p class="text-gray-400 text-xs">Your usual free time after school. StudyFlow fills it with study and revision.</p>
+                        </div>
+                        <div id="slots-editor" class="space-y-2"></div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <label class="space-y-1 block">
+                                <span class="text-[11px] font-semibold text-gray-400 uppercase tracking-wider">Session length</span>
+                                <select id="cal-session" class="w-full bg-surfaceHighlight border border-border rounded-lg px-3 py-2 text-sm text-white focus:border-accent outline-none"><option value="30">30 minutes</option><option value="45" selected>45 minutes</option><option value="60">60 minutes</option><option value="90">90 minutes</option></select>
+                            </label>
+                            <label class="space-y-1 block">
+                                <span class="text-[11px] font-semibold text-gray-400 uppercase tracking-wider">Break between sessions</span>
+                                <select id="cal-break" class="w-full bg-surfaceHighlight border border-border rounded-lg px-3 py-2 text-sm text-white focus:border-accent outline-none"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="15">15 minutes</option></select>
+                            </label>
+                            <label class="space-y-1 block">
+                                <span class="text-[11px] font-semibold text-gray-400 uppercase tracking-wider">First exam date (optional)</span>
+                                <input type="date" id="cal-exam" class="w-full bg-surfaceHighlight border border-border rounded-lg px-3 py-2 text-sm text-white focus:border-accent outline-none">
+                            </label>
+                        </div>
+                        <label class="flex items-start gap-3 text-sm text-gray-300 cursor-pointer">
+                            <input type="checkbox" id="cal-exam-extra" class="mt-1 accent-blue-500 w-4 h-4 shrink-0" checked>
+                            <span><span class="font-bold text-white">Extra time in exam month.</span> In the 4 weeks before your first exam, StudyFlow may add one session after your free time, and a full past paper may run past it. Untick to use only the times above.</span>
+                        </label>
+                        <div class="flex flex-wrap items-center gap-4">
+                            <button id="cal-save" class="bg-accent text-white font-bold rounded-xl px-5 py-2.5 hover:bg-blue-600 transition-all disabled:opacity-60">Save and build my plan</button>
+                            <p id="cal-setup-error" class="text-red-400 text-sm font-bold"></p>
+                        </div>
+                    </div>
+
+                    <div id="gcal"></div>
+                </div>
+            </section>
+
+            <!-- ============ BOARD EXAM COUNTDOWN (rendered by exams.js) ============ -->
+            <section id="exams" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div id="exams-root"></div>
+            </section>
+
+            <!-- ============ MISTAKE NOTEBOOK ============ -->
+            <section id="mistakes" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <header class="pb-6 border-b border-border/50 flex flex-wrap justify-between items-end gap-4">
+                        <div>
+                            <h1 class="text-3xl font-bold text-white tracking-tight mb-1">Mistake Notebook</h1>
+                            <p class="text-gray-400 text-sm">Questions you got wrong are saved here. Ask for an explanation, then mark each one understood.</p>
+                        </div>
+                        <button id="mistakes-toggle" class="bg-surface border border-border text-gray-300 font-bold rounded-xl px-5 py-3 hover:text-white hover:border-accent transition-all">Show understood</button>
+                    </header>
+                    <div id="mistakes-list" class="space-y-4"></div>
+                </div>
+            </section>
+
+            <!-- ============ PROGRESS ============ -->
+            <section id="progress" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div class="max-w-6xl mx-auto space-y-8">
+                    <header class="pb-6 border-b border-border/50">
+                        <h1 class="text-3xl font-bold text-white tracking-tight mb-1">Progress</h1>
+                        <p class="text-gray-400 text-sm">Scores, study time and subject strength. The weekly parent report is at the bottom.</p>
+                    </header>
+                    <div id="progress-tiles" class="grid grid-cols-2 md:grid-cols-4 gap-4"></div>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <div class="glass-card rounded-2xl p-6 md:p-8 border border-border"><h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Quiz scores over time</h2><div class="h-64"><canvas id="progressTrendChart"></canvas></div></div>
+                        <div class="glass-card rounded-2xl p-6 md:p-8 border border-border"><h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Average score by subject</h2><div class="h-64"><canvas id="progressSubjectChart"></canvas></div></div>
+                    </div>
+                    <div class="glass-card rounded-2xl p-6 md:p-8 border border-border"><h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Minutes studied (last 14 days)</h2><div class="h-64"><canvas id="progressMinutesChart"></canvas></div></div>
+                    <p id="progress-empty" class="hidden text-gray-500 text-sm text-center">Your charts appear after your first quiz or calendar task.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="glass-card p-6 md:p-8 rounded-2xl h-[400px] flex flex-col border border-border">
+                            <h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Subject strength</h2>
+                            <div class="flex-1 relative w-full flex justify-center"><canvas id="radarChart"></canvas></div>
+                        </div>
+                        <div class="glass-card p-6 md:p-8 rounded-2xl h-[400px] flex flex-col border border-border">
+                            <h2 class="text-sm font-bold text-gray-400 uppercase tracking-wider mb-4">Recent scores vs your target</h2>
+                            <div class="flex-1 relative w-full flex justify-center"><canvas id="barChart"></canvas></div>
+                        </div>
+                    </div>
+                    <!-- Weekly parent report: opens one week after the account was made (boost.js) -->
+                    <div class="glass-card rounded-2xl p-6 md:p-8 border border-border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                            <h2 class="text-lg font-bold text-white">Weekly parent report</h2>
+                            <p id="report-lock-note" class="text-gray-400 text-sm mt-1">A one-page summary of the week to print or share with your parents.</p>
+                        </div>
+                        <button type="button" id="open-parent-report" disabled class="shrink-0 inline-flex items-center gap-2 px-5 py-3 rounded-xl font-bold text-sm bg-accent text-white hover:bg-blue-600 transition-colors disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-accent">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                            <span id="open-parent-report-label">Parent report</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ PARENT REPORT (opened from Progress, boost.js) ============ -->
+            <section id="parent-report" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div class="max-w-4xl mx-auto space-y-6">
+                    <header class="pb-6 border-b border-border/50 no-print">
+                        <button type="button" id="report-back" class="text-sm font-bold text-gray-400 hover:text-white mb-3">&larr; Back to Progress</button>
+                        <h1 class="text-3xl font-bold text-white tracking-tight mb-1">Weekly parent report</h1>
+                        <p class="text-gray-400 text-sm">Print it, save it as a PDF, or share it on WhatsApp.</p>
+                    </header>
+                    <div id="report-root"></div>
+                </div>
+            </section>
+
+            <!-- ============ FLASHCARDS (boost.js) ============ -->
+            <section id="flashcards" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div class="max-w-5xl mx-auto space-y-8">
+                    <header class="pb-6 border-b border-border/50">
+                        <h1 class="text-3xl font-bold text-white tracking-tight mb-1">Flashcards</h1>
+                        <p class="text-gray-400 text-sm">Make cards from any chapter, then review the ones that are due. Cards you know come back less often.</p>
+                    </header>
+                    <div id="flashcards-root"></div>
+
+                    <!-- Chapter notes and the student's own notes (moved here from the old Exam Prep page) -->
+                    <div class="glass-card rounded-2xl p-6 md:p-8 border border-border space-y-5">
+                        <div>
+                            <h2 class="text-xl font-bold text-white">Chapter notes</h2>
+                            <p class="text-gray-400 text-sm mt-1">The key points of a chapter, written by AI.</p>
+                        </div>
+                        <form id="prep-form" class="grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
+                            <div class="space-y-2">
+                                <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider" for="prep-subject">Subject</label>
+                                <select id="prep-subject" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                                    <option value="">Choose subject</option>
+                                </select>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider" for="prep-chapter">Chapter</label>
+                                <select id="prep-chapter" disabled class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none disabled:opacity-50">
+                                    <option value="">Choose a subject first</option>
+                                </select>
+                            </div>
+                            <button type="submit" id="generate-prep-btn" disabled class="w-full bg-accent text-white font-bold rounded-xl px-4 py-3 hover:bg-blue-600 transition-all disabled:opacity-50">Make notes</button>
+                            <p id="prep-error" class="md:col-span-3 text-red-400 text-sm font-bold"></p>
+                        </form>
+                        <div id="prep-results" class="hidden space-y-3">
+                            <div class="flex justify-between items-center gap-3">
+                                <p class="text-xs text-gray-500">Written by AI. Check facts and formulas against your textbook.</p>
+                                <button id="prep-regenerate-btn" type="button" class="text-xs font-bold text-accent hover:underline shrink-0">&#8635; Write again</button>
+                            </div>
+                            <ul id="notes-container" class="space-y-3 text-gray-300 text-sm list-disc pl-5"></ul>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 md:p-8 border border-border">
+                        <h2 class="text-xl font-bold text-white mb-2">My notes</h2>
+                        <p class="text-gray-400 text-sm mb-5">Upload .txt, .md or .pdf files, or a photo of your notes. The tutor uses them to answer your doubts.</p>
+                        <input type="file" id="file-upload" accept=".txt,.md,.pdf,.png,.jpg,.jpeg,.webp" class="w-full bg-surfaceHighlight border border-border rounded-xl p-3 text-sm text-gray-300 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-accent file:text-white hover:file:bg-blue-600">
+                        <p id="upload-status" class="hidden mt-4 text-sm font-bold"></p>
+                        <ul id="documents-list" class="mt-4 space-y-2 text-sm text-gray-300"></ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ SETTINGS ============ -->
+            <section id="formula-sheets" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div class="max-w-6xl mx-auto space-y-8">
+                    <header class="pb-6 border-b border-border/50">
+                        <h1 class="text-3xl font-bold text-white tracking-tight mb-1">Formula Sheets</h1>
+                        <p class="text-gray-400 text-sm">Every formula in the textbook, chapter by chapter, as a printable PDF. The most-asked ones are highlighted.</p>
+                    </header>
+                    <div id="formula-sheets-root"></div>
+                </div>
+            </section>
+
+            <section id="settings" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div class="max-w-3xl mx-auto space-y-8">
+                    <header class="pb-6 border-b border-border/50 flex items-end justify-between gap-4">
+                        <div>
+                            <h1 class="text-3xl font-bold text-white tracking-tight mb-1">Settings</h1>
+                            <p id="set-email" class="text-gray-400 text-sm"></p>
+                        </div>
+                        <button type="button" id="set-logout" class="shrink-0 bg-surface border border-border text-gray-300 font-bold rounded-xl px-4 py-2 text-sm hover:text-white hover:border-accent transition-all">Sign out</button>
+                    </header>
+
+                    <div class="glass-card rounded-2xl p-6 md:p-8 border border-border space-y-4">
+                        <h2 class="text-xl font-bold text-white">AI model</h2>
+                        <p class="text-gray-400 text-sm">The Gemini model StudyFlow uses for quizzes, marking, papers and the tutor. We recommend the top three.</p>
+                        <div id="set-model-list" class="space-y-4"></div>
+                        <p id="set-model-msg" class="text-sm font-bold min-h-[1.25rem]"></p>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 md:p-8 border border-border space-y-4">
+                        <h2 class="text-xl font-bold text-white">Profile</h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div class="space-y-1"><label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Name</label><input id="set-name" maxlength="80" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none"></div>
+                            <div class="space-y-1"><label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Age</label><input id="set-age" type="number" min="5" max="100" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none"></div>
+                            <div class="space-y-1"><label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Class</label><input id="set-class" maxlength="40" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none"></div>
+                        </div>
+                        <p id="set-profile-msg" class="text-sm font-bold min-h-[1.25rem]"></p>
+                        <button id="set-profile-save" class="bg-accent text-white font-bold rounded-xl px-5 py-3 hover:bg-blue-600 transition-all disabled:opacity-60">Save profile</button>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 md:p-8 border border-border space-y-4">
+                        <h2 class="text-xl font-bold text-white">Zen mode PIN</h2>
+                        <p class="text-gray-400 text-sm">You need this PIN (4 to 8 digits) to leave Zen mode.</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="space-y-1"><label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Current PIN (if you have one)</label><input id="set-pin-cur" type="password" inputmode="numeric" maxlength="8" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none"></div>
+                            <div class="space-y-1"><label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">New PIN</label><input id="set-pin-new" type="password" inputmode="numeric" maxlength="8" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none"></div>
+                        </div>
+                        <p id="set-pin-msg" class="text-sm font-bold min-h-[1.25rem]"></p>
+                        <button id="set-pin-save" class="bg-accent text-white font-bold rounded-xl px-5 py-3 hover:bg-blue-600 transition-all disabled:opacity-60">Save PIN</button>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 md:p-8 border border-border space-y-4">
+                        <h2 class="text-xl font-bold text-white">Password and recovery code</h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="space-y-1"><label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Current password</label><input id="set-curpw" type="password" autocomplete="current-password" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none"></div>
+                            <div class="space-y-1"><label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">New password (8+)</label><input id="set-newpw" type="password" autocomplete="new-password" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none"></div>
+                        </div>
+                        <p id="set-pw-msg" class="text-sm font-bold min-h-[1.25rem]"></p>
+                        <div class="flex flex-wrap gap-3">
+                            <button id="set-pw-save" class="bg-accent text-white font-bold rounded-xl px-5 py-3 hover:bg-blue-600 transition-all disabled:opacity-60">Change password</button>
+                            <button id="set-recovery-new" class="bg-surface border border-border text-gray-300 font-bold rounded-xl px-5 py-3 hover:text-white hover:border-accent transition-all">Get a new recovery code</button>
+                        </div>
+                        <p class="text-xs text-gray-500">A new recovery code needs your current password above. Your old code stops working.</p>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6 md:p-8 border border-border space-y-4">
+                        <h2 class="text-xl font-bold text-white">Your data</h2>
+                        <p class="text-gray-400 text-sm">Download everything StudyFlow has saved about you, or delete your account and all of it. <a href="privacy.html" target="_blank" rel="noopener" class="text-accent font-bold underline">Read the privacy note</a></p>
+                        <button id="set-export" class="bg-surface border border-border text-gray-300 font-bold rounded-xl px-5 py-3 hover:text-white hover:border-accent transition-all">Download my data</button>
+                        <div class="border-t border-border pt-4 space-y-3">
+                            <label class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Type your password to delete your account</label>
+                            <input id="set-delpw" type="password" autocomplete="current-password" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                            <p id="set-del-msg" class="text-sm font-bold min-h-[1.25rem]"></p>
+                            <button id="set-delete" class="bg-red-600 text-white font-bold rounded-xl px-5 py-3 hover:bg-red-500 transition-all">Delete my account and data</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="subject-library" class="app-view p-5 md:p-8 xl:p-10 hidden">
+                <div class="max-w-6xl mx-auto space-y-10">
+                    <header class="flex items-center gap-6 pb-6 border-b border-border/50">
+                        <button onclick="document.querySelector('[data-target=\'subjects\']').click()" class="w-12 h-12 rounded-full bg-surface border border-border flex items-center justify-center text-gray-400 hover:text-white hover:bg-surfaceHighlight transition-all">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+                        </button>
+                        <div>
+                            <h1 class="text-3xl font-bold text-white tracking-tight mb-1" id="library-subject-name">Subject Library</h1>
+                            <p class="text-gray-400 text-sm">Quizzes are open only for chapters you marked as finished.</p>
+                        </div>
+                    </header>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="library-chapters-list"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- 4. FLOATING AI TUTOR -->
+    <div id="chat-widget" class="chat-collapsed hidden fixed bottom-5 right-5 w-[22rem] max-w-[calc(100vw-2.5rem)] bg-surface border border-border rounded-2xl z-[9999] flex-col overflow-hidden">
+        <div class="bg-accent px-4 py-3 flex justify-between items-center gap-3 cursor-pointer select-none" id="chat-header" role="button" tabindex="0" aria-label="Open or close the tutor">
+            <span class="font-bold text-white tracking-wide flex items-center gap-2">
+                <svg class="w-5 h-5 text-blue-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+                <span class="tutor-label">StudyFlow Tutor</span>
+            </span>
+            <span id="chat-toggle" class="text-white/90 text-sm transition-transform duration-300">▲</span>
+        </div>
+        <div id="chat-content-wrapper" class="hidden flex-col w-full">
+            <div id="chat-body" class="p-4 h-80 max-h-[50vh] overflow-y-auto text-sm space-y-3 text-gray-200 custom-scrollbar bg-background/80">
+                <div class="bg-surfaceHighlight p-3 rounded-xl rounded-tl-none w-fit max-w-[85%] border border-border shadow-md">Ask me a doubt about any chapter.</div>
+            </div>
+            <div id="chat-input-area" class="p-3 border-t border-border flex bg-surface">
+                <input type="text" id="chat-input" class="flex-1 bg-background text-white text-sm p-3 rounded-l-xl outline-none border border-border focus:border-accent transition-colors shadow-inner" placeholder="Ask a doubt">
+                <button id="chat-send-btn" class="bg-accent text-white px-4 rounded-r-xl font-bold hover:bg-blue-500 transition-colors shadow-lg">→</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- RECOVERY CODE (shown once) -->
+    <div id="recovery-modal" class="hidden fixed inset-0 z-[9999990] bg-background/95 flex items-center justify-center overflow-y-auto p-4">
+        <div class="bg-surface w-full max-w-md rounded-2xl p-8 my-auto border border-border text-center">
+            <h2 class="text-2xl font-bold text-white mb-2">Save your recovery code</h2>
+            <p class="text-gray-400 text-sm mb-5">If you forget your password, this code is the only way to get back in. It is shown <b>once</b>. Write it down or take a screenshot.</p>
+            <div id="recovery-code-text" class="font-mono text-2xl text-emerald-400 tracking-widest bg-black/40 border border-border rounded-xl py-4 mb-4 select-all"></div>
+            <div class="flex gap-3">
+                <button id="copy-recovery-btn" class="flex-1 bg-surface border border-border text-gray-300 font-bold rounded-xl px-5 py-3 hover:text-white hover:border-accent transition-all">Copy</button>
+                <button id="recovery-done-btn" class="flex-1 bg-accent text-white font-bold rounded-xl px-5 py-3 hover:bg-blue-600 transition-all disabled:opacity-60">I saved it</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MOVE A CALENDAR TASK -->
+    <div id="move-modal" class="hidden fixed inset-0 z-[9999980] bg-background/90 flex items-center justify-center overflow-y-auto p-4">
+        <div class="bg-surface w-full max-w-sm rounded-2xl p-6 my-auto border border-border space-y-4">
+            <h2 class="text-xl font-bold text-white">Move this task</h2>
+            <p id="move-title" class="text-sm text-gray-400"></p>
+            <div class="grid grid-cols-2 gap-3">
+                <input type="date" id="move-date" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+                <input type="time" id="move-time" class="w-full bg-surfaceHighlight border border-border rounded-xl px-4 py-3 text-white focus:border-accent outline-none">
+            </div>
+            <p id="move-error" class="text-red-400 text-sm font-bold min-h-[1.25rem]"></p>
+            <div class="flex gap-3">
+                <button id="move-cancel" class="flex-1 bg-surface border border-border text-gray-300 font-bold rounded-xl px-5 py-3 hover:text-white hover:border-accent transition-all">Cancel</button>
+                <button id="move-save" class="flex-1 bg-accent text-white font-bold rounded-xl px-5 py-3 hover:bg-blue-600 transition-all disabled:opacity-60">Move</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PHONE NAVIGATION (the sidebar is hidden on small screens) -->
+    <nav id="mobile-nav" class="md:hidden fixed bottom-0 inset-x-0 z-[60] bg-background/95 backdrop-blur border-t border-border flex overflow-x-auto gap-1 px-2 py-2">
+        <button data-target="dashboard" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg> Home</button>
+        <button data-target="ai-planner" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg> Planner</button>
+        <button data-target="calendar" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg> Calendar</button>
+        <button data-target="exams" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Exams</button>
+        <button data-target="subjects" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg> Subjects</button>
+        <button data-target="mistakes" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg> Mistakes</button>
+        <button data-target="flashcards" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg> Cards</button>
+        <button data-target="formula-sheets" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg> Formulas</button>
+        <button data-target="progress" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg> Progress</button>
+        <button data-target="paper-maker" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> Papers</button>
+        <button data-target="settings" class="nav-btn shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-bold"><svg class="w-4 h-4 opacity-70" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065zM15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Settings</button>
+    </nav>
+
+    <script src="calendar.js?v=20261207x"></script>
+    <script src="app.js?v=20261207p"></script>
+    <script src="exams.js?v=20261207m"></script>
+    <script src="boost.js?v=20261207m"></script>
+    <script src="formulas.js?v=20261203a"></script>
+    <script src="pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+{
+ "sheets": [
+  {
+   "id": "icse_10_physics",
+   "board": "ICSE",
+   "class": 10,
+   "subject": "Physics",
+   "title": "ICSE Class 10 Physics - Formula Sheet",
+   "file": "icse-10-physics.pdf",
+   "order": 1,
+   "chapters": [
+    "Force",
+    "Work, Energy and Power",
+    "Machines",
+    "Refraction of Light at Plane Surfaces",
+    "Refraction through a Lens",
+    "Spectrum",
+    "Sound",
+    "Current Electricity",
+    "Household Circuits",
+    "Electro-magnetism",
+    "Calorimetry",
+    "Radioactivity"
+   ],
+   "formulas": 159,
+   "highlighted": 58,
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "icse_10_chemistry",
+   "board": "ICSE",
+   "class": 10,
+   "subject": "Chemistry",
+   "title": "ICSE Class 10 Chemistry - Formula Sheet",
+   "file": "icse-10-chemistry.pdf",
+   "order": 2,
+   "chapters": [
+    "Periodic Table, Periodic Properties and their Variation",
+    "Chemical Bonding",
+    "Acids, Bases and Salts",
+    "Analytical Chemistry: NaOH and NH4OH",
+    "Mole Concept and Stoichiometry",
+    "Electrolysis",
+    "Metallurgy",
+    "Study of Compounds",
+    "Organic Chemistry",
+    "Practical Chemistry: Tests to Remember"
+   ],
+   "formulas": 186,
+   "highlighted": 88,
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "icse_10_maths",
+   "board": "ICSE",
+   "class": 10,
+   "subject": "Mathematics",
+   "title": "ICSE Class 10 Mathematics - Formula Sheet",
+   "file": "icse-10-maths.pdf",
+   "order": 3,
+   "chapters": [
+    "Goods and Services Tax (GST)",
+    "Banking (Recurring Deposit Account)",
+    "Shares and Dividends",
+    "Linear Inequations (in one variable)",
+    "Quadratic Equations",
+    "Ratio and Proportion",
+    "Factorisation: Remainder and Factor Theorems",
+    "Matrices",
+    "Arithmetic Progression (A.P.)",
+    "Geometric Progression (G.P.)",
+    "Reflection",
+    "Section and Mid-point Formula",
+    "Equation of a Line",
+    "Similarity",
+    "Loci",
+    "Circles",
+    "Tangents and Intersecting Chords",
+    "Constructions",
+    "Cylinder, Cone and Sphere (Mensuration)",
+    "Trigonometrical Identities",
+    "Heights and Distances",
+    "Graphical Representation (Histograms and Ogives)",
+    "Measures of Central Tendency",
+    "Probability"
+   ],
+   "formulas": 186,
+   "highlighted": 79,
+   "updated": "2026-12-03"
+  }
+ ]
+}

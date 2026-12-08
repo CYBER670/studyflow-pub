@@ -1,0 +1,455 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root { 
+    --background: #07080d; 
+    --surface: #0f1118; 
+    --surface-highlight: #161a24; 
+    --border: #252a36; 
+    --accent: #4f7cff; 
+    --accent-2: #8b5cf6;
+    --accent-glow: rgba(79, 124, 255, 0.35);
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body { 
+    background-color: var(--background); 
+    transition: background-color 0.5s ease;
+}
+
+body.zen-active { background-color: #000; }
+body.zen-active aside, 
+body.zen-active header,
+body.zen-active #chat-widget {
+    display: none !important; 
+}
+
+.glass-card { 
+    --mx: 50%; --my: -200px;
+    background:
+        radial-gradient(420px circle at var(--mx) var(--my), rgba(99, 120, 255, 0.10), transparent 45%),
+        linear-gradient(180deg, rgba(255,255,255,0.035), rgba(255,255,255,0.01)),
+        rgba(15, 17, 24, 0.72);
+    backdrop-filter: blur(24px); 
+    -webkit-backdrop-filter: blur(24px); 
+    border: 1px solid rgba(255, 255, 255, 0.07); 
+    box-shadow: 0 1px 0 rgba(255,255,255,0.04) inset, 0 12px 32px -14px rgba(0,0,0,0.7);
+    transition: transform 0.35s var(--ease-out), border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.glass-card:hover {
+    border-color: rgba(129, 140, 248, 0.22);
+    box-shadow: 0 1px 0 rgba(255,255,255,0.05) inset, 0 20px 40px -16px rgba(0,0,0,0.85), 0 0 0 1px rgba(99,102,241,0.06);
+}
+
+.modal-overlay {
+    background: rgba(5, 5, 5, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+input[type=range] { -webkit-appearance: none; appearance: none; background: transparent; }
+input[type=range]::-webkit-slider-thumb { 
+    -webkit-appearance: none; appearance: none; 
+    height: 22px; width: 22px; 
+    border-radius: 50%; 
+    background: var(--accent); 
+    cursor: pointer; 
+    margin-top: -9px; 
+    box-shadow: 0 0 10px var(--accent-glow);
+    transition: transform 0.1s;
+}
+input[type=range]::-webkit-slider-thumb:hover { transform: scale(1.15); }
+input[type=range]::-webkit-slider-runnable-track { width: 100%; height: 4px; cursor: pointer; background: var(--border); border-radius: 2px; }
+
+.chapter-check, .type-check, .paper-chapter-check {
+    appearance: none; -webkit-appearance: none;
+    width: 22px; height: 22px;
+    border: 2px solid #4b5563;
+    border-radius: 6px;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    margin-top: 1px;
+    flex-shrink: 0;
+    transition: all 0.2s;
+}
+.chapter-check:hover, .type-check:hover, .paper-chapter-check:hover { border-color: var(--accent); }
+.chapter-check:checked, .type-check:checked, .paper-chapter-check:checked { background-color: var(--accent); border-color: var(--accent); box-shadow: 0 0 10px var(--accent-glow); }
+.chapter-check:checked::after, .type-check:checked::after, .paper-chapter-check:checked::after {
+    content: ''; position: absolute;
+    left: 7px; top: 3px;
+    width: 5px; height: 11px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.kanban-dropzone { min-height: 300px; transition: background 0.3s ease; border-radius: 0.5rem; }
+.kanban-item { cursor: grab; transition: opacity 0.2s, transform 0.2s; }
+.kanban-item:active { cursor: grabbing; transform: scale(0.98); }
+
+.flashcard { 
+    perspective: 1500px; 
+    /* A real height is needed: the faces are absolutely positioned, so a min-height alone collapsed the card. */
+    height: 220px;
+    min-height: 200px; 
+    cursor: pointer; 
+}
+.flashcard-inner {
+    position: relative; width: 100%; height: 100%; text-align: center;
+    transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1); 
+    transform-style: preserve-3d; pointer-events: none; 
+}
+.flashcard.flipped .flashcard-inner { transform: rotateY(180deg); }
+.flashcard-front, .flashcard-back {
+    position: absolute; width: 100%; height: 100%; 
+    -webkit-backface-visibility: hidden; backface-visibility: hidden;
+    display: flex; align-items: center; justify-content: center;
+    padding: 2rem; border-radius: 1rem; border: 1px solid var(--border);
+    box-shadow: 0 10px 20px -5px rgba(0,0,0,0.5);
+    overflow-y: auto; /* long AI-written answers scroll instead of overflowing the card */
+}
+.flashcard-front { background: linear-gradient(145deg, var(--surface-highlight), var(--surface)); color: white; }
+.flashcard-back { 
+    background: linear-gradient(145deg, rgba(59, 130, 246, 0.15), rgba(59, 130, 246, 0.05)); 
+    color: #bfdbfe; transform: rotateY(180deg); border-color: rgba(59, 130, 246, 0.4); 
+}
+
+.nav-btn { color: #8b93a7; position: relative; transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s var(--ease-out), box-shadow 0.25s ease; }
+.nav-btn:hover { background-color: rgba(255,255,255,0.05); color: white; transform: translateX(3px); }
+.nav-btn.active {
+    background-image: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: white;
+    box-shadow: 0 8px 24px -8px var(--accent-glow), inset 0 1px 0 rgba(255,255,255,0.18);
+    transform: translateX(3px);
+}
+.nav-btn.active svg { opacity: 1 !important; color: white !important; }
+#mobile-nav .nav-btn:hover, #mobile-nav .nav-btn.active { transform: none; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background-color: #262b38; border-radius: 8px; border: 3px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-thumb:hover { background-color: var(--accent); }
+* { scrollbar-width: thin; scrollbar-color: #262b38 transparent; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; border-left: none; }
+.custom-scrollbar::-webkit-scrollbar-thumb { border-color: transparent; }
+
+@media print {
+    body * { visibility: hidden; }
+    #printable-paper-area, #printable-paper-area * { visibility: visible; }
+    #printable-paper-area {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        color: #000 !important;
+        background: #fff !important;
+        padding: 20px;
+    }
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, #60a5fa, #a78bfa);
+    -webkit-background-clip: text;
+    background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+
+/* --- Additions ------------------------------------------------------------------------ */
+
+/* Visible keyboard focus for buttons, links and inputs. */
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* Respect users who ask their system for less motion. */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Chat bubbles keep long unbroken text (links, LaTeX) inside the widget. */
+#chat-body { overflow-wrap: anywhere; }
+
+/* --- v3 additions -------------------------------------------------------------------- */
+
+/* Zen mode also hides the phone navigation bar. */
+body.zen-active #mobile-nav { display: none !important; }
+
+/* Date/time pickers and dropdowns match the dark theme. */
+input[type="time"], input[type="date"] { color-scheme: dark; }
+select option { background: #111111; color: #ffffff; }
+
+/* Leave room for the phone navigation bar. */
+@media (max-width: 767px) {
+    #chat-widget { bottom: 4.5rem; }
+}
+
+/* =====================================================================================
+   v4 UI refresh: smoother motion, depth and interactive touches
+   ===================================================================================== */
+
+html, body { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; }
+/* Use the real visible height so nothing is cut off in a small or resized window. */
+body { height: 100vh; height: 100dvh; letter-spacing: -0.005em; }
+
+@keyframes gradient-pan { to { background-position: 300% 0; } }
+@keyframes view-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes rise-in { from { opacity: 0; transform: translateY(14px) scale(0.985); } to { opacity: 1; transform: none; } }
+@keyframes pop-in { from { opacity: 0; transform: translateY(8px) scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes float-a { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(6vw, 4vh) scale(1.12); } }
+@keyframes float-b { 0%,100% { transform: translate(0,0) scale(1.05); } 50% { transform: translate(-5vw, -6vh) scale(0.92); } }
+@keyframes wave { 0%,60%,100% { transform: rotate(0); } 10%,30% { transform: rotate(14deg); } 20% { transform: rotate(-8deg); } 40% { transform: rotate(-4deg); } 50% { transform: rotate(10deg); } }
+@keyframes shimmer { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+
+/* Ambient, slowly drifting colour behind the app. */
+#ambient-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+#ambient-bg span { position: absolute; border-radius: 9999px; filter: blur(90px); opacity: 0.3; will-change: transform; }
+#ambient-bg span:nth-child(1) { width: 42vw; height: 42vw; left: 10%; top: -18%; background: radial-gradient(circle, rgba(79,124,255,0.28), transparent 65%); animation: float-a 26s ease-in-out infinite; }
+#ambient-bg span:nth-child(2) { width: 36vw; height: 36vw; right: -8%; top: 30%; background: radial-gradient(circle, rgba(139,92,246,0.22), transparent 65%); animation: float-b 32s ease-in-out infinite; }
+#ambient-bg span:nth-child(3) { width: 30vw; height: 30vw; left: 30%; bottom: -20%; background: radial-gradient(circle, rgba(16,185,129,0.12), transparent 65%); animation: float-a 38s ease-in-out infinite reverse; }
+body.zen-active #ambient-bg { display: none; }
+#main-app { z-index: 1; }
+
+/* Page changes slide in gently; cards on the page arrive one after another. */
+.app-view:not(.hidden) { animation: view-in 0.45s var(--ease-out) both; }
+.app-view:not(.hidden) .glass-card { animation: rise-in 0.55s var(--ease-out) backwards; }
+.app-view:not(.hidden) .glass-card:nth-of-type(2) { animation-delay: 0.06s; }
+.app-view:not(.hidden) .glass-card:nth-of-type(3) { animation-delay: 0.12s; }
+.app-view:not(.hidden) .grid > *:nth-child(2) .glass-card, .app-view:not(.hidden) .grid > .glass-card:nth-child(2) { animation-delay: 0.08s; }
+.app-view:not(.hidden) .grid > *:nth-child(3) .glass-card, .app-view:not(.hidden) .grid > .glass-card:nth-child(3) { animation-delay: 0.16s; }
+#main-header { animation: fade-in 0.6s ease both; }
+.wave { transform-origin: 70% 70%; animation: wave 2.4s ease-in-out 0.6s 1; }
+
+/* Sidebar: the menu scrolls on short windows, the profile card always stays visible. */
+#sidebar { position: relative; }
+.sidebar-scroll { scrollbar-width: none; }
+.sidebar-scroll::-webkit-scrollbar { width: 0; }
+.user-card { transition: border-color 0.25s ease, background-color 0.25s ease; }
+.user-card:hover { border-color: rgba(129,140,248,0.35); background-color: rgba(22,26,36,0.95); }
+@media (max-height: 640px) {
+    #main-nav .nav-btn { padding-top: 0.45rem; padding-bottom: 0.45rem; }
+    #sidebar .user-card { padding: 0.5rem; }
+}
+
+/* Buttons feel tactile: a soft lift on hover and a press on click. */
+button { transition-property: color, background-color, border-color, box-shadow, transform, opacity; transition-duration: 0.2s; }
+button:not(:disabled):active { transform: scale(0.97); }
+.bg-accent { background-image: linear-gradient(135deg, var(--accent), var(--accent-2)); }
+.bg-accent:not(.nav-btn):hover { box-shadow: 0 10px 26px -10px var(--accent-glow); filter: brightness(1.08); }
+.bg-emerald-500:hover { box-shadow: 0 10px 26px -10px rgba(16,185,129,0.55); }
+button.bg-white:hover { box-shadow: 0 10px 26px -12px rgba(255,255,255,0.35); }
+
+/* Inputs get a soft focus ring instead of a hard outline. */
+input:not([type=checkbox]):not([type=range]), select, textarea { transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease; }
+input:not([type=checkbox]):not([type=range]):focus, select:focus, textarea:focus { border-color: var(--accent) !important; box-shadow: 0 0 0 4px rgba(79,124,255,0.16); }
+input:not([type=checkbox]):not([type=range]):focus-visible, select:focus-visible, textarea:focus-visible { outline: none; }
+
+/* Progress bar gets a moving shine. */
+#progress-bar-fill { position: relative; overflow: hidden; background-image: linear-gradient(90deg, #3b82f6, #6366f1, #a855f7) !important; }
+
+/* Toast: slides in from the top right and fully leaves the screen when done. */
+#toast {
+    background: linear-gradient(135deg, rgba(16,185,129,0.95), rgba(5,150,105,0.95));
+    box-shadow: 0 18px 40px -12px rgba(16,185,129,0.5), inset 0 1px 0 rgba(255,255,255,0.2);
+    transform: translateY(-16px) scale(0.96); opacity: 0; visibility: hidden; pointer-events: none;
+    transition: transform 0.35s var(--ease-out), opacity 0.25s ease, visibility 0s linear 0.35s;
+}
+#toast.toast-error {
+    background: linear-gradient(135deg, rgba(239,68,68,0.96), rgba(185,28,28,0.96));
+    box-shadow: 0 18px 40px -12px rgba(239,68,68,0.5), inset 0 1px 0 rgba(255,255,255,0.2);
+}
+#toast.show { transform: none; opacity: 1; visibility: visible; pointer-events: auto; transition: transform 0.35s var(--ease-out), opacity 0.25s ease; }
+#toast .toast-icon { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; flex-shrink: 0; border-radius: 9999px; background: rgba(255,255,255,0.2); font-size: 0.8rem; }
+
+/* Pop-up windows open with a quick scale-in and a blurred backdrop. */
+[id$="-modal"]:not(.hidden), #api-key-screen { backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); animation: fade-in 0.2s ease both; }
+[id$="-modal"]:not(.hidden) > div, #api-key-screen > div { animation: pop-in 0.3s var(--ease-out) both; }
+
+/* Tutor: a compact pill when closed, a panel when open. */
+#chat-widget { transition: box-shadow 0.3s ease, transform 0.3s var(--ease-out); animation: pop-in 0.4s var(--ease-out) both; }
+#chat-widget.chat-collapsed { width: auto; border-radius: 9999px; box-shadow: 0 14px 34px -10px rgba(79,70,229,0.65); }
+#chat-widget.chat-collapsed:hover { transform: translateY(-2px); }
+#chat-widget.chat-collapsed #chat-header { padding: 0.7rem 1.1rem; }
+#chat-widget:not(.chat-collapsed) #chat-content-wrapper { animation: fade-in 0.25s ease both; }
+body.zen-active #chat-widget { display: none !important; }
+
+/* Mobile bar: frosted, with a clear active pill. */
+#mobile-nav { background: rgba(10,11,16,0.85) !important; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); scrollbar-width: none; }
+#mobile-nav::-webkit-scrollbar { display: none; }
+@media (max-width: 767px) {
+    #chat-widget { bottom: 5rem; right: 1rem; }
+    #toast { left: 1rem; right: 1rem; max-width: none; }
+}
+
+/* Login page: drifting colour blobs. */
+#login-screen .blur-\[120px\] { animation: float-a 22s ease-in-out infinite; }
+#login-screen .blur-\[120px\]:nth-child(2) { animation: float-b 26s ease-in-out infinite; }
+#login-screen form:not(.hidden) { animation: view-in 0.4s var(--ease-out) both; }
+
+@media (prefers-reduced-motion: reduce) {
+    #ambient-bg span, .text-gradient, #progress-bar-fill::after { animation: none !important; }
+}
+
+/* Clickable cards lift slightly under the pointer. */
+.glass-card.cursor-pointer:hover, .glass-card[onclick]:hover { transform: translateY(-3px); }
+
+/* --- Board Paper Maker: ICSE paper layout (printed and on screen) ------------------------- */
+#printable-paper-area .icse-paper { font-family: "Times New Roman", Times, serif; color: #000; font-size: 14px; line-height: 1.55; }
+#printable-paper-area .icse-notice { font-size: 11px; font-style: italic; border: 1px solid #999; padding: 6px 8px; margin-bottom: 16px; }
+#printable-paper-area .icse-head { text-align: center; }
+#printable-paper-area .icse-board { font-size: 12px; letter-spacing: .08em; }
+#printable-paper-area .icse-title { font-weight: 700; font-size: 18px; margin: 6px 0 10px; white-space: normal; }
+#printable-paper-area .icse-meta { display: flex; justify-content: space-between; font-weight: 700; border-top: 1px solid #000; border-bottom: 1px solid #000; padding: 4px 0; }
+#printable-paper-area .icse-instr { text-align: left; margin: 10px 0 0 0; }
+#printable-paper-area .icse-instr-row { display: flex; gap: 6px; margin-bottom: 4px; }
+#printable-paper-area .icse-instr-num { flex: 0 0 1.6em; text-align: right; }
+/* Maths: Tailwind makes every <svg> a block, which pushed formulas onto their own line and made them overlap. */
+#printable-paper-area mjx-container[jax="SVG"] > svg { display: inline-block; }
+/* MathJax's hidden screen-reader copy of each formula is as wide as the formula and made the paper scroll sideways. */
+#printable-paper-area mjx-assistive-mml { max-width: 100%; }
+#printable-paper-area mjx-container:not([display="true"]) { display: inline-block !important; margin: 0 !important; max-width: 100%; }
+#printable-paper-area .icse-opts > div { min-width: 0; overflow-wrap: anywhere; padding: 2px 0; }
+#printable-paper-area .icse-rule { border-top: 3px double #000; margin: 10px 0 14px; }
+#printable-paper-area .icse-stitle { text-align: center; font-weight: 700; margin: 18px 0 2px; }
+#printable-paper-area .icse-sheading { text-align: center; font-weight: 700; text-decoration: underline; margin-bottom: 2px; }
+#printable-paper-area .icse-rubric { text-align: center; font-style: italic; margin-bottom: 10px; }
+#printable-paper-area .icse-q { margin-bottom: 14px; }
+#printable-paper-area .icse-qhead { font-weight: 700; margin-top: 8px; justify-content: space-between; }
+#printable-paper-area .icse-qinstr { margin: 2px 0 4px; }
+#printable-paper-area .icse-intro { margin: 4px 0 8px; padding: 6px 10px; border-left: 2px solid #555; white-space: normal; overflow-wrap: anywhere; }
+#printable-paper-area .icse-line { display: flex; gap: 8px; align-items: baseline; }
+#printable-paper-area .icse-label { flex: 0 0 auto; min-width: 2.6em; white-space: nowrap; }
+#printable-paper-area .icse-ref { flex-basis: 4.5em; font-weight: 700; }
+#printable-paper-area .icse-text { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+#printable-paper-area .icse-marks { flex: 0 0 auto; font-weight: 700; padding-left: 12px; }
+#printable-paper-area .icse-part { margin: 6px 0; page-break-inside: avoid; break-inside: avoid; }
+#printable-paper-area .icse-sub { padding-left: 2.6em; margin-top: 3px; }
+#printable-paper-area .icse-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 16px; padding-left: 3.2em; margin-top: 2px; }
+#printable-paper-area .icse-end { text-align: center; margin: 18px 0; letter-spacing: .3em; }
+#printable-paper-area .icse-map-page { page-break-before: always; break-before: page; text-align: center; }
+#printable-paper-area .icse-map-img { display: block; width: 100%; max-width: 760px; height: auto; margin: 8px auto 0; border: 1px solid #000; }
+#printable-paper-area .icse-answers { border-top: 2px solid #000; padding-top: 6px; page-break-before: always; break-before: page; }
+#printable-paper-area .icse-answers .icse-line { margin: 4px 0; }
+#printable-paper-area .icse-ans-q { margin-bottom: 10px; }
+#printable-paper-area .icse-ans { display: flex; gap: 10px; align-items: flex-start; padding: 5px 0; border-bottom: 1px dotted #bbb; page-break-inside: avoid; break-inside: avoid; }
+#printable-paper-area .icse-ans-ref { flex: 0 0 5.5em; font-weight: 700; }
+#printable-paper-area .icse-ans-body { flex: 1 1 auto; min-width: 0; }
+#printable-paper-area .icse-ans-total { flex: 0 0 auto; font-weight: 700; min-width: 2.5em; text-align: right; }
+#printable-paper-area .icse-step { display: flex; gap: 12px; justify-content: space-between; align-items: baseline; }
+#printable-paper-area .icse-step-text { flex: 1 1 auto; min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+#printable-paper-area .icse-step-mark { flex: 0 0 auto; font-style: italic; color: #333; }
+#printable-paper-area .icse-code .icse-step-text { font-family: "Courier New", Courier, monospace; font-size: 12.5px; }
+@media (max-width: 640px) { #printable-paper-area .icse-ans { flex-wrap: wrap; } #printable-paper-area .icse-ans-ref { flex-basis: 100%; } }
+@media (max-width: 640px) { #printable-paper-area .icse-opts { grid-template-columns: 1fr; } }
+
+/* Phones: the closed tutor is a small round button, so it does not sit on top of the page. */
+@media (max-width: 767px) {
+    #chat-widget.chat-collapsed #chat-header { padding: 0.75rem; }
+    #chat-widget.chat-collapsed .tutor-label, #chat-widget.chat-collapsed #chat-toggle { display: none; }
+    #main-content-area { padding-bottom: 9rem; }
+}
+/* Laptops: leave room at the end of each page so the closed tutor never hides the last buttons. */
+@media (min-width: 768px) {
+    #main-content-area > section.app-view { padding-bottom: 6rem; }
+}
+
+/* The phone menu bar belongs to the app: never show it over sign-in, sign-up or profile setup. */
+body:not(.signed-in) #mobile-nav { display: none !important; }
+/* Tall windows on short phones: centre when they fit, scroll when they don't (no cut-off top). */
+#api-key-screen > div { margin-top: auto; margin-bottom: auto; }
+
+/* The Tutor button stays out of the way of pop-up windows (quizzes, paper set-up...) and the yes/no box. */
+body:has([id$="-modal"]:not(.hidden)) #chat-widget.chat-collapsed,
+body:has(.sf-confirm) #chat-widget.chat-collapsed,
+body:has(#quiz-modal:not(.hidden)) #chat-widget,
+body:has([id$="-modal"]:not(.hidden)) #sf-install,
+body:has(.sf-confirm) #sf-install,
+body:not(.signed-in) #sf-install { display: none !important; }
+
+/* =====================================================================================
+   v5 calm theme (2026-12-07): one accent colour, flat neutral surfaces, no glows or
+   gradients. Green, amber and red are kept only where they mean done, warning or wrong.
+   These rules come last on purpose so they win over the older v4 effects above.
+   ===================================================================================== */
+:root { --accent-2: var(--accent); --accent-glow: transparent; --accent-text: #8aa4ff; }
+
+/* Flat background: no drifting colour blobs. */
+#ambient-bg { display: none !important; }
+
+/* Cards: one flat surface, one hairline border, one soft shadow, no hover glow. */
+.glass-card {
+    background: var(--surface) !important;
+    backdrop-filter: none; -webkit-backdrop-filter: none;
+    border: 1px solid var(--border) !important;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.35);
+}
+.glass-card:hover { border-color: var(--border); box-shadow: 0 1px 2px rgba(0,0,0,0.35); }
+.glass-card.cursor-pointer:hover, .glass-card[onclick]:hover { transform: none; border-color: #353b4a !important; }
+.app-view:not(.hidden) .glass-card { animation: none; }
+
+/* Accent is a solid colour everywhere (no blue-to-purple gradient). */
+.bg-accent { background-image: none !important; background-color: var(--accent) !important; }
+.bg-accent:not(.nav-btn):hover { box-shadow: none; filter: brightness(1.1); }
+.bg-emerald-500:hover, button.bg-white:hover { box-shadow: none; }
+.text-gradient { background: none; -webkit-text-fill-color: currentColor; color: var(--accent-text); }
+#progress-bar-fill { background-image: none !important; background-color: var(--accent) !important; }
+
+/* Sidebar: quiet active item with an accent bar instead of a glowing gradient pill. */
+.nav-btn:hover, .nav-btn.active { transform: none; }
+.nav-btn.active {
+    background-image: none;
+    background-color: rgba(79,124,255,0.12);
+    color: #fff;
+    box-shadow: inset 3px 0 0 var(--accent);
+}
+.nav-btn.active svg { color: var(--accent-text) !important; }
+#mobile-nav .nav-btn.active { box-shadow: inset 0 -2px 0 var(--accent); }
+.user-card:hover { border-color: var(--border); background-color: rgba(22,26,36,0.7); }
+
+/* Inputs: thin accent border on focus, no glow. */
+input:not([type=checkbox]):not([type=range]):focus, select:focus, textarea:focus { box-shadow: 0 0 0 1px var(--accent); }
+.chapter-check:checked, .type-check:checked, .paper-chapter-check:checked { box-shadow: none; }
+input[type=range]::-webkit-slider-thumb { box-shadow: none; }
+
+/* Toast: neutral card with a coloured dot, not a bright green slab. */
+#toast { background: var(--surface-highlight); border: 1px solid var(--border); box-shadow: 0 8px 24px -10px rgba(0,0,0,0.8); }
+#toast .toast-icon { background: rgba(16,185,129,0.18); color: #6ee7b7; }
+#toast.toast-error { background: var(--surface-highlight); border-color: rgba(239,68,68,0.45); box-shadow: 0 8px 24px -10px rgba(0,0,0,0.8); }
+#toast.toast-error .toast-icon { background: rgba(239,68,68,0.18); color: #fca5a5; }
+
+/* Tutor pill: plain accent, no purple glow. */
+#chat-widget.chat-collapsed { box-shadow: 0 6px 18px -8px rgba(0,0,0,0.8); }
+#chat-widget { box-shadow: 0 12px 32px -12px rgba(0,0,0,0.85); }
+
+/* Pop-ups: a plain dim backdrop, no blur. */
+[id$="-modal"]:not(.hidden), #api-key-screen { backdrop-filter: none; -webkit-backdrop-filter: none; }
+
+/* Login page: no moving blobs. */
+#login-screen .blur-\[120px\] { display: none; }
+
+/* Flashcards: same surfaces as the rest of the app. */
+.flashcard-front { background: var(--surface-highlight); }
+.flashcard-back { background: var(--surface); color: #dbe4ff; border-color: rgba(79,124,255,0.4); }
+
+/* Sign-in page: a still, soft wash of colour on the left and three tinted feature cards. */
+#login-art {
+    background:
+        radial-gradient(60% 50% at 15% 10%, rgba(79,124,255,0.32), transparent 70%),
+        radial-gradient(50% 45% at 90% 95%, rgba(45,212,191,0.18), transparent 70%),
+        linear-gradient(180deg, #0d1120, #090b13);
+}
+#login-art .text-gradient { color: #9db3ff; }
+.login-feature { display: flex; align-items: center; gap: 0.9rem; padding: 0.8rem 1rem; border-radius: 0.9rem;
+    background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); }
+.login-feature b { display: block; color: #fff; font-size: 0.9rem; font-weight: 600; }
+.login-feature small { display: block; color: #9ca3af; font-size: 0.8rem; margin-top: 1px; }
+.login-chip { width: 2.5rem; height: 2.5rem; flex-shrink: 0; display: grid; place-items: center; border-radius: 0.7rem; }
+.chip-blue  { background: rgba(79,124,255,0.16); color: #8aa4ff; }
+.chip-teal  { background: rgba(45,212,191,0.14); color: #5eead4; }
+.chip-amber { background: rgba(251,191,36,0.14); color: #fcd34d; }

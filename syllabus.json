@@ -1,0 +1,294 @@
+{
+  "Mathematics": [
+    "GST",
+    "Banking",
+    "Linear Inequations",
+    "Quadratic Equations",
+    "Ratio & Proportion",
+    "Factorisation of Polynomials",
+    "Matrices",
+    "Arithmetic Progression",
+    "Geometric Progression",
+    "Coordinate Geometry: Reflection",
+    "Coordinate Geometry: Distance & Section Formula",
+    "Coordinate Geometry: Equation of a Line",
+    "Similarity",
+    "Circles",
+    "Tangents & Intersecting Chords",
+    "Mensuration: Cylinder, Cone, Sphere",
+    "Trigonometric Identities",
+    "Heights & Distances",
+    "Statistics",
+    "Probability"
+  ],
+  "Physics": [
+    "Force",
+    "Work, Energy & Power",
+    "Light: Refraction at Plane Surfaces",
+    "Light: Lenses",
+    "Light: Prisms & Dispersion",
+    "Sound",
+    "Current Electricity",
+    "Electrical Power & Household Circuits",
+    "Electromagnetism",
+    "Calorimetry",
+    "Radioactivity"
+  ],
+  "Chemistry": [
+    "Periodic Table Properties",
+    "Chemical Bonding",
+    "Acids, Bases & Salts",
+    "Analytical Chemistry",
+    "Mole Concept & Stoichiometry",
+    "Electrolysis",
+    "Metallurgy",
+    "Study of Compounds: HCl",
+    "Study of Compounds: NH3",
+    "Study of Compounds: HNO3",
+    "Study of Compounds: H2SO4",
+    "Organic Chemistry: Alkanes & Alkenes",
+    "Organic Chemistry: Alkynes & Alcohols"
+  ],
+  "Biology": [
+    "Cell Cycle & Cell Division",
+    "Genetics: Basic Fundamentals",
+    "Absorption by Roots",
+    "Transpiration",
+    "Photosynthesis",
+    "Circulatory System",
+    "Excretory System",
+    "Nervous System",
+    "Sense Organs: Eye & Ear",
+    "Endocrine System",
+    "Reproductive System",
+    "Population",
+    "Pollution"
+  ],
+  "English Literature": [
+    "Drama: Julius Caesar (Act 3)",
+    "Drama: Julius Caesar (Act 4)",
+    "Drama: Julius Caesar (Act 5)",
+    "Prose: With the Photographer",
+    "Prose: The Elevator",
+    "Prose: The Girl Who Can",
+    "Prose: The Pedestrian",
+    "Prose: The Last Lesson",
+    "Poetry: Haunted Houses",
+    "Poetry: The Glove and the Lions",
+    "Poetry: When Great Trees Fall",
+    "Poetry: A Considerable Speck",
+    "Poetry: The Power of Music"
+  ],
+  "English Language": [
+    "Composition & Essay Writing",
+    "Letter Writing (Formal)",
+    "Letter Writing (Informal)",
+    "Notice Writing",
+    "Email Writing",
+    "Comprehension Passages",
+    "Functional Grammar"
+  ],
+  "History & Civics": [
+    "Civics: The Union Legislature",
+    "Civics: The Union Executive",
+    "Civics: The Judiciary",
+    "History: The First War of Independence (1857)",
+    "History: Growth of Nationalism",
+    "History: First Phase of the Indian National Movement",
+    "History: Second Phase",
+    "History: WWI",
+    "History: Rise of Dictatorships",
+    "History: WWII",
+    "History: The UN"
+  ],
+  "Geography": [
+    "Topographical Maps",
+    "Map of India",
+    "Location, Extent & Physical Features",
+    "Climate of India",
+    "Soil Resources",
+    "Natural Vegetation",
+    "Water Resources",
+    "Mineral & Energy Resources",
+    "Agriculture",
+    "Manufacturing Industries",
+    "Transport",
+    "Waste Management"
+  ],
+  "Computer Applications": [
+    "Revision of Class IX",
+    "Class as the Basis of all Computation",
+    "User-defined Methods",
+    "Constructors",
+    "Library Classes",
+    "Encapsulation",
+    "Arrays (1D)",
+    "Arrays (2D)",
+    "String Handling"
+  ],
+  "Second Language (Hindi)": [
+    "Sahitya Sagar: Short Stories",
+    "Sahitya Sagar: Poems",
+    "Naya Rasta",
+    "Ekanki Sanchay",
+    "Grammar & Composition"
+  ],
+  "Second Language (Tamil)": [
+    "Prose (Urainadai)",
+    "Poetry (Seyyul)",
+    "Non-Detailed (Thunaipaadam)",
+    "Grammar (Ilakkanam)",
+    "Letter Writing & Essay"
+  ],
+  "Second Language (French)": [
+    "Reading Comprehension",
+    "Directed Writing",
+    "Grammar: Tenses & Verbs",
+    "Vocabulary & Translation"
+  ],
+  "Art (Group III)": [
+    "Still Life Drawing",
+    "Nature Drawing",
+    "Original Composition"
+  ],
+  "Second Language (Bengali)": [
+    "Prose (textbook)",
+    "Poetry (textbook)",
+    "Composition",
+    "Letter Writing",
+    "Comprehension",
+    "Grammar"
+  ],
+  "Second Language (Kannada)": [
+    "Prose (textbook)",
+    "Poetry (textbook)",
+    "Composition",
+    "Letter Writing",
+    "Comprehension",
+    "Grammar"
+  ],
+  "Second Language (Malayalam)": [
+    "Prose (textbook)",
+    "Poetry (textbook)",
+    "Composition",
+    "Letter Writing",
+    "Comprehension",
+    "Grammar"
+  ],
+  "Second Language (Marathi)": [
+    "Prose (textbook)",
+    "Poetry (textbook)",
+    "Composition",
+    "Letter Writing",
+    "Comprehension",
+    "Grammar"
+  ],
+  "Second Language (Telugu)": [
+    "Prose (textbook)",
+    "Poetry (textbook)",
+    "Composition",
+    "Letter Writing",
+    "Comprehension",
+    "Grammar"
+  ],
+  "Second Language (Sanskrit)": [
+    "Prose (textbook)",
+    "Poetry (textbook)",
+    "Composition",
+    "Letter Writing",
+    "Comprehension",
+    "Grammar"
+  ],
+  "Second Language (Spanish)": [
+    "Reading Comprehension",
+    "Directed Writing",
+    "Composition",
+    "Grammar: Tenses & Verbs",
+    "Grammar: Vocabulary & Usage"
+  ],
+  "Second Language (German)": [
+    "Reading Comprehension",
+    "Directed Writing",
+    "Composition",
+    "Grammar: Tenses & Verbs",
+    "Grammar: Vocabulary & Usage"
+  ],
+  "Economics": [
+    "Factors of Production: Land & Labour",
+    "Factors of Production: Capital & Entrepreneur",
+    "Theory of Demand",
+    "Elasticity of Demand",
+    "Theory of Supply",
+    "Market",
+    "Commercial Banks",
+    "Central Bank",
+    "Money & Inflation",
+    "Public Finance: Public Expenditure",
+    "Public Finance: Taxation",
+    "Consumer Awareness"
+  ],
+  "Commercial Studies": [
+    "Stakeholders in Commercial Organisations",
+    "Marketing & Sales",
+    "Advertising & Sales Promotion",
+    "Consumer Protection",
+    "E-Commerce",
+    "Capital & Sources of Finance",
+    "Budgeting",
+    "Banking",
+    "Insurance",
+    "Human Resource Management",
+    "Recruitment, Selection & Training"
+  ],
+  "Environmental Science": [
+    "Ecosystems",
+    "Biodiversity",
+    "Natural Resources",
+    "Pollution: Air & Water",
+    "Pollution: Soil & Noise",
+    "Global Environmental Issues",
+    "Sustainable Development",
+    "Disaster Management",
+    "Environmental Laws"
+  ],
+  "Physical Education": [
+    "Physical Fitness & Health",
+    "Sports Training",
+    "Sports Injuries & First Aid",
+    "Cricket",
+    "Football",
+    "Hockey",
+    "Basketball",
+    "Volleyball",
+    "Badminton",
+    "Athletics"
+  ],
+  "Home Science": [
+    "Food & Nutrition",
+    "Meal Planning",
+    "Food Preservation",
+    "Textiles & Clothing",
+    "Home Management",
+    "Consumer Education",
+    "Child Development",
+    "Health & Hygiene"
+  ],
+  "Economic Applications": [
+    "Economic Systems",
+    "Demand & Supply",
+    "Market Structures",
+    "Money & Banking",
+    "Inflation",
+    "Public Finance",
+    "Indian Economy"
+  ],
+  "Commercial Applications": [
+    "Marketing",
+    "Advertising",
+    "Banking",
+    "Insurance",
+    "Basics of Accounting",
+    "Human Resources",
+    "E-Commerce"
+  ]
+}

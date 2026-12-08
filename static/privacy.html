@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy note · StudyFlow</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <style>
+        :root { --background: #07080d; --surface: #0f1118; --border: #252a36; --accent: #4f7cff; }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--background); color: #d1d5db; font: 16px/1.65 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+        main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+        .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+        h1 { color: #fff; font-size: 28px; margin: 0 0 6px; }
+        h2 { color: #fff; font-size: 18px; margin: 28px 0 8px; }
+        p, li { margin: 0 0 10px; }
+        ul { padding-left: 20px; margin: 0 0 10px; }
+        .muted { color: #9ca3af; font-size: 14px; }
+        a { color: var(--accent); }
+        .back { display: inline-block; margin-bottom: 20px; font-weight: 700; text-decoration: none; }
+        .box { border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; background: #161a24; }
+    </style>
+</head>
+<body>
+<main>
+    <a class="back" href="/">&larr; Back to StudyFlow</a>
+    <div class="card">
+        <h1>Privacy note</h1>
+        <p class="muted">Last updated 7 December 2026. Written to be read by students and parents.</p>
+
+        <div class="box">
+            <p><b>In short:</b> StudyFlow keeps only what it needs to run your study plan. We don't show ads, we don't sell your data, and you can download or delete everything at any time from Settings.</p>
+        </div>
+
+        <h2>If you are under 18</h2>
+        <p>A parent or guardian must read this note and agree before you create an account. When you sign up, you'll be asked to confirm that they have.</p>
+
+        <h2>What StudyFlow saves</h2>
+        <ul>
+            <li>Your name, email, age and class.</li>
+            <li>Your password, stored only in scrambled (hashed) form, so nobody can read it, including us.</li>
+            <li>Your study plan: subjects, chapters, calendar, exam dates, free times and settings.</li>
+            <li>What you do in StudyFlow: when you sign in, study time, quiz and paper scores, mistakes, flashcards and streaks.</li>
+            <li>Notes and timetable photos you choose to upload.</li>
+            <li>Your Google Gemini key, only if you tick "Remember this key". It is kept on the server and is never shown in your browser.</li>
+        </ul>
+        <p>We don't use advertising or tracking cookies. Your browser only keeps a sign-in token so you stay signed in.</p>
+
+        <h2>Who can see it</h2>
+        <ul>
+            <li><b>You.</b> Only you can see your account in StudyFlow. Other students can't.</li>
+            <li><b>The person who runs StudyFlow.</b> They see a progress sheet with each student's name, email, class, when they used StudyFlow, what they did and their scores. They use it to improve StudyFlow and to help students who get stuck.</li>
+            <li><b>Your parent or guardian,</b> if you share the weekly parent report with them.</li>
+        </ul>
+
+        <h2>The AI features</h2>
+        <p>Quizzes, marking, explanations and practice papers use Google's Gemini AI with your own free key. The text, notes or photos you send to the AI go to Google under your key, and Google's own terms apply. With a free key, Google may use what you send to improve its products. So please don't type personal details, like your address or phone number, into AI questions.</p>
+
+        <h2>Where it is stored</h2>
+        <p>StudyFlow runs on Render's servers in the United States. A backup copy is kept on Backblaze in Canada, so nothing is lost if the server restarts. The progress sheet is kept in Google Sheets. Connections to StudyFlow are encrypted (HTTPS).</p>
+
+        <h2>How long it is kept</h2>
+        <p>Your data is kept for as long as you have an account. When you delete your account, your data is removed from StudyFlow and from the progress sheet straight away. Backup copies are cleared on their own within about a week.</p>
+
+        <h2>Your choices</h2>
+        <ul>
+            <li><b>Download your data:</b> Settings &rarr; Your data &rarr; Download my data.</li>
+            <li><b>Delete your account and data:</b> Settings &rarr; Your data &rarr; Delete my account and data.</li>
+            <li><b>Forget your saved AI key:</b> on the AI key screen, choose "Forget this key".</li>
+            <li><b>Change your details:</b> Settings &rarr; Profile.</li>
+        </ul>
+
+        <h2>Questions</h2>
+        <p id="contact-line">If you or your parent have a question about your data, or want something corrected or removed, please get in touch.</p>
+    </div>
+</main>
+<script src="privacy.js"></script>
+</body>
+</html>
