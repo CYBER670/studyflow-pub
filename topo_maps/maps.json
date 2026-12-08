@@ -1,0 +1,184 @@
+{
+ "_note": "Map extracts for Geography Question 1, built by topo_maps/build_topo_maps.py. de/dn: the paper's grid number = the sheet's own number + this offset. window: [first easting, last easting, first northing, last northing] in the paper's numbers (northings past 99 carry on as 100, 101...). official: the paper uses CISCE's own published extract (page 1 of that specimen answer key PDF), which covers the same sheet edition and grid numbers.",
+ "maps": {
+  "icse-2017-502": {
+   "sheet": "G43S10",
+   "de": 0,
+   "dn": 0,
+   "window": [
+    1,
+    11,
+    1,
+    11
+   ],
+   "title": "ICSE 2017 board paper, Geography",
+   "grid": [
+    2,
+    11,
+    1,
+    11
+   ]
+  },
+  "icse-2018-502": {
+   "sheet": "G43S7",
+   "de": 54.15,
+   "dn": -2.5,
+   "window": [
+    89,
+    99,
+    80,
+    90
+   ],
+   "title": "ICSE 2018 board paper, Geography"
+  },
+  "icse-2019-502": {
+   "sheet": "G43S10",
+   "de": 0,
+   "dn": 0,
+   "window": [
+    15,
+    25,
+    14,
+    24
+   ],
+   "title": "ICSE 2019 board paper, Geography"
+  },
+  "icse-2020-502": {
+   "sheet": "G43S10",
+   "de": 0,
+   "dn": 0,
+   "window": [
+    1,
+    11,
+    18,
+    28
+   ],
+   "title": "ICSE 2020 board paper, Geography"
+  },
+  "icse-2023-502": {
+   "sheet": "G43S7",
+   "official": "specimen/2025/icse-specimen-2025-502-key.pdf",
+   "title": "ICSE 2023 board paper, Geography",
+   "grid": [
+    22,
+    32,
+    2,
+    12
+   ]
+  },
+  "icse-2024-502": {
+   "sheet": "G43S7",
+   "de": -1.5,
+   "dn": 9.0,
+   "window": [
+    33,
+    43,
+    89,
+    99
+   ],
+   "title": "ICSE 2024 board paper, Geography"
+  },
+  "icse-2025-502": {
+   "sheet": "G43S10",
+   "official": "specimen/2026/icse-specimen-2026-502-key.pdf",
+   "title": "ICSE 2025 board paper, Geography",
+   "grid": [
+    61,
+    71,
+    27,
+    37
+   ]
+  },
+  "icse-2025-improvement-502": {
+   "sheet": "G43S10",
+   "official": "specimen/2026/icse-specimen-2026-502-key.pdf",
+   "title": "ICSE 2025 improvement paper, Geography",
+   "grid": [
+    61,
+    71,
+    27,
+    37
+   ]
+  },
+  "icse-2026-502": {
+   "sheet": "G43S7",
+   "de": -1.2,
+   "dn": 9.34,
+   "window": [
+    30,
+    40,
+    94,
+    104
+   ],
+   "title": "ICSE 2026 board paper, Geography"
+  },
+  "icse-specimen-2017-502": {
+   "sheet": "G43S7",
+   "de": 54.15,
+   "dn": -2.5,
+   "window": [
+    91,
+    101,
+    73,
+    83
+   ],
+   "title": "ICSE 2017 specimen paper, Geography"
+  },
+  "icse-specimen-2018-502": {
+   "sheet": "G43S10",
+   "de": 0,
+   "dn": 0,
+   "window": [
+    11,
+    21,
+    13,
+    23
+   ],
+   "title": "ICSE 2018 specimen paper, Geography"
+  },
+  "icse-specimen-2024-502": {
+   "sheet": "G43S7",
+   "official": "specimen/2025/icse-specimen-2025-502-key.pdf",
+   "title": "ICSE 2024 specimen paper, Geography",
+   "grid": [
+    22,
+    32,
+    2,
+    12
+   ]
+  },
+  "icse-specimen-2025-502": {
+   "sheet": "G43S7",
+   "official": "specimen/2025/icse-specimen-2025-502-key.pdf",
+   "title": "ICSE 2025 specimen paper, Geography",
+   "grid": [
+    22,
+    32,
+    2,
+    12
+   ]
+  },
+  "icse-specimen-2026-502": {
+   "sheet": "G43S10",
+   "official": "specimen/2026/icse-specimen-2026-502-key.pdf",
+   "title": "ICSE 2026 specimen paper, Geography",
+   "grid": [
+    61,
+    71,
+    27,
+    37
+   ]
+  },
+  "icse-specimen-2027-502": {
+   "sheet": "G43S10",
+   "official": "specimen/2026/icse-specimen-2026-502-key.pdf",
+   "title": "ICSE 2027 specimen paper, Geography",
+   "grid": [
+    61,
+    71,
+    27,
+    37
+   ]
+  }
+ }
+}
