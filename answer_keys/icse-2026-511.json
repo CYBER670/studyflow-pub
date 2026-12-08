@@ -1,0 +1,336 @@
+{
+ "paper_id": "icse-2026-511",
+ "source": "ai",
+ "generated_at": "2026-12-06T13:20:07",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(a) −1 [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(c) 18% [1]",
+   "marking": "",
+   "chapter": "GST",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(d) 9 [1]",
+   "marking": "",
+   "chapter": "Arithmetic Progression",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(d) both ₹18,000 [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(a) y = 6 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Reflection",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(b) ₹15 [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(c) √3 : 2 [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(d) 130° [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(c) real, distinct and irrational (D = 72, not a perfect square) [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(b) (A) is false, (R) is true. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(a) 3 : 8 [1]",
+   "marking": "",
+   "chapter": "Ratio & Proportion",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(b) −16 [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(a) (x, y) [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Reflection",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(d) not possible [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(c) Both (A) and (R) are true, and (R) is the correct reason for (A). [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 4.0,
+   "answer": "Using the given terms, common difference d = 18 [1]\nFirst term a = 6 [1]\nS₁₀ = 10/2 × [2 × 6 + 9 × 18] [1]\nS₁₀ = 5 × 174 = 870 [1]",
+   "marking": "",
+   "chapter": "Arithmetic Progression",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 4.0,
+   "answer": "AB = [0  3a − 5; 4  5a − 15] [2]\nComparing with the given matrix, b = 0 [1]\nand 3a − 5 = 7 gives a = 4 [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 4.0,
+   "answer": "∠CBA = 90° (angle in a semicircle) [1]\n∠DBC = x (alternate segment theorem) [1]\nIn the triangle, 32° + x + 90° + x = 180°, so x = 29° [1]\ny = 90° − 29° = 61° [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 4.0,
+   "answer": "Putting x = 2 in the polynomial and equating the remainder to 0 gives k = 2 [1 + 1]\nDividing by (x − 2) gives 2x² + 7x + 3 = (2x + 1)(x + 3) [1]\nPolynomial = (x − 2)(2x + 1)(x + 3) [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 4.0,
+   "answer": "Height of the box h = 14 cm [1]\nVolume of the cylinder = πr²h = 269.5 cm³ [1]\nVolume of the hemisphere = (2/3)πr³ = 89.83 cm³ [1]\nLiquid it can hold = 269.5 − 89.83 ≈ 179.67 ≈ 180 cm³ [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 5.0,
+   "answer": "Draw BC = 5 cm and complete the equilateral triangle ABC with AB = AC = 5 cm [1]\nDraw the perpendicular bisectors of two sides; they meet at the circumcentre O [1]\nDraw the circumcircle with centre O and radius OA [1]\nDraw the bisector of ∠ABC to meet the circle at D; join AD and CD [1]\nABCD is a kite (AB = BC and AD = DC; BD is a diameter, so ∠BAD = ∠BCD = 90°) [1]",
+   "marking": "construction; steps of construction carry the marks",
+   "chapter": "Circles",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(i)",
+   "marks": 3.0,
+   "answer": "Write sec θ = 1/cos θ and cosec θ = 1/sin θ and take the LCM [1]\nUse sin²θ + cos²θ = 1 [1]\nSimplify to reach the RHS [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 3.0,
+   "answer": "Price after discount = ₹21,600 [1]\nGST = 12% of 21,600 = ₹2,592 (CGST ₹1,296 + SGST ₹1,296) [1]\nAmount paid = 21,600 + 2,592 = ₹24,192 [1]",
+   "marking": "",
+   "chapter": "GST",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 4.0,
+   "answer": "△ADE ~ △ABC (AA, DE ∥ BC), so DE : BC = AD : AB = 2 : 5 [1]\n△DFE ~ △CFB (vertically opposite angles and alternate angles) [1]\nar(△DFE)/ar(△CFB) = (DE/BC)² = 4/25 [1]\nar(△CFB) = 16 × 25/4 = 100 cm² [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(i)",
+   "marks": 3.0,
+   "answer": "Frequencies: 6, 2, 9, 14, 12, 9, 4 (a) 13 [1]\n(b) Modal class 130–140; mode = 130 + 50/7 ≈ 137 cm [1]\n(c) 56 [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 3.0,
+   "answer": "Let P(x, 0) divide the join in the ratio k : 1 and use the y-coordinate = 0 [1]\nRatio = 1 : 5 [1]\nP = (−8, 0) [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Distance & Section Formula",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 4.0,
+   "answer": "Forming the equation: x² − 9x + 1 = 0 [1]\nx = (9 ± √77)/2 [1]\n√77 = 8.775 [1]\nx = 8.89 or 0.11 (0.113) [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(i)",
+   "marks": 3.0,
+   "answer": "Investment = ₹15,000 [1]\nRate of dividend = 9% [1]\nRate of return = 7.2% [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 3.0,
+   "answer": "Taking u = (x − A)/h: u = −3, −2, −1, 0, 1, 2; Σf = 100 [1]\nΣfu = −22 [1]\nMean = 28 − 1.76 = 26.24 [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 4.0,
+   "answer": "Forming the equation from the given condition [1]\n3x² − 5x − 50 = 0 [1]\n(3x + 10)(x − 5) = 0, so x = 5 (reject x = −10/3) [1]\nThe numbers are 5 and 10 [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(i)",
+   "marks": 5.0,
+   "answer": "Correct figure with both angles of elevation [1]\nBD = 100 tan 33° = 100 × 0.6494 = 64.94 m [1 + 1]\nBC = 100 tan 31° = 100 × 0.6009 = 60.09 m [1]\nHeight of the flagpole = 64.94 − 60.09 = 4.85 ≈ 5 m [1]",
+   "marking": "",
+   "chapter": "Heights & Distances",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 5.0,
+   "answer": "Cumulative frequencies: 4, 10, 20, 44, 70, 87, 95, 100 [1]\nOgive drawn with suitable scale, upper limits against c.f. [1]\nMedian (50th) ≈ 56 kg (55 + 6/26 × 5) [1]\nPercentage = 30% [1]\nWeight ≈ 63 kg (60 + 10/17 × 5) [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(i)",
+   "marks": 3.0,
+   "answer": "Vinay's interest = ₹600 [1]\nEquating Rohit's interest to Vinay's, solve for P [1]\nRohit deposits ₹700 per month [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 3.0,
+   "answer": "Divide the given terms to eliminate a [1]\nr = 2 [1]\na = 2 [1]",
+   "marking": "",
+   "chapter": "Geometric Progression",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 4.0,
+   "answer": "Triangle drawn and reflected in the x-axis: D(2, −3), E(5, −3), C(3, 0) [1]\nReflected in the y-axis: I(−2, −3), J(−5, −3), H(−3, 0) [1]\nReflected in the origin: F(−2, 3), G(−5, 3), H(−3, 0) [1]\nFigures plotted and named correctly on graph paper [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Reflection",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "9(i)",
+   "marks": 3.0,
+   "answer": "Solving the two inequations [1]\nSolution: 0 < x ≤ 30/7 (that is 4 2/7) [1]\nNumber line with an open circle at 0 and a closed circle at 30/7 [1]",
+   "marking": "",
+   "chapter": "Linear Inequations",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 3.0,
+   "answer": "(a) A(4, 8), B(−1, 2), C(6, 2) [1]\n(b) Mid-point of AC = (5, 5); slope of AB = 6/5 [1]\ny − 5 = 6/5 (x − 5), so 6x − 5y − 5 = 0 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Equation of a Line",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 4.0,
+   "answer": "Slant height of the cone l = √(7² + 24²) = 25 cm [1]\n(a) Cone CSA + base = 550 + 154 = 704; cylinder CSA + two ends = 1056 + 308 = 1364; sphere = 616 [1]\nTSA = 704 + 1364 + 616 = 2684 cm² [1]\n(b) Cost = 2684 × 0.50 = ₹1,342 [1]",
+   "marking": "solids meet only at points, so every face is painted",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "10(i)",
+   "marks": 3.0,
+   "answer": "(a) x/a = 5b/(a − b) [1]\n(b) By componendo and dividendo, (x + a)/(x − a) = (5b + a − b)/(5b − a + b) [1]\n(x + a)/(x − a) = (a + 4b)/(6b − a) [1]",
+   "marking": "",
+   "chapter": "Ratio & Proportion",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "10(ii)",
+   "marks": 3.0,
+   "answer": "(a) P(one girl) = 165/300 = 11/20 [1]\n(b) P(one or more girls) = 260/300 = 13/15 [1]\n(c) P(no boy) = 95/300 = 19/60 [1]",
+   "marking": "",
+   "chapter": "Probability",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "10(iii)",
+   "marks": 4.0,
+   "answer": "x = ∠BAC = ∠CBQ = 40° (alternate segment theorem) [1]\ny = ∠BOC = 2 × 40° = 80° (angle at the centre) [1]\nz = ∠ADC = 180° − ∠ABC = 180° − 70° = 110° (∠ABC = 70° as AB = AC; cyclic quadrilateral) [1]\nw = ∠ABO = 70° − ∠OBC = 70° − 50° = 20° [1]",
+   "marking": "",
+   "chapter": "Tangents & Intersecting Chords",
+   "choice": "Attempt any four questions from Section B"
+  }
+ ]
+}

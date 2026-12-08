@@ -1,0 +1,392 @@
+{
+ "paper_id": "icse-2026-521",
+ "source": "ai",
+ "generated_at": "2026-12-06T13:15:23",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(b) acceleration should be zero [1]\n(In dynamic equilibrium the body moves with constant velocity, so the net force and hence the acceleration are zero.)",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(c) light to chemical [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(c) 3 [1]\n(With the effort pulled upward, the free end of the string comes from the movable block, so 3 segments support the load.)",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(d) sin 60° / sin 45° [1]\n(The ray goes from A into B. Angle of incidence in A = 90° − 30° = 60°, angle of refraction in B = 90° − 45° = 45°; Aμ_B = sin i / sin r.)",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(a) Infrared radiations [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(d) his total mechanical energy remains constant. [1]\n(K.E. changes into P.E. as he climbs, but with no loss their sum stays the same.)",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(d) less than or equal to 15 cm [1]\n(Only a concave lens has a limited virtual image distance: the image always lies between the optical centre and F, reaching F (15 cm) for an object at infinity.)",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(d) Both (A) and (R) are true but (R) is not the correct explanation of (A). [1]\n(Scattering depends on wavelength: intensity of scattered light ∝ 1/λ⁴.)",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(b) L₂ [1]\n(L₂ is in parallel with the series pair L₃–L₄; L₁ is in series with everything.)",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(b) B [1]\n(B is the narrowest jar, so the same volume of water stands highest in it. Its air column is the shortest and gives the highest frequency, i.e. the shrillest note.)",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(d) remains the same [1]\n(Specific heat capacity depends only on the material.)",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(b) R₁R₂ / (R₁ + R₂) [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(a) Only 1 is aligned [1]\n(Current into the paper gives clockwise field lines (right-hand thumb rule): to the right at the top (compass 1) and downward on the right side, but compass 2 points upward.)",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(b) Substance B [1]\n(Same mass and same rate of heating, so the one that takes longest to melt (7 min) absorbs the most heat: Q = mL.)",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(c) 7 [1]\n(Mass number = protons + neutrons = 3 + 4.)",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(a)",
+   "marks": 1.0,
+   "answer": "towards the centre [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(b)",
+   "marks": 1.0,
+   "answer": "increases [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(c)",
+   "marks": 1.0,
+   "answer": "convection [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(d)",
+   "marks": 1.0,
+   "answer": "waveform [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(e)",
+   "marks": 1.0,
+   "answer": "superconductor [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(f)",
+   "marks": 1.0,
+   "answer": "Alpha [1]\n(α particles are much heavier than β particles, so they are deflected the least.)",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 2.0,
+   "answer": "(1) The shape of the body [1]\n(2) The distribution of mass in the body [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 2.0,
+   "answer": "(a) In Case 1 (1st case) [1]\n(b) In a class II lever the load lies between the fulcrum and the effort. Effort = load × load arm / effort arm; with the same load, a greater effort E₁ means a longer load arm, so the potato was farther from the hinge (fulcrum) and closer to her hand. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 2.0,
+   "answer": "(a) Convex lens (converging lens) [1]\n(The image distance is positive, i.e. a real image is formed on the other side, and it rises steeply as the object nears F.)\n(b) More than 1 [1]\n(Object between F and 2F: the image is beyond 2F, real, inverted and magnified.)",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 2.0,
+   "answer": "(a) Decrease [1]\n(b) The voltmeter reads the terminal voltage V = ε − Ir. As the current I increases, the p.d. lost across the internal resistance (Ir) increases, so V decreases. [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 2.0,
+   "answer": "(a) Natural vibrations are the vibrations of a body, once disturbed, at its own natural frequency in the absence of any external periodic force (and of any resistance). [1]\n(b) In natural vibrations the amplitude remains constant, while in damped vibrations the amplitude decreases continuously with time. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 2.0,
+   "answer": "Q = C' × Δt, so Δt = Q / C' = 800 / 40 [1]\n= 20 °C (20 K) [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(v)",
+   "marks": 2.0,
+   "answer": "(a) Soft iron core (on which the armature coil is wound) [1]\n(b) Carbon brushes (pressing on the slip rings) [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(vi)",
+   "marks": 2.0,
+   "answer": "Any two: [1 + 1]\n- Fission: a heavy nucleus splits into two lighter nuclei. Fusion: two light nuclei combine to form a heavier nucleus.\n- Fission can take place at ordinary temperature. Fusion needs a very high temperature and pressure.\n- Fission products are radioactive (harmful waste). Fusion products are generally not radioactive.\n- Fission can be controlled (nuclear reactor). Fusion cannot be controlled at present.",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(vii)",
+   "marks": 3.0,
+   "answer": "(a) B [1]\n(b) A [1]\n(c) C [1]\n(In C the ray inside is parallel to the base: minimum deviation, so i = e. In B the refracted ray bends away from the inward normal more than in C, so the angle of refraction and hence the angle of incidence are largest; in A the ray is closest to the normal, so the angle of incidence is the smallest.)",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(i)",
+   "marks": 3.0,
+   "answer": "(a) 1 [1]\n(sin i/sin r at the first surface = aμg and at the second surface = gμa; aμg × gμa = 1.)\n(b) Not parallel [1]\n(c) For a block with parallel faces the angle of refraction at the first surface equals the angle of incidence at the second surface (alternate angles). Here they are not equal, so the faces are not parallel. [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 3.0,
+   "answer": "(a) v = c / μ = 3 × 10⁸ / 1.8 [1]\n= 1.67 × 10⁸ m s⁻¹ [1]\n(b) 1.67 × 10⁸ m s⁻¹ (unchanged): the speed of light depends only on the medium, not on its thickness. [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 4.0,
+   "answer": "(a) Ultraviolet radiation [1]\n(b) AB falls normally on the base, so it enters the prism undeviated. [1]\nAt the hypotenuse the angle of incidence is 60°, which is greater than the critical angle (42°), so the ray is totally internally reflected (angle of reflection 60°). [1]\nThe reflected ray meets the vertical face at an angle of incidence of 30° (less than 42°), so it emerges into air bending away from the normal (angle of refraction about 48°). [1]",
+   "marking": "Diagram question.",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(i)",
+   "marks": 3.0,
+   "answer": "Same size image on a screen: object at 2f, i.e. u = 2f. New object distance = 2f − 12, and the real image is 3 times the size, so v = 3u. [1]\n1/f = 1/v + 1/u (real is positive) = 1/(3u) + 1/u = 4/(3u), so u = 4f/3 [1]\n2f − 12 = 4f/3 → 2f/3 = 12 → f = 18 cm [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 3.0,
+   "answer": "(a) False [1]\n(After the hailstorm the hailstones melt, taking their latent heat of fusion from the surroundings, so it becomes colder.)\n(b) Heat capacity (thermal capacity) increases [1]\n(c) Heat lost by the hot body = heat gained by the cold body, provided no heat is lost to the surroundings. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 4.0,
+   "answer": "(a) 20 °C [1]\n(b) Liquid to solid: freezing (solidification) [1]\n(c) Solid state (region RS) [1]\nThe slope of RS is steeper: the temperature falls 20 °C in 5 s (4 °C/s) compared with 30 °C in 20 s (1.5 °C/s) in the liquid state PQ, so heat is given out faster. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(i)",
+   "marks": 3.0,
+   "answer": "(a) F₁ [1]\n(F₁ turns the wheel clockwise (negative moment); F₂ turns it anticlockwise (positive moment).)\n(b) No [1]\n(c) The forces are equal, but their perpendicular distances from O are not: F₂ acts at distance r, while F₁ acts along a line farther from O than r. So the clockwise and anticlockwise moments are unequal and the wheel turns. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 3.0,
+   "answer": "(a) Electron volt (eV) [1]\n(b) Class I lever [1]\n(c) Case 1 < Case 3 < Case 2 [1]\n(Work done by a constant force = F × displacement × cos α, where α is the angle between the force and the displacement AB (20 m in every case, whatever the path). In Case 2, α = 0, so the work is the greatest.)",
+   "marking": "Order judged from the figure: in Case 1 the force makes a larger angle with AB than θ in Case 3.",
+   "chapter": "Work, Energy & Power",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 4.0,
+   "answer": "(a) P.E. = mgh = 0.02 × 10 × 45 = 9 J [1]\n(b) v = √(2gh) = √(2 × 10 × 45) = 30 m s⁻¹ [1]\n(c) K.E. just after the rebound = P.E. at 40 m = 0.02 × 10 × 40 = 8 J [1]\nLoss in K.E. = 9 − 8 = 1 J [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(i)",
+   "marks": 3.0,
+   "answer": "(a) Fixed pulley: E = 30 kgf (M.A. = 1); movable pulley: E = 15 kgf (M.A. = 2). Ratio = 2 : 1 [1]\n(b) Equal effort displacement d: load rises d with the fixed pulley and d/2 with the movable pulley. P.E. ratio = 30 g d : 30 g (d/2) = 2 : 1 [1]\n(c) Ideal pulleys: both are 100% efficient, ratio = 1 : 1 [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 3.0,
+   "answer": "(a) Natural (free) vibrations [1]\n(b) The frequency increases. [1]\nThe vibrating length of the ruler becomes shorter, and a shorter vibrating length gives a higher natural frequency. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 4.0,
+   "answer": "(a) 1. 2d = v t → d = 340 × 3 / 2 = 510 m [1 + 1]\n2. The direct sound reaches first: t = 170 / 340 = 0.5 s [1]\n(b) amplitude [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(i)",
+   "marks": 3.0,
+   "answer": "(a) R_A = V²/P = 40²/160 = 10 Ω, R_B = 40²/40 = 40 Ω [1]\nIn series the current is the same, so V₁ : V₂ = R_A : R_B = 10 : 40 = 1 : 4 [1]\n(b) False (the circuit is broken, so the current becomes zero) [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 3.0,
+   "answer": "(a) The wires are connected to the wrong terminals: the red (live) wire is connected to the top (earth) terminal, and the green (earth) wire to a side terminal meant for live/neutral. [1]\n(b) The metal body of the appliance is not earthed and can become live, so the user may get a severe electric shock. [1]\n(c) Yes [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 4.0,
+   "answer": "(a) Switch open: upper branch = 12 + 6 = 18 Ω, lower branch = 6 + 12 = 18 Ω [1]\nR_AB = 18 × 18 / (18 + 18) = 9 Ω [1]\n(b) Switch closed: (12 ∥ 6) in series with (6 ∥ 12) = 12×6/18 + 6×12/18 = 4 + 4 [1]\nR_AB = 8 Ω [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "9(i)",
+   "marks": 3.0,
+   "answer": "(a) I = P / V = 1100 / 220 = 5 A, so the fuse must be rated 5 A (just above the normal current) [1]\n(b) Energy = P t = 1.1 kW × 5 h = 5.5 kWh [1]\n(c) Cost = 5.5 × ₹10 = ₹55 [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 3.0,
+   "answer": "(a) No deflection: the coil and the magnet move together, so there is no relative motion and no change in magnetic flux. [1]\n(b) The deflection is still to the right [1]\nand it is larger (about double), as the relative speed becomes 10 m s⁻¹ and the flux changes faster. [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 4.0,
+   "answer": "(a) 1. Lead [1]\n2. Lead is very dense (high atomic number), so it absorbs harmful radiation, especially γ rays, very effectively. [1]\n(b) 1. β (beta) radiation [1]\n2. ²⁴₁₁Na → ²⁴₁₂Mg + ⁰₋₁e (β particle) [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Attempt any four questions from Section B"
+  }
+ ]
+}

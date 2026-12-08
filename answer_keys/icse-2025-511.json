@@ -1,0 +1,336 @@
+{
+ "paper_id": "icse-2025-511",
+ "source": "ai",
+ "generated_at": "2026-12-04T14:22:23",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(d) no real roots (D = 7 − 24 < 0) [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(a) ₹(500 × 18 + 570) [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(a) 5/4 (a probability cannot exceed 1) [1]",
+   "marking": "",
+   "chapter": "Probability",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(d) 3x + 4y = 0 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Equation of a Line",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(c) [1 0; 0 1] [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(d) 120° (∠ACB = 60° and AC = BC, so ΔABC is equilateral; ∠AEC = 180° − ∠ABC) [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(c) (x − 2) (x³ − x² − 4x + 4 = (x − 1)(x − 2)(x + 2)) [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(c) above par (return 10% is less than the dividend 12%) [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(a) Both the statements are true. [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(c) Both (A) and (R) are true, and (R) is the correct reason for (A). [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(a) 15 cm (EF/AB = 75/15 = 5, so FG = 5 × BC = 5 × 3) [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(a) 3 : 4 [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(d) ₹1485 (CGST + SGST = 8% of 1375 = ₹110) [1]",
+   "marking": "",
+   "chapter": "GST",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(a) {−5, −4, −3, −2, −1} (−6 < x < 0) [1]",
+   "marking": "",
+   "chapter": "Linear Inequations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(b) (A) is false, (R) is true. (Mean of 1 to 9 = 45 ÷ 9 = 5) [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 4.0,
+   "answer": "a = 2, b = −5, c = −4; D = 25 + 32 = 57 [1]\nx = (5 ± √57) ÷ 4 [1]\n√57 = 7.550, so x = 12.550 ÷ 4 = 3.1375 [1]\nor x = −2.550 ÷ 4 = −0.6375; x = 3.14 or −0.638 [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 4.0,
+   "answer": "Sum deposited = 250 × 36 = ₹9000, so interest = 10110 − 9000 = ₹1110 [1]\n(a) 1110 = 250 × (36 × 37)/(2 × 12) × r/100 = 138.75r [1]\nr = 8% [1]\n(b) Extra interest = 50 × (36 × 37)/24 × 8/100 = ₹222 [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 4.0,
+   "answer": "(a) In ΔABC and ΔAED: ∠ABC = ∠AED = 90° and ∠A is common, so ΔABC ∼ ΔAED (AA). [1]\n(b) BC = √(25² − 20²) = 15 cm; AB/AE = BC/ED = AC/AD gives 20/AE = 15/3 = 25/AD [1]\nAE = 4 cm and AD = 5 cm [1]\n(c) Area BCED = ½ × 20 × 15 − ½ × 4 × 3 = 150 − 6 = 144 cm² on the map, representing 576 m², so 1 cm² : 4 m², i.e. 1 cm : 2 m; scale factor = 1 : 200 [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 4.0,
+   "answer": "Construct AB = 6 cm, ∠BAC = 120° at A, and AC = 4.5 cm; join BC. [1]\nDraw the perpendicular bisectors of any two sides (e.g. AB and AC). [1]\nThey meet at O, the circumcentre; draw the circle with centre O and radius OA through A, B and C. [1]\nRadius ≈ 5.3 cm (BC ≈ 9.1 cm, R = BC ÷ (2 sin 120°) ≈ 5.27 cm) [1]",
+   "marking": "Construction: marks for accurate construction with arcs shown.",
+   "chapter": "Circles",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 4.0,
+   "answer": "(a) A + C = [−4 3; 10 0] [1]\n(b) B(A + C) = [2 1; 4 2][−4 3; 10 0] = [2 6; 4 12] [1]\n(c) 5B = [10 5; 20 10] [1]\n(d) B(A + C) − 5B = [−8 1; −16 2] [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 5.0,
+   "answer": "(a) A(3, 3), B(0, −2), C(−4, −2), D(−1, 3) [1]\n(b) P is the midpoint of AC = ((3 − 4)/2, (3 − 2)/2) = (−0.5, 0.5) [1]\n(c) Slope CB = (−2 + 2)/(0 + 4) = 0; slope DA = (3 − 3)/(3 + 1) = 0; equal slopes, so CB ∥ DA [1]\n(d) Slope AC = (3 + 2)/(3 + 4) = 5/7 [1]\ny − 3 = 5/7 (x − 3), so 5x − 7y + 6 = 0 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Distance & Section Formula",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(i)",
+   "marks": 3.0,
+   "answer": "2x − 5/3 < 3x/5 + 10 gives 7x/5 < 35/3, so x < 25/3 (8⅓) [1]\n3x/5 + 10 ≤ 4x/5 + 11 gives −1 ≤ x/5, so x ≥ −5 [1]\nSolution set {x : −5 ≤ x < 8⅓, x ∈ R}, shown on the number line with a filled dot at −5 and an open dot at 8⅓. [1]",
+   "marking": "",
+   "chapter": "Linear Inequations",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 3.0,
+   "answer": "(a) Sₙ = n/2 (a + l): 440 = n/2 × 55 [1]\nn = 16 [1]\n(b) 50 = 5 + 15d, so d = 3 [1]",
+   "marking": "",
+   "chapter": "Arithmetic Progression",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 4.0,
+   "answer": "cot A + tan A − 1 = (cos²A + sin²A − sin A cos A)/(sin A cos A) = (1 − sin A cos A)/(sin A cos A) [1]\nsin³A + cos³A = (sin A + cos A)(1 − sin A cos A) [1]\nLHS = [(1 − sin A cos A)/(sin A cos A)] × (sin A + cos A) ÷ [(sin A + cos A)(1 − sin A cos A)] [1]\n= 1/(sin A cos A) = sec A · cosec A = RHS [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 3.0,
+   "answer": "By dividendo: 6x²/(3x − 5) = 9x²/(2x + 5) [1]\nSince x ≠ 0: 6(2x + 5) = 9(3x − 5), so 12x + 30 = 27x − 45 [1]\n15x = 75, x = 5 [1]",
+   "marking": "",
+   "chapter": "Ratio & Proportion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 3.0,
+   "answer": "(a) f(2) = 16 − 28 + 2k − 2 = 0, so k = 7 [1]\n(b) 2x³ − 7x² + 7x − 2 = (x − 2)(2x² − 3x + 1) [1]\n= (x − 2)(2x − 1)(x − 1) [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 4.0,
+   "answer": "TSA of cylinder = 2πrh + 2πr² = 2 × 22/7 × 3.5 × 14 + 2 × 22/7 × 3.5² = 308 + 77 = 385 cm² [2]\nTSA of each hemisphere = 3πr² = 3 × 22/7 × 12.25 = 115.5 cm² [1]\nSum = 385 + 2 × 115.5 = 616 cm² [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 5.0,
+   "answer": "(a) A(1, 3), B(1, 2), C(3, 0) plotted. [1]\n(b) E(1, −3), D(1, −2) [1]\n(c) F(−1, −3), G(−1, −2) [1]\n(d) J(−1, 3), I(−1, 2), H(−3, 0) [1]\n(e) The closed figure ABCDEFGHIJ has 10 sides: a decagon. [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Reflection",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 5.0,
+   "answer": "Draw AP ⊥ CD, so AP = BD = 100 m and PD = AB [1]\nIn ΔAPC: CP = 100 tan 35° = 100 × 0.70 = 70.02 ≈ 70 m (using 0.7002) [1]\nIn ΔAPE: EP = 100 tan 14° = 100 × 0.25 = 24.93 ≈ 25 m (using 0.2493) [1]\n(a) CE = CP − EP = 45.09 m = ED (E is the midpoint), so AB = PD = ED − EP = 45.09 − 24.93 = 20.16 m [1]\n(b) CD = 2 × CE = 2 × 45.09 = 90.18 m (with two-decimal table values 0.70 and 0.25: CE = 45, AB = 20 m, CD = 90 m) [1]",
+   "marking": "",
+   "chapter": "Heights & Distances",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 3.0,
+   "answer": "Histogram drawn with the given scale, bars of heights 10, 26, 40, 54, 34. [1]\nModal class 60–70; join the top corners of the tallest bar to the adjacent bars; the crossing point gives the mode. [1]\nMode = 60 + (54 − 40)/(108 − 40 − 34) × 10 ≈ 64 marks [1]",
+   "marking": "Graph answers within a small range are accepted.",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 3.0,
+   "answer": "(a) P(5, 0), Q(0, −3) [1]\n(b) Slope of PQ = (−3 − 0)/(0 − 5) = 3/5, so slope of RS = −5/3 [1]\nRS passes through the origin: y = −5x/3, i.e. 5x + 3y = 0 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Equation of a Line",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 4.0,
+   "answer": "A: 6 × 190 = ₹1140 (no discount); GST 12% = ₹136.80; total ₹1276.80 [1]\nB: 12 × 50 = ₹600, less 5% discount = ₹570; GST 18% = ₹102.60; total ₹672.60 [1]\nBill = 1276.80 + 672.60 = ₹1949.40 ≈ ₹1950 [1]\nThe customer paid ₹2000, so the amount paid is not correct (₹50 too much). [1]",
+   "marking": "",
+   "chapter": "GST",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 3.0,
+   "answer": "(a) MV = 200 + 25% of 200 = ₹250 [1]\n(b) Dividend per share = 5% of 250 = ₹12.50, so dividend% = 12.50/200 × 100 = 6.25% [1]\n(c) Number of shares = 1000 ÷ 12.50 = 80 [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 3.0,
+   "answer": "(a) Σf = 24, Σfx = 30 + 22 + 24 + 78 + 42 + 75 + 48 = 319 [1]\nMean = 319 ÷ 24 = 13.29 ≈ 13 [1]\n(b) Cumulative frequencies 3, 5, 7, 13, 16, 21, 24; the 12th and 13th values are both 13, so median = 13 [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 4.0,
+   "answer": "Let the original speed be x km/h: 350/(x − 20) − 350/x = 2 [1]\n350 × 20 = 2x(x − 20), so x² − 20x − 3500 = 0 [1]\n(a) (x − 70)(x + 50) = 0, so x = 70 km/h (x = −50 rejected) [1]\n(b) Time = 350 ÷ 50 = 7 hours [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(i)",
+   "marks": 3.0,
+   "answer": "Volume of metal = 4/3 π (5³ − 3³) = 4/3 π × 98 [1]\nVolume of cone = 1/3 π r² × 8, so 4 × 98 = 8r² [1]\nr² = 49, r = 7 cm [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 3.0,
+   "answer": "(a) Perfect squares 1, 4, 9, 16, 25: P = 5/30 = 1/6 [1]\n(b) 6, 12, 18, 24, 30: P = 5/30 = 1/6 [1]\n(c) Primes 2, 3, 5, 7, 11, 13, 17, 19, 23, 29: P = 10/30 = 1/3 [1]",
+   "marking": "",
+   "chapter": "Probability",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 4.0,
+   "answer": "(a) OX ⊥ AB, so ∠BOX = 180° − 90° − 32° = 58° [1]\n(b) ∠CYX = ½ ∠COX = ½ × 58° = 29° (angle at the centre is double the angle at the circumference) [1]\n(c) ∠ZYX = ∠AXZ = 66° (alternate segment) [1]\n(d) ZY = XY, so ∠ZXY = (180° − 66°)/2 = 57°; ∠OXZ = 90° − 66° = 24°, so ∠OXY = 57° − 24° = 33° [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(i)",
+   "marks": 3.0,
+   "answer": "(a) a = 7, r = 3: 7 × 3ⁿ⁻¹ = 1701, so 3ⁿ⁻¹ = 243 = 3⁵ [1]\nn = 6 [1]\n(b) S₆ = 7(3⁶ − 1)/(3 − 1) = 7 × 728/2 = 2548 [1]",
+   "marking": "",
+   "chapter": "Geometric Progression",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(ii)",
+   "marks": 3.0,
+   "answer": "(a) ∠PTR = ∠PST (alternate segment) and ∠P is common, so ΔPTR ∼ ΔPST (AA). [1]\n(b) PT/PS = PR/PT, so PT² = PR × PS [1]\n(c) PT² = 4 × 16 = 64, so PT = 8 cm [1]",
+   "marking": "",
+   "chapter": "Tangents & Intersecting Chords",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(iii)",
+   "marks": 4.0,
+   "answer": "(a) 75 workers [1]\n(b) N/2 = 37.5 lies between 35 (₹6000) and 55 (₹8000): median class ₹6000–₹8000 [1]\n(c) N/4 = 18.75 lies between 10 (₹2000) and 20 (₹4000): lower-quartile class ₹2000–₹4000 [1]\n(d) 70 − 35 = 35 workers [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

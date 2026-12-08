@@ -1,0 +1,368 @@
+{
+ "paper_id": "icse-2023-521",
+ "source": "ai",
+ "generated_at": "2026-12-05T08:55:15",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(b) Negative [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(d) becomes four times (KE ∝ v²) [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(b) electrical to mechanical [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(b) Beta radiations (lightest charged particles) [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(c) more than violet light [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(c) virtual, diminished [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(c) forced vibrations [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(a) Waveform (quality / timbre) [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(a) I²Rt [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(c) V < ε (when the cell is in use) [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(b) increases [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(c) depends on the material [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(b) 1 kg of substance X absorbs 1900 J heat for 1 °C rise in temperature [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(c) 0° [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(d) total internal reflection [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 3.0,
+   "answer": "(a) When the nucleus is unstable: it has too many neutrons compared to protons (high n/p ratio), e.g. atomic number above 82. [1]\n(b) A single movable pulley (load moves half the distance moved by the effort). [1]\n(c) Mechanical advantage is 2, so the effort needed is about half the load. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 2.0,
+   "answer": "(a) At the centroid, the point where the three medians meet. [1]\n(b) Zero (its weight acts through the point of suspension, so the moment arm is zero). [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 2.0,
+   "answer": "(a) F₁ [1]\n(b) F₁ acts at right angles to AB, so its perpendicular distance from A (the moment arm) is the greatest. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iv)",
+   "marks": 2.0,
+   "answer": "(a) 180° (more than 90°; force opposite to displacement) [1]\n(b) Weight (mg = U/h) [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(v)",
+   "marks": 2.0,
+   "answer": "P = F × v = mg × v = 2000 × 10 × 1.5 [1]\n= 30000 W (30 kW) [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(vi)",
+   "marks": 2.0,
+   "answer": "(a) Natural (free) vibrations [1]\n(b) Reduce the length of the ruler projecting beyond the table. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(vii)",
+   "marks": 2.0,
+   "answer": "When the geyser is connected to a 220 V supply, [1]\nit consumes 240 J of electrical energy per second (power 240 W). [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 2.0,
+   "answer": "(a) No [1]\n(b) No change in focal length (only the brightness of the image decreases). [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 2.0,
+   "answer": "(a) MCB (miniature circuit breaker) [1]\n(b) Live wire [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 2.0,
+   "answer": "(a) The upper (positive) terminal sends current from the far wire to the near wire through the conductor, so for an upward force: A = North pole, B = South pole (field from A to B). [1]\n(b) Fleming's left-hand rule [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 2.0,
+   "answer": "(a) B (C = mc is the same, so the smaller mass has the larger specific heat capacity) [1]\n(b) Both show the same rise in temperature (equal heat capacities, ΔT = Q/C). [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(v)",
+   "marks": 2.0,
+   "answer": "It is not affected. [1]\nRadioactivity is a nuclear property; a chemical change involves only the outer electrons and does not change the nucleus. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(i)",
+   "marks": 3.0,
+   "answer": "δ = i₁ + i₂ − A, so 43° = 65° + i₂ − 60° [1]\ni₂ = 38° [1]\n(b) QS is the emergent ray. [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 3.0,
+   "answer": "PQ enters face AB normally and goes straight on without bending. [1]\nIt meets face AC at an angle of incidence of 60°, which is greater than the critical angle 42°, so it is totally internally reflected. [1]\nThe reflected ray travels straight down, meets BC normally and emerges undeviated (angles 60° and 90° marked). [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 4.0,
+   "answer": "(a) Both rays bend towards the normal in glass; the blue ray bends more than the orange ray. [2]\n(b) Orange light travels faster in glass than blue light. [1]\n(c) No, because glass has a different refractive index for each colour, so they are refracted through different angles. [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 3.0,
+   "answer": "f = +10 cm, v = +60 cm (real image on the screen) [1]\n1/u = 1/v − 1/f = 1/60 − 1/10 = −5/60 [1]\nu = −12 cm: place the object 12 cm in front of the lens. [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 3.0,
+   "answer": "(a) Shift = real depth × (1 − 1/μ) = d × (1 − 3/4) = d/4 [1]\nd/4 = 3.0 mm, so the depth of the coin = 12 mm (1.2 cm) [1]\n(b) μ = 1/sin C (the critical angle decreases as the refractive index increases) [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 4.0,
+   "answer": "(a) Infrared radiation has a long wavelength, so it is scattered very little by fog, smoke and haze, [1]\nand every warm body gives it out, so night-vision devices can detect enemy soldiers and vehicles in the dark. [1]\n(b) 1. Dispersion of light [1]\n2. Light of different colours travels at different speeds in glass (the refractive index is different for each wavelength), so each colour is deviated by a different amount. [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 3.0,
+   "answer": "(a) Diagram: two blocks, the upper fixed and the lower movable, with 4 pulleys in all (2 in each), one string passing round all of them, 4 strands supporting the load; load L shown downward on the lower block and effort E downward at the free end. [2]\n(b) In an ideal system MA = VR = 4 [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 3.0,
+   "answer": "(a) The 0 to 50 cm part (its centre of gravity, at 40 cm, lies in this half). [1]\n(b) Pivoted at 50 cm, the weight 50 gf acting at 40 cm gives a moment 50 × 10 = 500 gf cm. [1]\nLeast weight is placed at the farthest point, the 100 cm mark: W × 50 = 500, so W = 10 gf. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 4.0,
+   "answer": "u = 18 km/h = 5 m/s, v = 54 km/h = 15 m/s [1]\n(a) Work done = change in KE = ½ × 120 × (15² − 5²) [1]\n= 60 × 200 = 12000 J [1]\n(b) Power = 12000 ÷ 5 = 2400 W [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 3.0,
+   "answer": "(a) Loudness [1]\n(b) Distance = speed × time = 1500 × 14 [1]\n= 21000 m (21 km), going to the object and back (depth of the object = 10.5 km). [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 3.0,
+   "answer": "(a) ²³⁸₉₂P → ²³⁴₉₀Q + ⁴₂He [1]\n²³⁴₉₀Q → ²³⁴₉₁R + ⁰₋₁e [1]\n(b) Alpha radiation [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 4.0,
+   "answer": "(a) Resonance [1]\n(b) Resonance is a special case of forced vibration in which the frequency of the applied force equals the natural frequency of the body, [1]\nso the body vibrates with a large amplitude. [1]\n(c) Any one: a loud sound from a resonance tube / tuning fork on a sound box; soldiers break step on a bridge; tuning a radio. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 3.0,
+   "answer": "(a) Specific resistance is the resistance of a conductor of unit length and unit area of cross-section. [1]\n(b) It remains the same (it depends only on the material and temperature). [1]\n(c) Manganin (or constantan / nichrome) [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 3.0,
+   "answer": "(a) Gamma radiation [1]\n(b) By surrounding the reactor with thick walls of lead or concrete. [1]\n(c) Radioactive potassium-40 (or carbon-14) in our body. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 4.0,
+   "answer": "Between the two terminals: 30 Ω in parallel with (15 + 15) = 30 Ω, so R = 15 Ω [1]\nTotal resistance = 15 + 2 (internal) = 17 Ω [1]\n(a) I = 3.4 ÷ 17 = 0.2 A [1]\n(b) Terminal voltage V = IR = 0.2 × 15 = 3 V [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(i)",
+   "marks": 3.0,
+   "answer": "Heat to melt the ice = 200 × 336 = 67200 J [1]\nHeat to raise the water from 0 °C to 100 °C = 200 × 4.2 × 100 = 84000 J [1]\nTotal = 151200 J [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 3.0,
+   "answer": "(a) Heat lost by the hot body = heat gained by the cold body (if no heat is lost to the surroundings). [1]\n(b) Copper [1]\n(c) Low specific heat capacity (so it takes little heat) and a good conductor of heat. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 4.0,
+   "answer": "(a) The filings show current coming up through the left side of the loop and going down through the right side, so A is positive and B is negative. [1]\n(b) The magnetic field becomes much stronger (the iron rod becomes magnetised). [1]\n(c) 1. Reverse the direction of the current (interchange the battery terminals). [1]\n2. Decrease the current, by increasing the resistance of the rheostat. [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

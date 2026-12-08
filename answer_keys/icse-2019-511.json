@@ -1,0 +1,264 @@
+{
+ "paper_id": "icse-2019-511",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:25:12",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 3.0,
+   "answer": "11x − 4 < 15x + 4 ⇒ −8 < 4x ⇒ x > −2 [1]\n15x + 4 ≤ 13x + 14 ⇒ 2x ≤ 10 ⇒ x ≤ 5 [1]\nSolution set (x ∈ W) = {0, 1, 2, 3, 4, 5}, shown as dots on the number line. [1]",
+   "marking": "",
+   "chapter": "Linear Inequations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 3.0,
+   "answer": "Market value of one share = 100 − 10 = ₹90 [1]\n(i) Number of shares = 4500 ÷ 90 = 50 [1]\n(ii) Annual income = 50 × 7.5% of ₹100 = 50 × 7.50 = ₹375 [1]",
+   "marking": "Shares and dividend.",
+   "chapter": "Banking",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 4.0,
+   "answer": "Cumulative frequencies: 1, 3, 6, 9, 15, 25, 30, 34, 37, 40 [1]\nn = 40 (even): median = mean of the 20th and 21st observations, both = 6 [1]\n(i) Median = 6 [1]\n(ii) Mode = 6 (highest frequency 10) [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 3.0,
+   "answer": "f(2) = 8 + 4 − 8 − 4 = 0, so (x − 2) is a factor. [1]\nx³ + x² − 4x − 4 = (x − 2)(x² + 3x + 2) [1]\n= (x − 2)(x + 1)(x + 2) [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 3.0,
+   "answer": "LHS = [(1 − sin²θ)/sinθ] [(1 − cos²θ)/cosθ] [(sin²θ + cos²θ)/(sinθ cosθ)] [1]\n= (cos²θ/sinθ)(sin²θ/cosθ)(1/(sinθ cosθ)) [1]\n= (sinθ cosθ)/(sinθ cosθ) = 1 = RHS [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 4.0,
+   "answer": "a + 3d = 8 and a + 5d = 14 ⇒ 2d = 6 [1]\n(ii) d = 3 [1]\n(i) a = 8 − 9 = −1 [1]\n(iii) S₂₀ = (20/2)[2(−1) + 19 × 3] = 10 × 55 = 550 [1]",
+   "marking": "",
+   "chapter": "Arithmetic Progression",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 3.0,
+   "answer": "sinA[sinA −cosA; cosA sinA] = [sin²A −sinA cosA; sinA cosA sin²A] [1]\ncosA[cosA sinA; −sinA cosA] = [cos²A sinA cosA; −sinA cosA cos²A] [1]\nSum = [sin²A + cos²A 0; 0 sin²A + cos²A] = [1 0; 0 1] = I [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(b)",
+   "marks": 3.0,
+   "answer": "Let M(a, 0), N(0, b). P = ((2×0 + 3a)/5, (2b + 3×0)/5) = (3, 2) [1]\n(i) a = 5, b = 5: M(5, 0), N(0, 5) [1]\n(ii) Slope of MN = (5 − 0)/(0 − 5) = −1 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Distance & Section Formula",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(c)",
+   "marks": 4.0,
+   "answer": "Volume of sphere = volume of cylinder: (4/3)π(6)³ = πr²(32) [1]\nr² = 288/32 = 9 [1]\n(i) r = 3 cm [1]\n(ii) CSA = 2πrh = 2 × 3.1 × 3 × 32 = 595.2 cm² [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(a)",
+   "marks": 3.0,
+   "answer": "(K + 3)(2K − 3) = (K + 2)(3K − 7) [1]\n2K² + 3K − 9 = 3K² − K − 14 ⇒ K² − 4K − 5 = 0 [1]\n(K − 5)(K + 1) = 0 ⇒ K = 5 (or −1) [1]",
+   "marking": "Both values satisfy the proportion; most books give K = 5.",
+   "chapter": "Ratio & Proportion",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(b)",
+   "marks": 3.0,
+   "answer": "x = [4 ± √(16 + 32)]/2 = (4 ± √48)/2 [1]\n= 2 ± 2√3 = 2 ± 3.464 [1]\nx = 5.46 or −1.46 [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(c)",
+   "marks": 4.0,
+   "answer": "Circle of radius 4 cm with centre O; OP = 7 cm. [1]\nBisect OP at M; with M as centre and MO as radius draw a circle cutting the given circle at A and B. [1]\nJoin PA and PB: these are the required tangents. [1]\nLength of tangent = √(7² − 4²) = √33 ≈ 5.7 cm (measured). [1]",
+   "marking": "",
+   "chapter": "Tangents & Intersecting Chords",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "5(a)",
+   "marks": 3.0,
+   "answer": "(i) Odd numbers: 13, so P = 13/25 [1]\n(ii) Divisible by 6: 6, 12, 18, 24, so P = 4/25 [1]\n(iii) Less than 16: 15, so P = 15/25 = 3/5 [1]",
+   "marking": "",
+   "chapter": "Probability",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 3.0,
+   "answer": "Interest = P × n(n + 1)/(2 × 12) × r/100 = P × (20 × 21)/24 × 9/100 [1]\n441 = P × 1.575 [1]\nP = ₹280 per month [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 4.0,
+   "answer": "(i) Points A, B, C, D correctly plotted. [1]\n(ii) B, C, D reflected in the y-axis. [1]\n(iii) B′(−3, 0), C′(−1, 0), D′(−1, −5) [1]\n(iv) The figure is an arrowhead (arrow pointing upwards). [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Reflection",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 3.0,
+   "answer": "(i) In △PQR and △PST: ∠PQR = ∠PST = 90° and ∠P is common, so △PQR ~ △PST (AA). [1]\nArea △PQR : Area △PST = PQ² : PS² = 25 : 4 [1]\n(ii) Area △PQR : Area SRQT = 25 : (25 − 4) = 25 : 21 [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 3.0,
+   "answer": "(i) 3 × 2ⁿ⁻¹ = 96 ⇒ 2ⁿ⁻¹ = 32 = 2⁵ [1]\nn = 6 [1]\n(ii) S₆ = 3(2⁶ − 1)/(2 − 1) = 189 [1]",
+   "marking": "",
+   "chapter": "Geometric Progression",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 4.0,
+   "answer": "Volume of cylinder = (22/7) × 9 × 7 = 198 cm³ [1]\nVolume of hemisphere = (2/3)(22/7)(27) = 56.57 cm³ [1]\nVolume of cone = (1/3)(22/7)(9)(3) = 28.29 cm³ [1]\nRemaining = 198 − 84.86 = 113.14 ≈ 113 cm³ [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 3.0,
+   "answer": "AB is a diameter and AC is a tangent, so ∠BAC = 90° (tangent ⟂ radius); in △ABD, ∠ABD = 180° − 90° − 55° = 35° [1]\ny = ∠AOE = 2∠ABE = 70° (angle at the centre is twice the angle at the circumference) [1]\nIn △OAC: x = 180° − 90° − 70° = 20° [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 3.0,
+   "answer": "(i) Actual height = 80 × 30 = 2400 cm = 24 m [1]\n(ii) Volume of model = 27 × (1/30)³ m³ [1]\n= 0.001 m³ = 1000 cm³ [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 4.0,
+   "answer": "(i) Order of M is 2 × 2. [1]\nLet M = [a b; c d]: [4a + 2c 4b + 2d; −a + c −b + d] = [6 0; 0 6] [1]\n4a + 2c = 6, −a + c = 0 ⇒ a = 1, c = 1; 4b + 2d = 0, −b + d = 6 ⇒ b = −2, d = 4 [1]\n(ii) M = [1 −2; 1 4] [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(a)",
+   "marks": 3.0,
+   "answer": "(a − d) + a + (a + d) = 42 ⇒ middle term 14 (first term = 14 − d, third = 14 + d) [1]\n(14 − d)(14 + d) = 52 ⇒ d² = 144 ⇒ d = ±12 [1]\nFirst term 2, d = 12 (or first term 26, d = −12) [1]",
+   "marking": "",
+   "chapter": "Arithmetic Progression",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(b)",
+   "marks": 3.0,
+   "answer": "(i) Slope of BC = (−6 − 2)/(6 + 1) = −8/7 [1]\n(ii) Slope of the perpendicular = 7/8 [1]\ny − 8 = (7/8)(x − 3) ⇒ 7x − 8y + 43 = 0 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Equation of a Line",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(c)",
+   "marks": 4.0,
+   "answer": "Draw BC = 7 cm, bisect it at O and draw a semicircle on BC. [1]\nDraw the perpendicular bisector of BC to meet the semicircle at A (AB = AC). [1]\nBisect ∠ABC; it meets the circle (completed on the other side) at D; join AD and DC to get cyclic quadrilateral ABCD. [1]\n∠ADC = 135° (since ∠ABC = 45°). [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(a)",
+   "marks": 3.0,
+   "answer": "Class marks 15, 25, 35, 45, 55, 65; d = x − 45: −30, −20, −10, 0, 10, 20 [1]\nΣf = 30, Σfd = −150 − 40 − 70 + 0 + 20 + 100 = −140 [1]\nMean = 45 + (−140/30) = 45 − 4.67 = 40.33 [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(b)",
+   "marks": 3.0,
+   "answer": "Componendo and dividendo: 2√(5x) / 2√(2x − 6) = 5/3 [1]\n5x/(2x − 6) = 25/9 ⇒ 45x = 50x − 150 [1]\nx = 30 [1]",
+   "marking": "",
+   "chapter": "Ratio & Proportion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(c)",
+   "marks": 4.0,
+   "answer": "Shares bought = 8500/170 = 50 [1]\n(i) Sale proceeds = 50 × (170 + 30) = ₹10,000 [1]\n(ii) Number of new shares = 10000/125 = 80 [1]\n(iii) Old income = 50 × 10 = ₹500; new income = 80 × 12 = ₹960; increase = ₹460 [1]",
+   "marking": "Shares and dividend.",
+   "chapter": "Banking",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(a)",
+   "marks": 6.0,
+   "answer": "Cumulative frequencies: 5, 14, 30, 52, 78, 96, 107, 113, 117, 120 [1]\nOgive plotted with upper limits on the x-axis and c.f. on the y-axis, joined by a smooth curve. [2]\n(i) Median at the 60th student ≈ 43 marks [1]\n(ii) Students scoring below 50 marks ≈ 78 [1]\n(iii) Upper quartile at the 90th student ≈ 57 marks [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(b)",
+   "marks": 4.0,
+   "answer": "Let height h and final distance x: h = x tan 60° = √3 x [1]\nh = (x + 20) tan 45° = x + 20 [1]\n√3 x = x + 20 ⇒ x = 20/(√3 − 1) = 27.32 m [1]\nh = 47.32 ≈ 47 m [1]",
+   "marking": "",
+   "chapter": "Heights & Distances",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "11(a)",
+   "marks": 3.0,
+   "answer": "f(x) = x³ + kx² + 8x + k; f(−1) = −1 + k − 8 + k = 2k − 9 [1]\nf(2) = 8 + 4k + 16 + k = 5k + 24 [1]\n2k − 9 + 5k + 24 = 1 ⇒ 7k = −14 ⇒ k = −2 [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "11(b)",
+   "marks": 3.0,
+   "answer": "Let the numbers be x and x + 3: x(x + 3) = 810 ⇒ x² + 3x − 810 = 0 [1]\n(x + 30)(x − 27) = 0 ⇒ x = 27 (natural number) [1]\nThe numbers are 27 and 30. [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "11(c)",
+   "marks": 4.0,
+   "answer": "(i) ∠ABC = 90° (angle in a semicircle), so ∠ACB = 180° − 90° − 50° = 40° [1]\n(ii) ∠CAE = ∠ACB = 40° (alternate angles, BC ∥ AE); ∠EDC = 180° − 40° = 140° (opposite angles of cyclic quadrilateral ACDE) [1]\n(iii) ∠BEC = ∠BAC = 50° (angles in the same segment) [1]\n∠BAE = ∠BAC + ∠CAE = 50° + 40° = 90°, so BE subtends a right angle at A on the circle: BE is a diameter. [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

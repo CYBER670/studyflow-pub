@@ -1,0 +1,312 @@
+{
+ "paper_id": "icse-2020-521",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:10:59",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 2.0,
+   "answer": "(i) Moment of force is the turning effect of a force about a point; it equals force × perpendicular distance of the line of action of the force from the point. [1]\n(ii) 1 N m = 10⁷ dyne cm [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 2.0,
+   "answer": "1 kWh is the electrical energy consumed by an appliance of power 1 kW in 1 hour. [1]\n1 kWh = 3.6 × 10⁶ J [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 2.0,
+   "answer": "Work done is zero. [1]\nThe gravitational (centripetal) force on the satellite acts along the radius, perpendicular to its displacement at every instant, so W = F s cos 90° = 0. [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 2.0,
+   "answer": "(i) Class III lever (effort E is between the fulcrum F and the load L). [1]\n(ii) Move the point of application of effort closer to the load (away from the fulcrum), so the effort arm increases. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 2.0,
+   "answer": "(i) A cell (battery) used to light a bulb / an electrochemical cell. [1]\n(ii) An electric bell / loudspeaker. [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 2.0,
+   "answer": "P = W/t; same work, so P ∝ 1/t [1]\nP_A : P_B = 2 : 5 [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 2.0,
+   "answer": "Diagram: the ray enters along the normal and passes straight through the slab without bending (i = 0°, r = 0°), [1]\nand emerges on the other face along the same straight line, undeviated. [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 2.0,
+   "answer": "At PQ the ray bends towards the normal as it enters the glass. [1]\nAt PR it bends away from the normal as it leaves, so the emergent ray is deviated towards the base QR. [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(d)",
+   "marks": 2.0,
+   "answer": "(i) Between F and 2F (between f and 2f from the lens). [1]\n(ii) Between the optical centre and F (within the focal length). [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(e)",
+   "marks": 2.0,
+   "answer": "μ = real depth / apparent depth, so real depth = 4/3 × 2.7 [1]\nReal depth = 3.6 m [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 2.0,
+   "answer": "(i) Both have the same speed in vacuum (3 × 10⁸ m/s). [1]\n(ii) Red light (longer wavelength, smaller refractive index). [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(b)",
+   "marks": 2.0,
+   "answer": "A sine-shaped displacement–time graph about the time axis [1]\nwith constant amplitude, since there is no damping in a vacuum. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(c)",
+   "marks": 2.0,
+   "answer": "f = v/λ = 1400/0.4 = 3500 Hz (frequency does not change in air) [1]\nYes, it is audible, as 3500 Hz lies within 20 Hz – 20 kHz. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(d)",
+   "marks": 2.0,
+   "answer": "The specific heat capacity of stone is much lower than that of water, [1]\nso for the same heat absorbed, the stone's temperature rises much more. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(e)",
+   "marks": 2.0,
+   "answer": "Copper has a high melting point and low resistance, [1]\nso it will not melt when excess current flows, and the circuit is not protected. [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(a)",
+   "marks": 2.0,
+   "answer": "3 Ω ∥ 6 Ω = (3 × 6)/(3 + 6) = 2 Ω [1]\nTotal R_AB = 2 + 5 = 7 Ω [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(b)",
+   "marks": 2.0,
+   "answer": "Q = m c Δt; Q and Δt same, so c ∝ 1/m [1]\nc_P : c_Q = 1 : 2 [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(c)",
+   "marks": 2.0,
+   "answer": "(i) 0° (conductor parallel to the field) [1]\n(ii) 90° (conductor perpendicular to the field) [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(d)",
+   "marks": 2.0,
+   "answer": "α emission: ₈₄X²⁰² → ₈₂(X′)¹⁹⁸; β emission raises atomic number by 1: ₈₃Y¹⁹⁸ [1]\na = 83, b = 198 [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(e)",
+   "marks": 2.0,
+   "answer": "(i) The current flows clockwise in the loop as seen by us, so the face towards us is a South pole. [1]\n(ii) Increase the current (lower the rheostat resistance) / use more turns in the loop. [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "5(a)",
+   "marks": 3.0,
+   "answer": "(i) PE at B = mgh = 0.2 × 10 × 5 = 10 J [1]\n(ii) Total mechanical energy at C = 10 J (conserved) [1]\n(iii) ½mv² = mgh ⇒ v = √(2 × 10 × 5) = 10 m/s [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 3.0,
+   "answer": "(i) Centripetal force acts towards the centre of the circle; centrifugal force acts away from the centre. [1]\n(ii) No. Centrifugal force is a fictitious force, not the reaction to the centripetal force. [1]\n(iii) They are equal in magnitude. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 4.0,
+   "answer": "(i) Diagram: two blocks, upper fixed block with two pulleys and lower movable block with two pulleys, one string tied to the hook of one block, passing round all the pulleys, [1]\nfour strand segments supporting the movable block, [1]\nload L hanging from the lower block (acting downwards) and effort E applied downwards at the free end of the string. [1]\n(ii) V.R. stays 4: it depends only on the number of strands supporting the load, not on the weight of the block. [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 3.0,
+   "answer": "(i) The object appears taller to the diver. [1]\n(ii) Rays AC and AD bend towards the normal on entering water, [1]\nand when produced backwards they meet at A′ above A; the image A′B is taller than AB. [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 3.0,
+   "answer": "The ray AB enters face QR normally and goes straight up without bending. [1]\nAt face PR the angle of incidence is 60°, more than the critical angle 42°, so it is totally internally reflected. [1]\nThe reflected ray meets face PQ at 30° (less than 42°), so it refracts out into air, bending away from the normal (angle of refraction ≈ 48°). [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 4.0,
+   "answer": "(i) Convex lens (only a convex lens forms a real, inverted image). [1]\n(ii) 1/f = 1/v − 1/u ⇒ 1/20 = 1/60 − 1/u [1]\nu = −30 cm, so the object is 30 cm in front of the lens. [1]\n(iii) m = v/u = 60/(−30) = −2 (image is twice the size and inverted) [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 3.0,
+   "answer": "(i) Clouds contain large water droplets and dust particles which scatter all wavelengths of sunlight nearly equally, [1]\nso the scattered light is white. [1]\n(ii) Air molecules scatter blue light (short wavelength) much more than red (scattering ∝ 1/λ⁴), so the sky appears blue. [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 3.0,
+   "answer": "(i) SONAR [1]\n(ii) Pitch is related to frequency; [1]\nloudness is related to amplitude (intensity). [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 4.0,
+   "answer": "(i) When the stem touches the table, the table top is set into forced vibrations; its large vibrating area makes the sound much louder. [1]\n(ii) 2d = v × 3.5 and 2(d − 84) = v × 3 [1]\nSubtracting: 168 = 0.5v, so v = 336 m/s [1]\nd = 336 × 3.5 / 2 = 588 m [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(a)",
+   "marks": 3.0,
+   "answer": "(i) Soft iron (laminated) [1]\n(ii) Input (primary) coil wound on one arm with more turns [1]\nand output (secondary) coil wound on the other arm with fewer turns (step-down, N_p : N_s = 220 : 44 = 5 : 1). [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(b)",
+   "marks": 3.0,
+   "answer": "(i) Superconductors are substances whose resistance becomes zero below a certain (critical) low temperature. [1]\n(ii) I = P/V = 110/220 = 0.5 A [1]\n(iii) A semiconductor such as silicon / germanium (or carbon). [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(c)",
+   "marks": 4.0,
+   "answer": "3 Ω ∥ 1.5 Ω = (3 × 1.5)/4.5 = 1 Ω; total external R = 1 + 4 = 5 Ω [1]\np.d. across the parallel pair = 0.3 × 1 = 0.3 V [1]\n(i) Current through 3 Ω = 0.3/3 = 0.1 A [1]\n(ii) ε = I(R + r) ⇒ 1.8 = 0.3(5 + r) ⇒ r = 1 Ω [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(a)",
+   "marks": 3.0,
+   "answer": "(i) Heat capacity is the amount of heat needed to raise the temperature of the whole body by 1 °C (1 K). [1]\n(ii) J K⁻¹ [1]\n(iii) Heat capacity = mass × specific heat capacity [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(b)",
+   "marks": 3.0,
+   "answer": "(i) AB is the solid state and CD the liquid state; the specific heat capacity of the liquid is more than that of the solid, [1]\nso its temperature rises more slowly for the same rate of heating. [1]\n(ii) Melting point = t₁; boiling point = t₂ [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(c)",
+   "marks": 4.0,
+   "answer": "Heat to melt ice = 60 × 336 = 20160 J; heat to warm melted ice to T = 60 × 4.2 × T = 252T [1]\nHeat given by water = 140 × 4.2 × (50 − T) = 29400 − 588T [1]\n29400 − 588T = 20160 + 252T ⇒ 840T = 9240 [1]\nT = 11 °C [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(a)",
+   "marks": 3.0,
+   "answer": "(i) Diagram: armature coil between N and S poles of a magnet, split-ring commutator, carbon brushes, battery [1]\nwith all parts correctly labelled [1]\n(ii) Electric fans, toys, mixers, electric trains (any one) [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(b)",
+   "marks": 3.0,
+   "answer": "(i) Fission: a heavy nucleus splits into two lighter nuclei [1]\nFusion: two light nuclei combine to form a heavier nucleus (needs very high temperature) [1]\n(ii) Store nuclear waste in thick lead/concrete containers and bury it deep underground, away from habitation. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(c)",
+   "marks": 4.0,
+   "answer": "(i) B: 82 protons and 126 neutrons [1]\n(ii) C: 83 protons and 125 neutrons [1]\n(iii) Mass number of A = 84 + 128 = 212 [1]\n(iv) No. Gamma radiation has no charge and no mass, so the composition stays the same. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section II: attempt any four questions"
+  }
+ ]
+}

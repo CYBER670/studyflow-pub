@@ -1,0 +1,216 @@
+{
+ "paper_id": "icse-2018-861",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:35:31",
+ "max_marks": 100,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 2.0,
+   "answer": "Abstraction is the act of representing only the essential features of an object [1]\nwithout including the background details or implementation. [1]",
+   "marking": "",
+   "chapter": "Class as the Basis of all Computation",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 2.0,
+   "answer": "Searching is finding whether a particular element is present in a list (and its position). [1]\nSorting is arranging the elements of a list in ascending or descending order. [1]",
+   "marking": "",
+   "chapter": "Arrays (1D)",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 2.0,
+   "answer": "isUpperCase() checks whether a character is in upper case and returns a boolean. [1]\ntoUpperCase() converts a character to upper case and returns a char. [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 2.0,
+   "answer": "Private members can be accessed only within the class in which they are declared. [1]\nPublic members can be accessed from anywhere, inside or outside the class. [1]",
+   "marking": "",
+   "chapter": "Encapsulation",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 2.0,
+   "answer": "(i) char – primitive; (ii) arrays – non-primitive [1]\n(iii) int – primitive; (iv) classes – non-primitive [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 2.0,
+   "answer": "(i) 65 [1]\n(ii) java.lang [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 2.0,
+   "answer": "while is an entry-controlled loop: the condition is checked before the body, so it may not run at all. [1]\ndo-while is an exit-controlled loop: the body runs at least once before the condition is checked. [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 2.0,
+   "answer": "Option (i): BEST OF LUCK [2]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(d)",
+   "marks": 2.0,
+   "answer": "char check(int n) [2]",
+   "marking": "",
+   "chapter": "User-defined Methods",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(e)",
+   "marks": 2.0,
+   "answer": "(i) boolean [1]\n(ii) double [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 2.0,
+   "answer": "Math.sqrt(3 * x + x * x) / (a + b) [2]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(b)",
+   "marks": 2.0,
+   "answer": "y = 8 + (9 + 9 + 7) [1]\ny = 33 [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(c)",
+   "marks": 2.0,
+   "answer": "(i) -5.0 [1]\n(ii) 4.0 + 8.0 = 12.0 [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(d)",
+   "marks": 2.0,
+   "answer": "Any two: it has the same name as the class; it has no return type (not even void); [1]\nit is called automatically when an object is created; it is used to initialise data members. [1]",
+   "marking": "",
+   "chapter": "Constructors",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(e)",
+   "marks": 2.0,
+   "answer": "Incredible [1]\nworld [1]",
+   "marking": "",
+   "chapter": "String Handling",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(f)",
+   "marks": 2.0,
+   "answer": "switch (var) { case 1: System.out.println(\"good\"); break; case 2: System.out.println(\"better\"); break; [1]\ncase 3: System.out.println(\"best\"); break; default: System.out.println(\"invalid\"); } [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(g)",
+   "marks": 2.0,
+   "answer": "(i) ACHIAVAMANT [1]\n(ii) -18 ('D' − 'V' = 68 − 86) [1]",
+   "marking": "",
+   "chapter": "String Handling",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(h)",
+   "marks": 2.0,
+   "answer": "false [1]\nJAI [1]",
+   "marking": "",
+   "chapter": "Arrays (1D)",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 2.0,
+   "answer": "discount = (bill > 10000) ? bill * 10.0 / 100 : bill * 5.0 / 100; [2]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(j)",
+   "marks": 2.0,
+   "answer": "Output: 20 [1]\nThe loop executes 0 times (5 > 10 is false at the start). [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass RailwayTicket\n{\nString name, coach;\nlong mobno;\nint amt, totalamt;\nvoid accept()\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter name:\");\nname = sc.nextLine();\nSystem.out.println(\"Enter coach (First_AC / Second_AC / Third_AC / sleeper):\");\ncoach = sc.nextLine();\nSystem.out.println(\"Enter mobile number:\");\nmobno = sc.nextLong();\nSystem.out.println(\"Enter basic amount:\");\namt = sc.nextInt();\n}\nvoid update()\n{\nif (coach.equalsIgnoreCase(\"First_AC\"))\ntotalamt = amt + 700;\nelse if (coach.equalsIgnoreCase(\"Second_AC\"))\ntotalamt = amt + 500;\nelse if (coach.equalsIgnoreCase(\"Third_AC\"))\ntotalamt = amt + 250;\nelse\ntotalamt = amt;\n}\nvoid display()\n{\nSystem.out.println(\"Name: \" + name);\nSystem.out.println(\"Coach: \" + coach);\nSystem.out.println(\"Total amount: \" + totalamt);\nSystem.out.println(\"Mobile number: \" + mobno);\n}\npublic static void main(String args[])\n{\nRailwayTicket ob = new RailwayTicket();\nob.accept();\nob.update();\nob.display();\n}\n}",
+   "marking": "Marking: class and variables [2], accept() with Scanner [3], update() with coach-wise charges [5], display() [3], main() [2].",
+   "chapter": "Class as the Basis of all Computation",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass Pronic\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter a number:\");\nint n = sc.nextInt();\nboolean found = false;\nfor (int i = 0; i * (i + 1) <= n; i++)\n{\nif (i * (i + 1) == n)\n{\nfound = true;\nbreak;\n}\n}\nif (found)\nSystem.out.println(n + \" is a Pronic number\");\nelse\nSystem.out.println(n + \" is not a Pronic number\");\n}\n}",
+   "marking": "Marking: input [3], loop checking i × (i + 1) [7], flag and correct message [5].",
+   "chapter": "User-defined Methods",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass Capitalise\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter a string in lower case:\");\nString s = sc.nextLine();\ns = \" \" + s;\nString res = \"\";\nfor (int i = 1; i < s.length(); i++)\n{\nchar ch = s.charAt(i);\nif (s.charAt(i - 1) == ' ')\nch = Character.toUpperCase(ch);\nres = res + ch;\n}\nSystem.out.println(res);\n}\n}",
+   "marking": "Marking: input [2], loop over characters [5], capitalising the first letter and letters after spaces [6], output [2].",
+   "chapter": "String Handling",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7",
+   "marks": 15.0,
+   "answer": "class Volume\n{\ndouble volume(double R)\n{\nreturn 4.0 / 3 * 22.0 / 7 * R * R * R;\n}\ndouble volume(double H, double R)\n{\nreturn 22.0 / 7 * R * R * H;\n}\ndouble volume(double L, double B, double H)\n{\nreturn L * B * H;\n}\npublic static void main(String args[])\n{\nVolume ob = new Volume();\nSystem.out.println(\"Sphere: \" + ob.volume(7.0));\nSystem.out.println(\"Cylinder: \" + ob.volume(10.0, 7.0));\nSystem.out.println(\"Cuboid: \" + ob.volume(2.0, 3.0, 4.0));\n}\n}",
+   "marking": "Marking: each overloaded method with correct signature, formula and return [4 each], main() calling them [3].",
+   "chapter": "User-defined Methods",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass Patterns\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"1. Pattern 1\");\nSystem.out.println(\"2. Pattern 2\");\nSystem.out.println(\"Enter your choice:\");\nint ch = sc.nextInt();\nswitch (ch)\n{\ncase 1:\nfor (int i = 5; i >= 1; i--)\n{\nfor (int j = 0; j < i; j++)\nSystem.out.print((char) ('A' + j));\nSystem.out.println();\n}\nbreak;\ncase 2:\nString w = \"BLUE\";\nfor (int i = 0; i < w.length(); i++)\n{\nfor (int j = 0; j <= i; j++)\nSystem.out.print(w.charAt(i));\nSystem.out.println();\n}\nbreak;\ndefault:\nSystem.out.println(\"Incorrect option\");\n}\n}\n}",
+   "marking": "Marking: menu and input [3], pattern 1 nested loops [5], pattern 2 using charAt of \"BLUE\" [5], error message [2].",
+   "chapter": "String Handling",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass Deviation\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter number of students:\");\nint n = sc.nextInt();\nString name[] = new String[n];\nint totalmarks[] = new int[n];\ndouble sum = 0;\nfor (int i = 0; i < n; i++)\n{\nSystem.out.println(\"Enter name and total marks:\");\nname[i] = sc.next();\ntotalmarks[i] = sc.nextInt();\nsum = sum + totalmarks[i];\n}\ndouble avg = sum / n;\nSystem.out.println(\"Average = \" + avg);\nfor (int i = 0; i < n; i++)\nSystem.out.println(name[i] + \"\\tDeviation = \" + (totalmarks[i] - avg));\n}\n}",
+   "marking": "Marking: input of N and two arrays [5], sum and average [4], deviation loop and output [6].",
+   "chapter": "Arrays (1D)",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "paper_id": "icse-2024-501",
+ "source": "ai",
+ "generated_at": "2026-12-04T14:16:44",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(a) Parliament [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(c) Sessions Court [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(c) It works on the spirit of compromise [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(b) Q and S (citizens under 62 with 10 years as advocate or in judicial office) [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(b) Lack of quorum (quorum = 1/10 of 550 = 55) [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(c) Discretionary [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(b) R is the reason for A [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(d) Ilbert Bill [1]",
+   "marking": "",
+   "chapter": "History: Growth of Nationalism",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(c) could be arrested without a warrant [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(c) Lord Lytton [1]",
+   "marking": "",
+   "chapter": "History: Growth of Nationalism",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(c) Write a petition to the authorities highlighting the problem [1]",
+   "marking": "",
+   "chapter": "History: First Phase of the Indian National Movement",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(d) To train and organise public opinion in the country [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(a) Raja Rammohan Roy [1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(a) Austria and Hungary became separate states (a result of the First World War) [1]",
+   "marking": "",
+   "chapter": "History: WWII",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(a) Mutual non-aggression [1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xvi)",
+   "marks": 1.0,
+   "answer": "(b) Hitler's attack on Poland (the cartoon shows Danzig) [1]",
+   "marking": "",
+   "chapter": "History: WWII",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 2.0,
+   "answer": "Any two: Habeas Corpus; Mandamus; Prohibition; Certiorari; Quo Warranto. [1+1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 2.0,
+   "answer": "Any two: I must keep a British army in my state and pay for it; I must keep a British Resident at my court; I cannot make war or treaties with other states without British permission; I cannot employ other Europeans without British approval. [1+1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 2.0,
+   "answer": "Any two: failure of the Cripps Mission; threat of a Japanese invasion of India; rising prices and shortages during the war; the British refusal to grant independence. [1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(iv)",
+   "marks": 2.0,
+   "answer": "1907. [1]\nThe Congress split into two groups, the Moderates and the Assertive (Extremist) Nationalists, and the Moderates controlled the Congress. [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(v)",
+   "marks": 2.0,
+   "answer": "Any two: glorification of the state and of the leader; one-party rule and opposition to democracy; extreme nationalism; opposition to communism; use of force and an aggressive foreign policy. [1+1]",
+   "marking": "",
+   "chapter": "History: Rise of Dictatorships",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(vi)",
+   "marks": 2.0,
+   "answer": "Hiroshima [1]\nand Nagasaki [1]",
+   "marking": "",
+   "chapter": "History: WWII",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(vii)",
+   "marks": 2.0,
+   "answer": "Any two: an ordinance has the same force as an Act of Parliament; it must be placed before Parliament for approval when it reassembles; it lapses six weeks after Parliament reassembles unless approved; it is issued by the President when Parliament is not in session. [1+1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 3.0,
+   "answer": "The Rajya Sabha is never dissolved as a whole. [1]\nIts members are elected for six years, [1]\nand one-third of them retire every two years, so it continues permanently. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 3.0,
+   "answer": "The maximum strength is 250 members. [1]\n238 are representatives of the States and Union Territories, elected by the elected members of their Legislative Assemblies by proportional representation (single transferable vote). [1]\n12 are nominated by the President from people with special knowledge of literature, science, art and social service. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 4.0,
+   "answer": "Lok Sabha (any two): Money Bills can be introduced only in the Lok Sabha; the Council of Ministers is responsible only to the Lok Sabha and it alone can pass a no-confidence motion; it has the final say on the budget. [1+1]\nRajya Sabha (any two): it can, by a two-thirds majority, declare a State List subject to be of national importance (Article 249); it can, by a two-thirds majority, create new All India Services (Article 312). [1+1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "4(i)",
+   "marks": 3.0,
+   "answer": "Council of Ministers is a larger body (Cabinet, State and Deputy Ministers); the Cabinet is a smaller body of senior ministers. [1]\nThe Council of Ministers rarely meets as a whole; the Cabinet meets regularly. [1]\nThe Cabinet takes the policy decisions; the Council of Ministers carries out the decisions of the Cabinet. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 3.0,
+   "answer": "Cabinet Ministers are appointed by the President on the advice of the Prime Minister. [1]\nAny two administrative powers: enforcing laws and policies; co-ordinating the work of different ministries; making major appointments (through the President); maintaining law and order and defence. [1+1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 4.0,
+   "answer": "Any four: the Prime Minister advises the President on the appointment of other ministers; communicates the decisions of the Council of Ministers to the President; gives information about administration and proposed laws when the President asks; advises the President on summoning and proroguing Parliament and dissolving the Lok Sabha; advises on important appointments such as Governors, judges and ambassadors. [1+1+1+1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 3.0,
+   "answer": "The Supreme Court has the Chief Justice of India and not more than 33 other judges (34 in all). [1]\nIt is a Court of Record because its decisions and proceedings are recorded and used as precedents (evidence) in later cases, [1]\nand it has the power to punish for its own contempt. [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 3.0,
+   "answer": "Judicial Review is the power of the Supreme Court to examine the constitutional validity of laws passed by the legislature and orders of the executive. [1]\nIf a law goes against the Constitution or violates Fundamental Rights, [1]\nthe Court can declare it null and void (unconstitutional). [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 4.0,
+   "answer": "Original jurisdiction means cases that can be started directly in the Supreme Court, not on appeal. [1]\nAny three: disputes between the Centre and one or more States; disputes between the Centre and some States on one side and other States on the other; disputes between two or more States; cases about the enforcement of Fundamental Rights (writs). [1+1+1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 3.0,
+   "answer": "Any three: the rule of the East India Company ended and the British Crown took over (Act of 1858); the Governor-General became the Viceroy, representing the Crown; a Secretary of State for India with an India Council of 15 members was appointed; the Board of Control and Court of Directors were abolished. [1+1+1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 3.0,
+   "answer": "Any three: no more annexation of Indian states (Doctrine of Lapse ended); treaties with Indian princes would be honoured; no interference in the religious beliefs and customs of Indians; equal and impartial protection of law; Indians would be admitted to government service on merit, regardless of race or religion; pardon for all rebels except those who killed British subjects. [1+1+1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 4.0,
+   "answer": "Any four: the proportion of Europeans in the army was increased; Europeans held all key posts, including artillery; Indian soldiers were recruited from 'loyal' communities (Sikhs, Gurkhas, Pathans); regiments were mixed by caste and region to prevent unity (divide and rule); Indian soldiers were kept away from the latest weapons. [1+1+1+1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 3.0,
+   "answer": "Lord Curzon partitioned Bengal (1905). [1]\nAny two: to divide Hindus and Muslims (divide and rule); to weaken Bengal, the centre of the national movement; to reduce the influence of Bengali-speaking people by making them a minority in their province. [1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 3.0,
+   "answer": "Objective: Swaraj (complete self-rule) achieved through active methods like boycott and swadeshi. [1]\nAny two contributions of Tilak: declared \"Swaraj is my birthright and I shall have it\"; started the newspapers Kesari and Maratha; organised Ganapati and Shivaji festivals to unite people; started the Home Rule League (1916). [1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 4.0,
+   "answer": "The Muslim League was formed in 1906 (at Dacca). [1]\nAny three objectives: to promote loyalty to the British government among Muslims; to protect and advance the political rights of Muslims; to present Muslim needs to the government; to prevent hostility between Muslims and other communities. [1+1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 3.0,
+   "answer": "Lord Mountbatten (Mountbatten Plan, 3 June 1947). [1]\nAny two: British paramountcy over the Princely States would end; the Princely States were free to join India or Pakistan; or they could remain independent (the plan did not favour this). [1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 3.0,
+   "answer": "Any three: the Muslim League's Direct Action had led to communal riots, which only partition seemed able to stop; the Interim Government had failed because of the League's non-cooperation; Congress leaders wanted quick independence to deal with India's problems; partition seemed the only way to avoid civil war; the plan kept the country's largest part united. [1+1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 4.0,
+   "answer": "Any four: two independent dominions, India and Pakistan, would be created from 15 August 1947; British control over the Princely States would end; each dominion's Constituent Assembly would make its own constitution and could leave the Commonwealth; the post of Secretary of State for India would end; a Governor-General would be appointed for each dominion; Bengal and Punjab would be divided by a Boundary Commission. [1+1+1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "9(i)",
+   "marks": 3.0,
+   "answer": "Any three causes of the First World War: aggressive nationalism; imperialism and the race for colonies; the system of secret alliances (Triple Alliance and Triple Entente); the arms race (militarism); the immediate cause, the assassination of Archduke Franz Ferdinand at Sarajevo (1914). [1+1+1]",
+   "marking": "",
+   "chapter": "History: WWI",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 3.0,
+   "answer": "The League of Nations. [1]\nAny two objectives: to maintain world peace and settle disputes peacefully; to reduce armaments; to promote international co-operation in economic and social matters; to protect minorities and improve working conditions. [1+1]",
+   "marking": "",
+   "chapter": "History: WWI",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 4.0,
+   "answer": "Any four: Germany accepted the 'war guilt' clause and had to pay heavy reparations; Alsace-Lorraine was returned to France; the Saar coalfields were given to France for 15 years; the Rhineland was demilitarised; Germany's army was limited to 1,00,000 men, with no air force and a small navy; Germany lost all its colonies; Danzig became a free city and Poland got the Polish Corridor. [1+1+1+1]",
+   "marking": "",
+   "chapter": "History: WWI",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "10(i)",
+   "marks": 3.0,
+   "answer": "Any three: maintain international peace and security; investigate disputes and recommend ways to settle them; take military or economic action (sanctions) against an aggressor; recommend the admission of new members and the appointment of the Secretary-General; elect the judges of the International Court of Justice together with the General Assembly. [1+1+1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "10(ii)",
+   "marks": 3.0,
+   "answer": "Any three: to control and eradicate epidemic diseases (smallpox, malaria, polio); to promote research in health; to set international health standards for food and medicines; to provide help to countries in health emergencies; to promote health education and maternal and child health. [1+1+1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "10(iii)",
+   "marks": 4.0,
+   "answer": "Any two founders: Jawaharlal Nehru (India); Gamal Abdel Nasser (Egypt); Josip Broz Tito (Yugoslavia); Sukarno (Indonesia); Kwame Nkrumah (Ghana). [1+1]\nAny two objectives: to keep away from the power blocs of the Cold War; to oppose colonialism, imperialism and racial discrimination; to promote world peace and disarmament; to promote economic co-operation among developing countries. [1+1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  }
+ ]
+}

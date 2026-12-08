@@ -1,0 +1,312 @@
+{
+ "paper_id": "icse-2018-521",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:32:34",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 2.0,
+   "answer": "(i) Watt (W): the power of a source that does 1 joule of work in 1 second (1 W = 1 J s⁻¹). [1]\n(ii) 1 h.p. = 746 W [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 2.0,
+   "answer": "(i) Electric iron: electrical energy → heat energy [1]\n(ii) Ceiling fan: electrical energy → mechanical (kinetic) energy [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 2.0,
+   "answer": "(i) Class II lever (load between fulcrum and effort). [1]\n(ii) The load arm decreases, so the mechanical advantage increases. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 2.0,
+   "answer": "(i) All electromagnetic waves (light of every wavelength) travel with the same speed, 3 × 10⁸ m s⁻¹, in vacuum. [1]\n(ii) 4000 Å (shorter wavelength, higher frequency). [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 2.0,
+   "answer": "(i) Its direction of motion (velocity) changes at every point, so its velocity changes and it is accelerated. [1]\n(ii) 2K/V² = mass, so the unit is the kilogram (kg). [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 2.0,
+   "answer": "(i) f = 1/P = 1/(−5) = −0.2 m = −20 cm [1]\n(ii) Concave (diverging) lens. [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 2.0,
+   "answer": "(i) At 2F (twice the focal length). [1]\n(ii) Between the optical centre and the focus (within the focal length). [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 2.0,
+   "answer": "(i) μ = 1 / sin C [1]\n(ii) Red light (lower refractive index, so higher critical angle). [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(d)",
+   "marks": 2.0,
+   "answer": "(i) Scattering is the absorption and re-emission of light by particles of the medium in all directions. [1]\n(ii) Statement 1: the smoke particles are bigger than the wavelength of light (so all colours are scattered equally). [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(e)",
+   "marks": 2.0,
+   "answer": "At face YZ the ray AB is incident normally (i = 0°), so it passes undeviated. [1]\nIt meets face XZ at i = 30°, less than 42°, so it is refracted out bending away from the normal (r ≈ 48°). [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 2.0,
+   "answer": "(i) Amplitude A : B = 20 : 10 = 2 : 1 [1]\n(ii) Wavelength A : B = 1 : 2 (B has the longer wavelength). [1]",
+   "marking": "Read from the graph; A has twice the amplitude of B.",
+   "chapter": "Sound",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(b)",
+   "marks": 2.0,
+   "answer": "(i) All three in series (only this gives more than 7 Ω). [1]\n(ii) R = 2 + 3 + 5 = 10 Ω [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(c)",
+   "marks": 2.0,
+   "answer": "(i) Nuclear fusion is the combining of two light nuclei to form a heavier nucleus, with release of a large amount of energy. [1]\n(ii) Fusion gives far more energy per unit mass and produces no harmful radioactive waste. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(d)",
+   "marks": 2.0,
+   "answer": "(i) Free vibrations are vibrations of a body with its own natural frequency when it is disturbed and left to itself. [1]\n(ii) The body loses energy to the surroundings because of friction (resistance of the medium). [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(e)",
+   "marks": 2.0,
+   "answer": "(i) Es / Ep = Ns / Np [1]\n(ii) Alternating current (a.c.). [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(a)",
+   "marks": 2.0,
+   "answer": "(i) T (K) = t (°C) + 273 [1]\n(ii) Water. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(b)",
+   "marks": 2.0,
+   "answer": "Heat supplied = P × t = 100 × 4 × 60 = 24000 J [1]\nL = Q/m = 24000 / 0.150 = 1.6 × 10⁵ J kg⁻¹ [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(c)",
+   "marks": 2.0,
+   "answer": "(i) Live wire. [1]\n(ii) Earth wire. [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(d)",
+   "marks": 2.0,
+   "answer": "(i) Isobars are atoms of different elements with the same mass number but different atomic numbers. [1]\n(ii) ⁴⁰₁₈Ar and ⁴⁰₂₀Ca (any correct pair). [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(e)",
+   "marks": 2.0,
+   "answer": "Any two: the strength can be changed (by changing current or turns); magnetism can be switched on or off; polarity can be reversed; they can be made much stronger. [1+1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "5(a)",
+   "marks": 3.0,
+   "answer": "(i) 1 J = 1 N × 1 m = 10⁵ dyne × 10² cm [1]\n= 10⁷ erg [1]\n(ii) θ = 0° (W = F S cos θ is maximum when cos θ = 1). [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 3.0,
+   "answer": "(i) The 12 gf weight (on the right) causes the clockwise moment. [1]\n(ii) Anticlockwise moment = 20 × 6 = 120 gf cm; clockwise moment = 12 × 10 = 120 gf cm; so yes, the rod is in equilibrium. [1]\n(iii) Both moments are now clockwise: 120 + 120 = 240 gf cm [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 4.0,
+   "answer": "(i) Diagram: two pulley blocks, upper fixed block with 2 pulleys and lower movable block with 1 pulley; string tied to the lower block, three strands supporting the load; L, E and T marked (T upwards on each strand). [2]\n(ii) M.A. = L/E = 150/60 = 2.5 [1]\n(iii) Not ideal, since M.A. (2.5) is less than V.R. (3). [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 3.0,
+   "answer": "(i) 90° [1]\n(ii) Periscope. [1]\n(iii) The hypotenuse face AB (by total internal reflection). [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 3.0,
+   "answer": "Ray from A parallel to the axis, after refraction, passes through F₂. [1]\nRay from A through O goes undeviated; ray from A directed as if from F₁ emerges parallel to the axis. [1]\nThe refracted rays diverge; extended backwards they meet on the same side as the object, giving a virtual, erect, magnified image A′B′. [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 4.0,
+   "answer": "1/v − 1/u = 1/f, with u = −12 cm, f = +8 cm [1]\n1/v = 1/8 − 1/12 = 1/24 [1]\n(i) v = +24 cm, on the other side of the lens. [1]\n(ii) Real, inverted and magnified (m = −2). [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 3.0,
+   "answer": "Right-angled isosceles prism drawn with its hypotenuse face at the bottom (rays entering a short face). [1]\nTwo rays from an inverted object enter the first face, are totally internally reflected at the hypotenuse, and leave by the other face. [1]\nThe rays cross over, so the emergent image is erect (as in a prism used in projection lanterns / binoculars). [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 3.0,
+   "answer": "(i) Forced vibrations. [1]\n(ii) Resonance. [1]\n(iii) The frequency of fork B equals the natural frequency of the stretched wire, so the wire vibrates with a large amplitude (resonance) and throws the rider off. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 4.0,
+   "answer": "(i) Direct sound reaches the person in 2 s: distance = 320 × 2 [1]\n= 640 m [1]\n(ii) Echo path: ship → cliff → ship → person takes 3 s: 2x + 640 = 320 × 3 = 960 [1]\nx = 160 m [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(a)",
+   "marks": 3.0,
+   "answer": "(i) No. Current drawn I = P/V = 5000/200 = 25 A, which is more than 8 A, so the fuse would blow. [2]\n(ii) Fuse and switch (also MCB). [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(b)",
+   "marks": 3.0,
+   "answer": "6 Ω ∥ 3 Ω = 18/9 = 2 Ω; 4 Ω ∥ 12 Ω = 48/16 = 3 Ω [1]\n(i) R_AB = 2 + 3 = 5 Ω [1]\n(ii) No, resistivity depends only on the material (and temperature), not on the thickness. [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(c)",
+   "marks": 4.0,
+   "answer": "(i) Energy per week = 2 kW × 2 h × 7 = 28 kWh [1]\nCost = 28 × 4.25 = ₹119 [1]\n(ii) A power circuit carries a heavy current (15 A); if the current exceeds the safe limit (short circuit or overload), [1]\nthe fuse melts and breaks the circuit, protecting the wiring and appliances from damage and fire. [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(a)",
+   "marks": 3.0,
+   "answer": "(i) Melting (fusion). [1]\n(ii) No, it does not increase (temperature stays constant). [1]\n(iii) Latent heat (of fusion). [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(b)",
+   "marks": 3.0,
+   "answer": "(i) Heat capacity is the heat needed to raise the temperature of the whole body by 1°C; specific heat capacity is for unit mass (1 kg) of the substance. [1]\nHeat capacity depends on mass and material (unit J K⁻¹); specific heat capacity depends only on the material (unit J kg⁻¹ K⁻¹). [1]\n(ii) Heat capacity = mass × specific heat capacity [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(c)",
+   "marks": 4.0,
+   "answer": "Heat lost by water = 0.17 × 4200 × (50 − 5) = 32130 J [1]\nHeat gained by ice = m × 336000 + m × 4200 × 5 = 357000m [1]\n357000m = 32130 [1]\nm = 0.09 kg = 90 g [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(a)",
+   "marks": 3.0,
+   "answer": "(i) A: South pole; B: North pole. [1]\n(ii) Increase the current (or increase the number of turns). [1]\n(iii) The polarities are reversed: A becomes North and B South. [1]",
+   "marking": "Polarity depends on the winding shown; most keys give A as south and B as north.",
+   "chapter": "Electromagnetism",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(b)",
+   "marks": 3.0,
+   "answer": "(i) ²³⁵₉₂U [1]\n(ii) It undergoes fission with slow (thermal) neutrons, while U-238 needs fast neutrons and mostly absorbs them. [1]\n(iii) ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(c)",
+   "marks": 4.0,
+   "answer": "(i) Gamma radiation. [1]\n(ii) C (beta particles) has a much smaller mass than A (alpha particles), so it is deflected more. [1]\n(iii) A (alpha), since it cannot penetrate the skin. [1]\n(iv) C (beta radiation, from carbon-14). [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section II: attempt any four questions"
+  }
+ ]
+}

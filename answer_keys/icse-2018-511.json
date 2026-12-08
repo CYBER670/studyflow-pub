@@ -1,0 +1,264 @@
+{
+ "paper_id": "icse-2018-511",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:35:04",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 3.0,
+   "answer": "2[x 7; 9 y−5] + [6 −7; 4 5] = [2x + 6 7; 22 2y − 5] [1]\n2x + 6 = 10 ⇒ x = 2 [1]\n2y − 5 = 15 ⇒ y = 10 [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 3.0,
+   "answer": "n = 30 months; I = 600 × (30 × 31)/(2 × 12) × 10/100 [1]\n= 600 × 38.75 × 0.1 = ₹2325 [1]\nMaturity value = 600 × 30 + 2325 = ₹20,325 [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 4.0,
+   "answer": "(i) Prime: only 2, so P = 1/10 [1]\n(ii) Divisible by 4: 4, 8, 12, 16, 20, so P = 5/10 = 1/2 [1]\n(iii) Multiple of 6: 6, 12, 18, so P = 3/10 [1]\n(iv) Odd number: none, so P = 0 [1]",
+   "marking": "",
+   "chapter": "Probability",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 3.0,
+   "answer": "(i) 2πr = 132 ⇒ r = (132 × 7)/(2 × 22) [1]\n= 21 cm [1]\n(ii) V = πr²h = (22/7) × 21 × 21 × 25 = 34,650 cm³ [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 3.0,
+   "answer": "2(2k + 1) = (k − 3) + (4k + 3) [1]\n4k + 2 = 5k [1]\nk = 2 [1]",
+   "marking": "",
+   "chapter": "Arithmetic Progression",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 4.0,
+   "answer": "(i) ∠QRS = 180° − ∠QPS = 180° − 73° = 107° (opposite angles of a cyclic quadrilateral) [1]\n∠PQR = 180° − ∠PSR = 180° − 82° = 98° [1]\n(ii) ∠RQS = 98° − 55° = 43° [1]\n(iii) ∠PRQ = ∠PSQ = 180° − 73° − 55° = 52° (angles in the same segment) [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 3.0,
+   "answer": "f(−2) = −8 − 2a + b = 0 ⇒ b − 2a = 8 [1]\nf(−3) = −27 − 3a + b = 0 ⇒ b − 3a = 27 [1]\na = −19, b = −30 [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(b)",
+   "marks": 3.0,
+   "answer": "sec²θ + cosec²θ = 1/cos²θ + 1/sin²θ = (sin²θ + cos²θ)/(sin²θ cos²θ) = 1/(sin²θ cos²θ) [1]\n√(sec²θ + cosec²θ) = 1/(sinθ cosθ) [1]\ntanθ + cotθ = (sin²θ + cos²θ)/(sinθ cosθ) = 1/(sinθ cosθ), hence proved. [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(c)",
+   "marks": 4.0,
+   "answer": "Histogram with correct scale and rectangles of heights 4, 18, 9, 6, 7, 2, 4. [2]\nMode found by joining the corners of the tallest bar to the adjacent bars. [1]\nMode ≈ 4600 runs (4000 + 14/23 × 1000 ≈ 4609). [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(a)",
+   "marks": 3.0,
+   "answer": "−2 + 10x ≤ 13x + 10 ⇒ −12 ≤ 3x ⇒ x ≥ −4 [1]\n13x + 10 < 24 + 10x ⇒ 3x < 14 ⇒ x < 4⅔ [1]\nSolution set = {−4, −3, −2, −1, 0, 1, 2, 3, 4}, shown on the number line. [1]",
+   "marking": "",
+   "chapter": "Linear Inequations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(b)",
+   "marks": 3.0,
+   "answer": "Slope of 3x − 5y = 7 is 3/5; slope of 4x + ay + 9 = 0 is −4/a [1]\n(3/5)(−4/a) = −1 [1]\na = 12/5 = 2.4 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Equation of a Line",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(c)",
+   "marks": 4.0,
+   "answer": "x² + 7x − 7 = 0; x = [−7 ± √(49 + 28)]/2 [1]\n= (−7 ± √77)/2 = (−7 ± 8.775)/2 [1]\nx = 0.89 [1]\nor x = −7.89 [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "5(a)",
+   "marks": 3.0,
+   "answer": "ar³ = 16 and ar⁶ = 128 ⇒ r³ = 8 [1]\nr = 2 [1]\na = 16/8 = 2 [1]",
+   "marking": "",
+   "chapter": "Geometric Progression",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 3.0,
+   "answer": "(i) Market value = 50 − 5 = ₹45; number of shares = 22500/45 = 500 [1]\n(ii) Dividend = 500 × 12% × 50 = ₹3000 [1]\n(iii) Rate of return = 3000/22500 × 100 = 13.33% ≈ 13% [1]",
+   "marking": "Shares and dividend.",
+   "chapter": "Banking",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 4.0,
+   "answer": "(i) Correct graph with ABCD and its reflection A′B′CD. [1]\n(ii) A′(−2, 2), B′(−2, −2) [1]\n(iii) C(0, −1) and D(0, 1) are invariant (they lie on the y-axis). [1]\n(iv) A′B′CD is a trapezium (A′B′ ∥ CD). [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Reflection",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 3.0,
+   "answer": "Componendo and dividendo: 4x / 2√(4x² − 1) = 5/3 ⇒ 2x/√(4x² − 1) = 5/3 [1]\n4x²/(4x² − 1) = 25/9 ⇒ 36x² = 100x² − 25 ⇒ 64x² = 25 [1]\nx = 5/8 (positive) [1]",
+   "marking": "",
+   "chapter": "Ratio & Proportion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 3.0,
+   "answer": "AC = [2 − 3 0 + 12; 5 − 7 0 + 28] = [−1 12; −2 28] [1]\nB² = [−4 28; −7 45]; 10C = [10 0; −10 40] [1]\nAC + B² − 10C = [−15 40; 1 33] [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 4.0,
+   "answer": "LHS = (1 + cosθ/sinθ − 1/sinθ)(1 + sinθ/cosθ + 1/cosθ) [1]\n= [(sinθ + cosθ − 1)/sinθ][(cosθ + sinθ + 1)/cosθ] [1]\n= [(sinθ + cosθ)² − 1]/(sinθ cosθ) = (1 + 2 sinθ cosθ − 1)/(sinθ cosθ) [1]\n= 2 sinθ cosθ/(sinθ cosθ) = 2 = RHS [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 3.0,
+   "answer": "Equal roots: b² − 4ac = 0 ⇒ 16k² − 4(k² − k + 2) = 0 [1]\n12k² + 4k − 8 = 0 ⇒ 3k² + k − 2 = 0 ⇒ (3k − 2)(k + 1) = 0 [1]\nk = 2/3 or k = −1 [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 3.0,
+   "answer": "(i) AC on map = √(6² + 8²) = 10 cm [1]\nActual AC = 10 × 50,000 cm = 5 km [1]\n(ii) 1 cm represents 0.5 km, so 1 cm² represents 0.25 km²; area = 48 × 0.25 = 12 km² [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 4.0,
+   "answer": "M = [(1 × (−1) + 2 × 2)/3, (1 × 2 + 2 × 5)/3] [1]\nM = (1, 4) [1]\nSlope of CM = (8 − 4)/(5 − 1) = 1 [1]\nEquation: y − 4 = 1(x − 1) ⇒ y = x + 3 (x − y + 3 = 0) [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Equation of a Line",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(a)",
+   "marks": 3.0,
+   "answer": "7500/(x − 20) − 7500/x = 100 [1]\nx² − 20x − 1500 = 0 ⇒ (x − 50)(x + 30) = 0 [1]\nOriginal number of children = 50 [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(b)",
+   "marks": 3.0,
+   "answer": "Class marks 5, 15, 25, 35, 45; Σf = 30 + a; Σfx = 35 + 15a + 200 + 350 + 225 = 810 + 15a [1]\n(810 + 15a)/(30 + a) = 24 ⇒ 810 + 15a = 720 + 24a [1]\na = 10 [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(c)",
+   "marks": 4.0,
+   "answer": "△ABC constructed with BC = 5 cm, ∠ABC = 120°, AB = 6.5 cm. [1]\n(i) Perpendicular bisectors of AB and BC meet at O; circumcircle drawn with centre O. [1]\n(ii) Bisector of ∠ABC drawn to meet the circle at D. [1]\nABCD joined: cyclic quadrilateral with D equidistant from AB and BC. [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(a)",
+   "marks": 3.0,
+   "answer": "5550 = 1000 × n(n + 1)/24 × 10/100 [1]\nn(n + 1) = 1332 = 36 × 37 [1]\nn = 36 months = 3 years [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(b)",
+   "marks": 3.0,
+   "answer": "(i) MN ∥ QR, so △PMN ~ △PQR; MN/QR = PM/PQ = 2/5 [1]\n(ii) In △OMN and △ORQ: ∠OMN = ∠ORQ (alternate angles) and ∠MON = ∠ROQ (vertically opposite), so △OMN ~ △ORQ (AA). [1]\n(iii) Area △OMN : Area △ORQ = (MN/QR)² = 4 : 25 [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(c)",
+   "marks": 4.0,
+   "answer": "Volume of cone = (1/3)(22/7)(7²)(4) = 205.33 cm³ [1]\nVolume of cylinder = (22/7)(7²)(4) = 616 cm³ [1]\nVolume of hemisphere = (2/3)(22/7)(7³) = 718.67 cm³ [1]\nTotal volume = 1540 cm³ [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(a)",
+   "marks": 3.0,
+   "answer": "f(2) = 16 + 12 − 18 − 10 = 0, so (x − 2) is a factor. [1]\n2x³ + 3x² − 9x − 10 = (x − 2)(2x² + 7x + 5) [1]\n= (x − 2)(x + 1)(2x + 5) [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(b)",
+   "marks": 3.0,
+   "answer": "QR = OP = OQ (radii), so in △OQR ∠QOR = ∠QRO = 20° [1]\n∠OQP = 20° + 20° = 40° (exterior angle); OP = OQ, so ∠OPQ = 40° [1]\nx = ∠OPR + ∠ORP = 40° + 20° = 60° (exterior angle of △OPR) [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(c)",
+   "marks": 4.0,
+   "answer": "In △PQR: tan 60° = QR/PQ = 50/PQ [1]\nPQ = 50/√3 = 28.87 m [1]\nIn △QPT: tan 30° = PT/PQ ⇒ PT = (50/√3)(1/√3) = 50/3 [1]\nPT ≈ 16.67 ≈ 17 m [1]",
+   "marking": "",
+   "chapter": "Heights & Distances",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "11(a)",
+   "marks": 4.0,
+   "answer": "a + 3d = 22 and a + 14d = 66 ⇒ 11d = 44 [1]\nd = 4, a = 10 [1]\nS₈ = (8/2)[2 × 10 + 7 × 4] [1]\n= 4 × 48 = 192 [1]",
+   "marking": "",
+   "chapter": "Arithmetic Progression",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "11(b)",
+   "marks": 6.0,
+   "answer": "Cumulative frequencies: 4, 12, 32, 46, 53, 59, 60 [1]\nOgive plotted (upper limits against c.f.) with the given scale, smooth curve. [2]\n(i) Median (30th boy) ≈ 149.5 cm [1]\n(ii) Lower quartile (15th boy) ≈ 146 cm [1]\n(iii) c.f. at 158 cm ≈ 50, so tall boys ≈ 60 − 50 = 10 [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

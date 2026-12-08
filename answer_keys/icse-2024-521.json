@@ -1,0 +1,384 @@
+{
+ "paper_id": "icse-2024-521",
+ "source": "ai",
+ "generated_at": "2026-12-04T14:11:58",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(b) kinetic energy to sound energy [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(a) 5 N (F = moment ÷ arm = 1 ÷ 0.2) [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(c) 5 m (the displacement along the direction of the force, A to C) [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(a) 128 (β-emission does not change the mass number) [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(b) A is true but R is false. (UV has a shorter wavelength, so it is scattered more.) [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(c) forced vibrations [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(d) Human forearm [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(b) material [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(a) (switch in the brown live wire, blue neutral wire) [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(a) terminal voltage [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(b) energy is absorbed and temperature remains constant. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(a) m < 1 [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(c) Remain unchanged [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(d) Heat capacity (slope = heat ÷ change in temperature) [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(a) Move away from the slab [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(a)",
+   "marks": 2.0,
+   "answer": "C¹⁴ is the radioisotope. [1]\nUse: carbon dating, to find the age of fossils and old wood. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(b)",
+   "marks": 1.0,
+   "answer": "Class II lever (bottle opener: load between fulcrum and effort). [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 2.0,
+   "answer": "(a) centripetal [1]\n(b) zero [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 2.0,
+   "answer": "Taking moments about the pivot O: F × 0.80 = 120 × 0.20 [1]\nF = 24 ÷ 0.8 = 30 N (upwards) [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iv)",
+   "marks": 2.0,
+   "answer": "(a) A block and tackle of 9 pulleys has VR = 9 (MA up to nearly 9), so a much smaller effort lifts the load, compared with VR = 2 for a single movable pulley. [1]\n(b) With more pulleys in the upper fixed block, the lower movable block is lighter, so less useless load is lifted and the efficiency is higher. [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(v)",
+   "marks": 2.0,
+   "answer": "Sumit: P = 600 ÷ 600 s = 1 W; Amit: P = 300 ÷ 1200 s = 0.25 W [1]\nRatio P(Sumit) : P(Amit) = 1 : 0.25 = 4 : 1 [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(vi)",
+   "marks": 2.0,
+   "answer": "(a) Resistance: decreases [1]\n(b) Intensity of light: increases (more current flows) [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(vii)",
+   "marks": 2.0,
+   "answer": "Minimum distance d = v × 0.1 ÷ 2, so x = 340 × 0.1 ÷ 2 = 17 m and y = 200 × 0.1 ÷ 2 = 10 m [1]\nx > y (x : y = 17 : 10), because the minimum distance is proportional to the speed of sound, which is greater in oxygen. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 2.0,
+   "answer": "(a) The object is placed between the optical centre and the principal focus (within the focal length) of the convex lens. [1]\n(b) A concave lens always forms a diminished (virtual, erect) image, so it cannot magnify. [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 2.0,
+   "answer": "I = P ÷ V = 1540 ÷ 220 = 7 A [1]\nNo, because 7 A is more than the 5 A rating, so the fuse would blow. [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 2.0,
+   "answer": "Any two: strength of the current; number of turns in the coil; strength of the magnetic field; area of the coil. [1+1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 2.0,
+   "answer": "Q = m × L = 500 × 330 [1]\n= 165000 J (165 kJ) [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(v)",
+   "marks": 2.0,
+   "answer": "₉₂U²³⁵ + ₀n¹ → ₅₆Ba¹⁴¹ + ₃₆Kr⁹² + 3 ₀n¹ [1]\nMass number of Ba = 236 − 92 − 3 = 141; atomic number of Kr = 92 − 56 = 36 [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(i)",
+   "marks": 3.0,
+   "answer": "A real image is formed on a screen, so the lens is convex: u = −36 cm, v = +72 cm [1]\n1/f = 1/v − 1/u = 1/72 + 1/36 = 3/72, so f = 24 cm [1]\nP = 100 ÷ f(cm) = 100 ÷ 24 = +4.17 D [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 3.0,
+   "answer": "(a) A = microwaves [1]\n(b) X-rays [1]\n(c) Both are electromagnetic waves that travel at 3 × 10⁸ m/s in vacuum (need no medium). [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(iii)(a)",
+   "marks": 1.0,
+   "answer": "Red light has the longest wavelength, so it is scattered the least and can be seen from the greatest distance. [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(iii)(b)",
+   "marks": 3.0,
+   "answer": "1. The ray meets face AC at 180° − 133° = 47° to the face, so the angle of incidence = 90° − 47° = 43°; it just grazes along AC, so critical angle = 43° [1]\n2. Angle C = 47° (alternate angles, ray parallel to BC) and angle B = 90°, so A = 180° − 90° − 47° = 43° [1]\n3. Violet (a colour with a smaller critical angle than blue) [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 3.0,
+   "answer": "(a) ʷμg = 1 ÷ ᵍμw = 1 ÷ (9/8) = 8/9 [1]\n(b) Principle of reversibility of light [1]\n(c) No (refractive index changes with temperature) [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 3.0,
+   "answer": "(a) False. Light travels fastest in vacuum, so in diamond it covers less than 10x in time t₁. [1]\n(b) c = 10x ÷ t₁ and v = x ÷ t₂ [1]\nμ = c ÷ v = (10x/t₁) ÷ (x/t₂) = 10t₂ ÷ t₁ [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 4.0,
+   "answer": "(a) Inside the prism the ray QR travels parallel to the base, with angle of refraction r = A/2 = 30° [1]\nIt emerges from the second face at e = 45°, bending away from the normal (symmetric path) [1]\n(b) Any two: angle of incidence; angle of the prism; material (refractive index) of the prism; colour (wavelength) of light. [1+1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 3.0,
+   "answer": "(a) The centre of gravity of a body is the point through which the whole weight of the body acts. [1]\n(b) 1. h/3 from the base = 6 ÷ 3 = 2 cm from the broad base [1]\n2. Yes (a solid cone has its C.G. at h/4 = 1.5 cm from the base) [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 3.0,
+   "answer": "(a) Marble A (on the frictionless Path 1) [1]\n(b) Path 1 only [1]\n(c) Both Path 1 and Path 2 [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 4.0,
+   "answer": "(a) Diagram: upper pulley fixed to a rigid support, lower pulley movable with load L hung from it; string tied to the hook of the fixed block, passes under the movable pulley and over the fixed pulley, effort applied downwards at the free end (2 strands support the load). [2]\n(b) 1. MA = efficiency × VR = 0.8 × 2 = 1.6 [1]\n2. Effort = Load ÷ MA = 48 ÷ 1.6 = 30 kgf [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 3.0,
+   "answer": "(a) Ultrasonic waves [1]\n(b) Lata is 10 m from cliff A and 160 m from cliff B. An echo from A would return in 2 × 10 ÷ 320 = 0.0625 s, less than 0.1 s, so it is not heard separately. [1]\nThe first echo heard is from cliff B: t = 2 × 160 ÷ 320 = 1 s [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 3.0,
+   "answer": "(a) ₉₂X²³⁸ → ₉₀Y²³⁴ + ₂He⁴ → ₉₁Z²³⁴ + ₋₁e⁰ (Y has A = 234, Z = 90; X has A = 238, Z = 92) [2]\n(b) U-235 [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 4.0,
+   "answer": "(a) Resonance [1]\n(b) At 5 cm, the natural frequency of the air column equals the frequency of the tuning fork, so the air column vibrates with maximum amplitude. [1]\n(c) Decrease. [1]\nThe natural frequency of an air column is inversely proportional to its length, so a higher frequency needs a shorter column. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 3.0,
+   "answer": "(a) Non-ohmic [1]\n(b) V/I = 5 Ω, 6.67 Ω, 7.5 Ω: the ratio is not constant (V–I graph not a straight line through the origin). [1]\n(c) Ohm's law: the current through a conductor is directly proportional to the potential difference across its ends, provided its temperature and other physical conditions stay the same. [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 3.0,
+   "answer": "(a) Step-down transformer (primary has more turns than the secondary) [1]\n(b) The secondary wire is thicker, [1]\nbecause the secondary carries a larger current, and a thick wire has less resistance so less heat is produced. [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 4.0,
+   "answer": "(a) Each branch: 10 + 6 = 16 Ω and 12 + 4 = 16 Ω; in parallel R = 16 × 16 ÷ 32 = 8 Ω [2]\n(b) I = V ÷ R = 4 ÷ 8 = 0.5 A [1]\n(c) Equal (both branches have 16 Ω, so each carries 0.25 A) [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(i)",
+   "marks": 3.0,
+   "answer": "Heat lost by water = 85 × 4.2 × (30 − 5) = 8925 J [1]\nHeat gained by ice = m × 336 + m × 4.2 × (5 − 0) = 357m [1]\n357m = 8925, so m = 25 g [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 3.0,
+   "answer": "(a) When water freezes it releases its latent heat of fusion (336 J per gram) to the surroundings, so the air becomes warmer. [1]\n(b) No change: the temperature stays at 0 °C, so the average kinetic energy remains the same (only potential energy decreases). [1]\n(c) 1 g of water at 0 °C (it has 336 J more, its latent heat). [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 4.0,
+   "answer": "(a) Any one: number of turns in the coil; speed of rotation; area of the coil; strength of the magnetic field. [1]\n(b) 1. Right-hand thumb rule (Maxwell's) [1]\n2. From X to Y (downwards): the needle at P, in front of (south of) the wire, turns to point west. [1]\n3. The current decreases, so the magnetic field becomes weaker: the lines of force are fewer and farther apart. [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

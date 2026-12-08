@@ -1,0 +1,408 @@
+{
+ "paper_id": "icse-2025-improvement-523",
+ "source": "ai",
+ "generated_at": "2026-12-04T14:00:46",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(d) Deplasmolysis [1]",
+   "marking": "",
+   "chapter": "Absorption by Roots",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(a) Sneezing [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(b) 50% [1]",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(c) Both (A) and (R) are true. [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(b) Centrosome [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(d) 46, 46 [1]",
+   "marking": "",
+   "chapter": "Cell Cycle & Cell Division",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(a) Ammonia [1]",
+   "marking": "",
+   "chapter": "Excretory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(b) (A) is false and (R) is true. [1]\n(It was Mendel, and the pea plant is bisexual.)",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(d) 2, 3 and 4 [1]",
+   "marking": "",
+   "chapter": "Excretory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(b) Crossing over [1]",
+   "marking": "",
+   "chapter": "Cell Cycle & Cell Division",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(a) (A) is true and (R) is false. [1]\n(The bicuspid (mitral) valve separates them.)",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(d) Increased leaf surface area [1]",
+   "marking": "",
+   "chapter": "Transpiration",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(c) Both (A) and (R) are true. [1]",
+   "marking": "",
+   "chapter": "Pollution",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(b) Glomerulus [1]",
+   "marking": "",
+   "chapter": "Excretory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(d) P and R [1]\n(The utriculus gives static balance; fossil fuels are exhaustible.)",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 5.0,
+   "answer": "(a) Interstitial cells (Leydig cells) [1]\n(b) Amniotic fluid [1]\n(c) Swachh Bharat Abhiyan (Mission) [1]\n(d) Auxin [1]\n(e) Organ of Corti [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 5.0,
+   "answer": "(a) cobalt chloride [1]\n(b) pink [1]\n(c) transpiration [1]\n(d) lower [1]\n(e) stomata [1]",
+   "marking": "",
+   "chapter": "Transpiration",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 5.0,
+   "answer": "(a) Menstrual phase → Follicular phase → Ovulatory phase → Luteal phase [1]\n(b) Auditory canal → Ear ossicles → Oval window → Cochlea [1]\n(c) Eyeball → Sclera → Choroid → Retina [1]\n(d) Artery → Arterioles → Capillaries → Vein [1]\n(e) Ovulation → Fertilisation → Implantation → Parturition [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iv)",
+   "marks": 5.0,
+   "answer": "(a) Hypothalamus – 5 [1]\n(b) Medulla oblongata – 3 [1]\n(c) Thalamus – 4 [1]\n(d) Cerebellum – 2 [1]\n(e) Cerebrum – 1 [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(v)",
+   "marks": 5.0,
+   "answer": "(a) Suspensory ligaments [1]\n(b) Alpha (α) cells [1]\n(c) Stroma [1]\n(d) Acrosome [1]\n(e) Lachrymal (tear) glands [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 1.0,
+   "answer": "Thyroxine (excess: exophthalmic goitre) [1]",
+   "marking": "",
+   "chapter": "Endocrine System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 2.0,
+   "answer": "Progesterone [1]\nOestrogen [1]",
+   "marking": "",
+   "chapter": "Endocrine System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 2.0,
+   "answer": "Phytohormones are chemical substances produced in plants that regulate their growth and development. [1]\nGrowth retarding hormone: abscisic acid (ABA) / ethylene. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 2.0,
+   "answer": "Stoma: a tiny pore in the epidermis of the leaf, surrounded by guard cells, for exchange of gases and transpiration. [1]\nStroma: the colourless matrix of the chloroplast where the dark (light independent) reaction takes place. [1]",
+   "marking": "",
+   "chapter": "Photosynthesis",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(v)",
+   "marks": 3.0,
+   "answer": "(a) Guttation [1]\n(b) Water is given out as liquid droplets through hydathodes at the tips and margins of leaves. [1]\n(c) At night/early morning, transpiration is low (humid air) while root pressure is high, so the extra water is pushed out. [1]",
+   "marking": "",
+   "chapter": "Transpiration",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(i)",
+   "marks": 1.0,
+   "answer": "Gestation is the period from conception (fertilisation) to the birth of the baby; about 280 days in humans. [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 2.0,
+   "answer": "(a) Adrenocorticotropic hormone [1]\n(b) Abscisic acid [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 2.0,
+   "answer": "Imbibition: the dry grains absorbed the water and swelled up [1]\ncreating a large imbibition pressure that cracked the walls. [1]",
+   "marking": "",
+   "chapter": "Absorption by Roots",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(iv)",
+   "marks": 2.0,
+   "answer": "(a) Carboxyhaemoglobin [1]\n(b) Oxyhaemoglobin [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(v)",
+   "marks": 3.0,
+   "answer": "(a) Through photosynthesis the forest absorbs a huge amount of carbon dioxide and releases a large amount of oxygen. [1]\n(b) Any one: more CO₂ in the air and global warming / loss of habitat and biodiversity / soil erosion and floods / less rainfall. [1]\n(c) Chlorophyll [1]",
+   "marking": "",
+   "chapter": "Photosynthesis",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(i)",
+   "marks": 1.0,
+   "answer": "Haemophilia [1]",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 2.0,
+   "answer": "(a) Meninges [1]\n(b) The others are parts of a neuron (nerve cell). [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 2.0,
+   "answer": "(a) Renal arteries [1]\n(b) Nephrons [1]",
+   "marking": "",
+   "chapter": "Excretory System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(iv)",
+   "marks": 2.0,
+   "answer": "(a) To kill the cells (stop all chemical reactions) and soften the leaf. [1]\n(b) To remove (dissolve) the chlorophyll so the colour change with iodine can be seen clearly. [1]",
+   "marking": "",
+   "chapter": "Photosynthesis",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(v)",
+   "marks": 3.0,
+   "answer": "Two bean-shaped guard cells enclosing a stoma (pore), surrounded by epidermal cells. [1]\nLabels (any four): guard cell / stoma / chloroplast / nucleus / thick inner wall / epidermal cell / cell wall. [2]",
+   "marking": "Diagram: 1 mark for drawing, 2 marks for labels.",
+   "chapter": "Transpiration",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(i)",
+   "marks": 1.0,
+   "answer": "6CO₂ + 12H₂O → (sunlight, chlorophyll) → C₆H₁₂O₆ + 6O₂ + 6H₂O [1]",
+   "marking": "",
+   "chapter": "Photosynthesis",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 2.0,
+   "answer": "(a) Tympanum (ear drum) [1]\n(b) Eustachian tube [1]",
+   "marking": "",
+   "chapter": "Sense Organs: Eye & Ear",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 2.0,
+   "answer": "(a) Lamarck proposed the theory of 'Use and Disuse' of organs. [1]\n(b) Meningitis is the inflammation of the meninges. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(iv)",
+   "marks": 2.0,
+   "answer": "(a) Mother is a carrier (XᶜX), father is normal (XY); their gametes Xᶜ, X × X, Y give XᶜX, XX, XᶜY, XY; XᶜY is colourblind. [1]\n(b) Male (son) [1]",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(v)",
+   "marks": 3.0,
+   "answer": "(a) Fraternal (non-identical) twins [1]\n(b) Dizygotic [1]\n(c) Lalit: XY; Leela: XX [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(i)",
+   "marks": 1.0,
+   "answer": "Endometrium [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 2.0,
+   "answer": "Any two: heavy, prominent brow ridges / low sloping forehead / large cranial capacity (about 1450 cc) / stout, short body (about 1.5 m) with slightly stooping posture / receding chin. [1+1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 2.0,
+   "answer": "Location: it surrounds the urethra just below the urinary bladder. [1]\nFunction: secretes an alkaline fluid that forms part of semen and activates (nourishes) the sperms. [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(iv)",
+   "marks": 2.0,
+   "answer": "(a) Hypermetropia (long sightedness); accept presbyopia [1]\n(b) Convex lens (bifocal lens for presbyopia) [1]",
+   "marking": "",
+   "chapter": "Sense Organs: Eye & Ear",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(v)",
+   "marks": 3.0,
+   "answer": "A pentagon (deoxyribose sugar) joined on one side to a phosphate group and on the other to a nitrogenous base. [1]\nLabels: phosphate, deoxyribose sugar, nitrogenous base (A/T/G/C). [2]",
+   "marking": "Diagram: 1 mark for drawing, 2 marks for labels.",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(i)",
+   "marks": 1.0,
+   "answer": "Phagocytosis is the engulfing and digesting of bacteria and other foreign particles by white blood cells (neutrophils, monocytes). [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 2.0,
+   "answer": "Any two: X-rays / radioactive isotopes such as strontium-90, iodine-131, caesium-137 / nuclear waste / gamma rays. [1+1]",
+   "marking": "",
+   "chapter": "Pollution",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 2.0,
+   "answer": "Any two: limited resources (food, water, land) / better health and education for each child / less unemployment, poverty and pollution / better living standard. [1+1]",
+   "marking": "",
+   "chapter": "Population",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(iv)",
+   "marks": 2.0,
+   "answer": "(a) Adrenaline [1]\n(b) Adrenal gland (adrenal medulla) [1]",
+   "marking": "",
+   "chapter": "Endocrine System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(v)",
+   "marks": 3.0,
+   "answer": "(a) Blood clot (scab) [1]\n(b) Thrombokinase (thromboplastin) [1]\n(c) Calcium [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Attempt any four questions from Section B"
+  }
+ ]
+}

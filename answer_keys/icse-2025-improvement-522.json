@@ -1,0 +1,344 @@
+{
+ "paper_id": "icse-2025-improvement-522",
+ "source": "ai",
+ "generated_at": "2026-12-04T13:59:33",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(b) I & III [1]\n(Stainless steel contains Fe, Cr, Ni, C, not aluminium.)",
+   "marking": "",
+   "chapter": "Metallurgy",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(d) Sulphuric acid [1]\n(It is dibasic, so it can form NaHSO₄.)",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(c) 0.1 mole [1]\n(M of CaCO₃ = 100; 10/100 = 0.1)",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(a) AgNO₃ [1]",
+   "marking": "",
+   "chapter": "Analytical Chemistry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(a) Both (A) and (R) are true, and (R) is the correct explanation of (A). [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(c) (A) is true but (R) is false. [1]\n(The heavier ore particles settle; the lighter impurities are washed away.)",
+   "marking": "",
+   "chapter": "Metallurgy",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(b) Amphoteric oxide [1]",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(c) 8 g of sulphur dioxide [1]\n(8/64 = 0.125 mol × 22.4 L = 2.8 L)",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(c) Fe₂(SO₄)₃ [1]",
+   "marking": "",
+   "chapter": "Analytical Chemistry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(b) C₃H₈ [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkanes & Alkenes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(c) CO₂ [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkynes & Alcohols",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(c) N₂ [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: NH3",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(a) X & Y [1]\n(NaCl is a strong and acetic acid a weak electrolyte; sugar is a non-electrolyte.)",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(d) an ionic solid. [1]\n(X is magnesium; MgO is ionic.)",
+   "marking": "",
+   "chapter": "Chemical Bonding",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(a) metal [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 5.0,
+   "answer": "(a) 4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂ [1]\n(b) 2SO₂ + O₂ ⇌ 2SO₃ (V₂O₅ catalyst, 450°C) [1]\n(c) SO₃ dissolves in water with great heat, forming a dense fog (mist) of acid that does not condense easily, so it is dissolved in conc. H₂SO₄ instead. [1]\n(d) C is water. [1]\n(e) H₂S₂O₇ + H₂O → 2H₂SO₄ [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: H2SO4",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 5.0,
+   "answer": "(a) Zn²⁺ – 3 [1]\n(b) Fe²⁺ – 5 [1]\n(c) Pb²⁺ – 2 [1]\n(d) Fe³⁺ – 6 [1]\n(e) Ca²⁺ – 1 [1]",
+   "marking": "",
+   "chapter": "Analytical Chemistry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 5.0,
+   "answer": "(a) anode [1]\n(b) BaCl₂ [1]\n(c) downward [1]\n(d) CO₂ [1]\n(e) nitrogen [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iv)",
+   "marks": 5.0,
+   "answer": "(a) Acid [1]\n(b) Non-polar covalent bond [1]\n(c) Electroplating [1]\n(d) Substitution reaction [1]\n(e) Oxidising agent [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(v)",
+   "marks": 5.0,
+   "answer": "(a) 1. Bromoethane: H₃C–CH₂–Br (all bonds drawn, each C with its H atoms) [1]\n2. Methanal: H–C(=O)–H [1]\n3. But-2-yne: H₃C–C≡C–CH₃ [1]\n(b) 1. 2,2-dimethylpropane [1]\n2. Tetrachloromethane [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkanes & Alkenes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 2.0,
+   "answer": "(a) Zn (zinc) [1]\n(b) Pb²⁺ (lead ions) [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 2.0,
+   "answer": "(a) Down a group the atomic size increases, so valence electrons are held less tightly and are lost more easily. [1]\n(b) Aluminium is more reactive than carbon and has a strong affinity for oxygen; Al₂O₃ is very stable, so CO cannot remove its oxygen. [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 3.0,
+   "answer": "(a) Mg > Si > P > S [1]\n(b) I < Br < Cl < F [1]\n(c) Rb > K > Na > Li [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 3.0,
+   "answer": "(a) Blue crystals turn white (water of crystallisation removed). [1]\n(b) Yellow PbO turns into a grey (silvery) mass of lead; water droplets form. [1]\n(c) A pale blue precipitate forms, insoluble in excess NaOH. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(i)",
+   "marks": 3.0,
+   "answer": "(a) O [1]\n(b) N [1]\n(c) P [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 3.0,
+   "answer": "(a) Molten (fused) lead bromide conducts electricity. [1]\n(b) Copper reacts with concentrated nitric acid to form nitrogen dioxide gas. [1]\n(c) Bromoethane reacts with aqueous sodium hydroxide to produce ethanol and sodium bromide. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 4.0,
+   "answer": "(a) – 3 [1]\n(b) – 1 [1]\n(c) – 4 [1]\n(d) – 2 [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: H2SO4",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(i)",
+   "marks": 2.0,
+   "answer": "(a) Calcium oxide is basic and reacts with (absorbs) hydrogen chloride, so no gas was collected. [1]\n(b) Use concentrated sulphuric acid as the drying agent. [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: HCl",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 2.0,
+   "answer": "(a) Cu²⁺ [1]\n(b) Ag [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 3.0,
+   "answer": "2 vol C₂H₆ need 7 vol O₂: 60 cc ethane uses 60 × 7/2 = 210 cc O₂; unused O₂ = 250 − 210 = 40 cc [1]\nCO₂ formed = 60 × 4/2 = 120 cc [1]\nResulting mixture: 120 cc CO₂ + 40 cc O₂ (water is a liquid at room temperature). [1]",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(iv)",
+   "marks": 3.0,
+   "answer": "(a) – 2. Brass [1]\n(b) – 3. Duralumin [1]\n(c) – 1. Stainless steel [1]",
+   "marking": "",
+   "chapter": "Metallurgy",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(i)",
+   "marks": 3.0,
+   "answer": "(a) CH₃COOH [1]\n(b) SO₂ [1]\n(c) NaHSO₄ [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 3.0,
+   "answer": "(a) H₃O⁺: O shares one pair each with two H atoms and donates a lone pair to H⁺ (coordinate bond); one lone pair left on O; whole ion in brackets with + charge. [1]\n(b) O₂: two pairs of electrons shared between the O atoms (double bond, O=O), each O with two lone pairs. [1]\n(c) CaO: Ca gives 2 electrons to O → [Ca]²⁺ [O with 8 electrons]²⁻ (ionic). [1]",
+   "marking": "Diagrams: 1 mark each.",
+   "chapter": "Chemical Bonding",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 4.0,
+   "answer": "(a) Concentrated sulphuric acid [1]\n(b) KNO₃ + H₂SO₄ → KHSO₄ + HNO₃ (below 200°C) [1]\n(c) Nitric acid vapour attacks (corrodes) rubber and cork, so an all-glass apparatus is used. [1]\n(d) It decomposes to give nitrogen dioxide, which dissolves in it: 4HNO₃ → 4NO₂ + 2H₂O + O₂ [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: HNO3",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(i)",
+   "marks": 2.0,
+   "answer": "(a) Anode: 2O²⁻ − 4e⁻ → O₂ (oxygen then reacts with the carbon anode) [1]\n(b) Cathode: Al³⁺ + 3e⁻ → Al [1]",
+   "marking": "",
+   "chapter": "Metallurgy",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 2.0,
+   "answer": "(a) Na₃AlF₆ [1]\n(b) Fe₂O₃ [1]",
+   "marking": "",
+   "chapter": "Metallurgy",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 3.0,
+   "answer": "(a) KHCO₃ + HCl → KCl + H₂O + CO₂ [1]\n(b) C₂H₅COONa + NaOH → (heat, CaO) → C₂H₆ + Na₂CO₃ [1]\n(c) AlN + 3H₂O → Al(OH)₃ + NH₃ [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(iv)",
+   "marks": 3.0,
+   "answer": "(a) Finely divided iron (with molybdenum as promoter) [1]\n(b) 450°C – 500°C [1]\n(c) 200 – 900 atm [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: NH3",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(i)",
+   "marks": 2.0,
+   "answer": "(a) 6 L = 6/24 = 0.25 mol; mass = 0.25 × 44 = 11 g [1]\n(b) 60 g = 60/44 mol; volume = 60/44 × 24 = 32.7 dm³ [1]",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 2.0,
+   "answer": "(a) Electrolyte: a compound which, in the molten state or in aqueous solution, conducts electricity and is decomposed by it. [1]\n(b) Catenation: the property of carbon atoms to link with one another to form long chains or rings. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 3.0,
+   "answer": "(a) Precipitation (double decomposition) [1]\n(b) Neutralisation (titration) [1]\n(c) Direct combination (synthesis): 2Fe + 3Cl₂ → 2FeCl₃ [1]",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(iv)",
+   "marks": 3.0,
+   "answer": "(a) C₂H₅Br + KOH(alc) → C₂H₄ + KBr + H₂O [1]\n(b) C₂H₅OH → (conc. H₂SO₄, 170°C) → C₂H₄ + H₂O [1]\n(c) CH₄ + Cl₂ → (diffused sunlight) → CH₃Cl + HCl [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkanes & Alkenes",
+   "choice": "Attempt any four questions from Section B"
+  }
+ ]
+}

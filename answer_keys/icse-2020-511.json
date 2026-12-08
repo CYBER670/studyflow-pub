@@ -1,0 +1,264 @@
+{
+ "paper_id": "icse-2020-511",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:13:54",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 3.0,
+   "answer": "x = [7 ± √(49 – 12)]/2 = (7 ± √37)/2 [1]\n√37 = 6.083 [1]\nx = 6.54 or x = 0.46 [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 3.0,
+   "answer": "A² = [x² + 3y, 3x + 9; xy + 3y, 3y + 9] = [3 0; 0 3] [1]\n3x + 9 = 0 ⇒ x = –3 [1]\n3y + 9 = 3 ⇒ y = –2 [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 4.0,
+   "answer": "Construct AB = 3 cm, ∠ABC = 90° and BC = 4 cm; join AC [1]\nDraw the perpendicular bisectors of AB and BC [1]\nThey meet at the midpoint O of AC; draw the circle with centre O through A, B, C [1]\nRadius = 2.5 cm (half the hypotenuse AC = 5 cm) [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 3.0,
+   "answer": "f(–2) = –48 + 68 – 8 – 12 = 0, so (x + 2) is a factor [1]\n6x³ + 17x² + 4x – 12 = (x + 2)(6x² + 5x – 6) [1]\n= (x + 2)(2x + 3)(3x – 2) [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 3.0,
+   "answer": "3x/5 + 2 < x + 4 ⇒ –2 < 2x/5 ⇒ x > –5 [1]\nx + 4 ≤ x/2 + 5 ⇒ x/2 ≤ 1 ⇒ x ≤ 2 [1]\nSolution {x : –5 < x ≤ 2, x ∈ R}; number line with a hollow dot at –5 and a filled dot at 2, segment shaded [1]",
+   "marking": "",
+   "chapter": "Linear Inequations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 4.0,
+   "answer": "Histogram with correct scale and bars [2]\nMode found from the modal class 5000–6000 by joining the corners of the tallest bar to the adjacent bars [1]\nMode ≈ ₹ 5430 [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 3.0,
+   "answer": "(i) ∠ABC = ½∠AOC = 36° [1]\n(ii) AC = BD, so equal chords subtend equal angles: ∠BAD = ∠ABC = 36° [1]\n(iii) ∠ADB = 90° (angle in a semicircle), so ∠ABD = 90° – 36° = 54° [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(b)",
+   "marks": 3.0,
+   "answer": "sin A/(1 + cos A/sin A) = sin²A/(sin A + cos A) [1]\ncos A/(1 + sin A/cos A) = cos²A/(cos A + sin A) [1]\nLHS = (sin²A – cos²A)/(sin A + cos A) = sin A – cos A = RHS [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(c)",
+   "marks": 4.0,
+   "answer": "Let the ratio be k : 1; on the y-axis x = 0 [1]\n(–5k + 5)/(k + 1) = 0 ⇒ k = 1 [1]\nRatio = 1 : 1 [1]\ny = (3k + 3)/(k + 1) = 3; point of intersection = (0, 3) [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Distance & Section Formula",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(a)",
+   "marks": 3.0,
+   "answer": "Volume of ball = 64 × volume of one marble: (4/3)π(6)³ = 64 × (4/3)πr³ [1]\nr³ = 216/64 = 27/8 [1]\nr = 3/2 = 1.5 cm [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(b)",
+   "marks": 3.0,
+   "answer": "(i) Vowels A, U, O, I, E: P = 5/10 = 1/2 [1]\n(ii) Letters from A–I in the word: A, H, I, E: P = 4/10 = 2/5 [1]\n(iii) Letters from R–Z in the word: U, T, R, Z, S: P = 5/10 = 1/2 [1]",
+   "marking": "",
+   "chapter": "Probability",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(c)",
+   "marks": 4.0,
+   "answer": "GST on medicines = 5% of 950 = ₹ 47.50; on shoes = 18% of 3000 = ₹ 540 [1]\nBag: price after discount = ₹ 700; GST = 18% of 700 = ₹ 126 [1]\n(i) Total GST = 47.50 + 540 + 126 = ₹ 713.50 [1]\n(ii) Total bill = 950 + 3000 + 700 + 713.50 = ₹ 5363.50 [1]",
+   "marking": "",
+   "chapter": "GST",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "5(a)",
+   "marks": 3.0,
+   "answer": "(i) Dividend per share = 15% of 120 = ₹ 18; total = 500 × 18 = ₹ 9000 [1]\n(ii) Mr. Sharma's income = 80 × 18 = ₹ 1440 [1]\nReturn 10%: 18 = 10% of M.V., so M.V. = ₹ 180 [1]",
+   "marking": "Shares and dividends (older syllabus topic)",
+   "chapter": "Banking",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 3.0,
+   "answer": "Σf = 25 + f; Σfx = 15 + 70 + 15f + 180 + 150 = 415 + 15f [1]\n(415 + 15f)/(25 + f) = 16 [1]\n415 + 15f = 400 + 16f ⇒ f = 15 [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 4.0,
+   "answer": "ar³ = 10 and ar⁵ = 40 ⇒ r² = 4, r = 2 [1]\na = 10/8 = 1.25 [1]\nLast term: 1.25 × 2ⁿ⁻¹ = 640 ⇒ 2ⁿ⁻¹ = 512 = 2⁹ [1]\nn = 10 terms [1]",
+   "marking": "",
+   "chapter": "Geometric Progression",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 3.0,
+   "answer": "A² = [9 0; 20 1]; B² = [18 –8; –4 2] [1]\nAB = [–12 6; –19 10], so 2AB = [–24 12; –38 20] [1]\nA² – 2AB + B² = [51 –20; 54 –17] [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 3.0,
+   "answer": "(i) ∠PAB = ∠PCD (angles in the same segment on BD) and ∠APB = ∠CPD (vertically opposite), so ΔPAB ~ ΔPCD (AA) [1]\n(ii) AB/CD = PA/PC ⇒ 9/CD = 7.5/5 ⇒ CD = 6 cm [1]\n(iii) Area ΔPAB : area ΔPCD = (7.5/5)² = 9 : 4 [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 4.0,
+   "answer": "Let cliff height = h and distance = d; tan 60° = h/d ⇒ h = √3 d [1]\ntan 45° = (h – 20)/d ⇒ d = h – 20 [1]\n√3 d – d = 20 ⇒ d = 20/0.732 = 27.32 m (ii) [1]\n(i) h = 27.32 + 20 = 47.32 m [1]",
+   "marking": "",
+   "chapter": "Heights & Distances",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 3.0,
+   "answer": "Slopes 5/3 and 6/p; (5/3)(6/p) = –1 ⇒ p = –10 [1]\nLine 6x + 10y + 7 = 0 has slope –3/5 [1]\nRequired line: y + 1 = –3/5 (x + 2), i.e. 3x + 5y + 11 = 0 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Equation of a Line",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 3.0,
+   "answer": "LHS = x(x + 2)/2(x + 2) = x/2 [1]\nRHS = y(y + 3)/3(y + 3) = y/3 [1]\nx/2 = y/3, so x : y = 2 : 3 [1]",
+   "marking": "",
+   "chapter": "Ratio & Proportion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 4.0,
+   "answer": "∠BAC = ∠BCQ = 55° and ∠BCA = ∠BAP = 60° (alternate segment theorem) [1]\n(i) ∠AOB = 2 × 60° = 120°, so ∠OBA = 30°; ∠BOC = 2 × 55° = 110°, so ∠OBC = 35° [1]\n(ii) ∠AOC = 360° – 120° – 110° = 130° [1]\n(iii) ∠ATC = 180° – 130° = 50° (OATC is cyclic, as ∠OAT = ∠OCT = 90°) [1]",
+   "marking": "",
+   "chapter": "Tangents & Intersecting Chords",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(a)",
+   "marks": 3.0,
+   "answer": "Let k be added; f(–½) = 2(–⅛) – 3(¼) – 8(–½) + k [1]\n= –¼ – ¾ + 4 + k = 3 + k [1]\n3 + k = 10 ⇒ k = 7 [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(b)",
+   "marks": 3.0,
+   "answer": "Total deposit = 750 × 24 = ₹ 18000; interest = 19125 – 18000 = ₹ 1125 [1]\nI = 750 × (24 × 25)/(2 × 12) × r/100 = 187.5r [1]\n187.5r = 1125 ⇒ r = 6% p.a. [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(c)",
+   "marks": 4.0,
+   "answer": "(i) Points plotted correctly [1]\n(ii) B′(–3, –2), C′(0, –4), D′(4, –1), E′(7, –3) [1]\n(iii) Points joined in order [1]\n(iv) The figure is a fish [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Reflection",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(a)",
+   "marks": 6.0,
+   "answer": "Cumulative frequencies: 3, 12, 24, 33, 37, 39, 40 at 13, 14, 15, 16, 17, 18, 19 m [1]\nOgive plotted with (12, 0) and the given scale [1]\nSmooth curve drawn [1]\n(i) Median (20th student) ≈ 14.7 m [1]\n(ii) Upper quartile (30th student) ≈ 15.7 m [1]\n(iii) Up to 16.5 m ≈ 35 students, so about 40 – 35 = 5 students threw more than 16½ m [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(b)",
+   "marks": 4.0,
+   "answer": "By componendo and dividendo: (x + 1)/(x – 1) = √(2a + 1)/√(2a – 1) [1]\nSquaring: (x + 1)²/(x – 1)² = (2a + 1)/(2a – 1) [1]\nComponendo and dividendo again: (2x² + 2)/(4x) = 4a/2 = 2a [1]\nx² + 1 = 4ax ⇒ x² – 4ax + 1 = 0 [1]",
+   "marking": "",
+   "chapter": "Ratio & Proportion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(a)",
+   "marks": 3.0,
+   "answer": "a + 5d = 4a ⇒ 5d = 3a [1]\nS₆ = 3(2a + 5d) = 3(2a + 3a) = 15a = 75 [1]\na = 5, d = 3 [1]",
+   "marking": "",
+   "chapter": "Arithmetic Progression",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(b)",
+   "marks": 3.0,
+   "answer": "x(x + 7) = 450 ⇒ x² + 7x – 450 = 0 [1]\n(x + 25)(x – 18) = 0 [1]\nx = 18 (natural number); the numbers are 18 and 25 [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(c)",
+   "marks": 4.0,
+   "answer": "Circle of radius 4.5 cm and chord AB = 6 cm drawn [1]\n(i) Perpendicular bisector of AB drawn, meeting the circle at D [1]\n(ii) Bisector of ∠DAB drawn, meeting the circle at C [1]\n(iii) CD ≈ 5.1 cm (with D on the major arc) [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "11(a)",
+   "marks": 3.0,
+   "answer": "(i) Actual height = 0.8 × 50 = 40 m [1]\n(ii) Area scale = (1/50)² = 1/2500 [1]\nArea in the model = 20/2500 = 0.008 m² (80 cm²) [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "11(b)",
+   "marks": 3.0,
+   "answer": "Volume of cylinder = 22/7 × 3² × 28 = 792 cm³ [1]\nVolume of two cones = 2 × ⅓ × 22/7 × 3² × 10.5 = 198 cm³ [1]\nRemaining volume = 792 – 198 = 594 cm³ [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "11(c)",
+   "marks": 4.0,
+   "answer": "1 – cot θ = 1 – 1/tan θ = (tan θ – 1)/tan θ [1]\n(1 – tan θ)/(1 – cot θ) = (1 – tan θ) × tan θ/(tan θ – 1) [1]\n= –tan θ [1]\nSquaring: (–tan θ)² = tan²θ = RHS [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "paper_id": "icse-2019-502",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:27:34",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 2.0,
+   "answer": "(i) Temple south-west of Pithapura: 201215 (accept 200 to 202 / 214 to 216). [1]\n(ii) 1622: Pamera, where an annual fair is held in March (also accept 1620, Malgaon). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 2.0,
+   "answer": "(i) 2118: radial: streams flow outwards in all directions from the hill Bhuni Magri (437). [1]\n(ii) 1923: nucleated (compact): the houses of Wahan are close together. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 2.0,
+   "answer": "281 (black) is a spot height: that point is 281 m above mean sea level. [1]\n20 (red, beside the metalled road) is a distance stone: the distance along the road in km. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 2.0,
+   "answer": "(i) Any two in 2419: huts, a cart track, a foot-path, a well. [1]\n(ii) Any two in 2118: a hill (437 m), seasonal streams, forest (fairly dense jungle). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 2.0,
+   "answer": "(i) A fire line is a strip cleared of trees so that a forest fire cannot spread from one part of the forest to another. [1]\n(ii) It is a reservoir held by an embankment (dam) with a sluice: it stores rain water for irrigation and drinking in this dry area. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(f)",
+   "marks": 2.0,
+   "answer": "Eastings 16 to 19 = 3 km; Northings 18 to 22 = 4 km. [1]\nArea = 3 x 4 = 12 km². [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(g)",
+   "marks": 2.0,
+   "answer": "(i) These wells are marked 'Brackish': the water is salty because of low rainfall, high evaporation and salts in the soil. [1]\n(ii) The streams there are seasonal (dry most of the year), so the roads cross them by causeways instead of costly bridges. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(h)",
+   "marks": 2.0,
+   "answer": "(i) Wells (and tanks / the canal). [1]\n(ii) Agriculture (farming). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(i)",
+   "marks": 2.0,
+   "answer": "Pamera (or Wahan): [1]\nit has a post office and a police station and an annual fair is held there, and roads meet there. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(j)",
+   "marks": 2.0,
+   "answer": "Any two: buses, cars and trucks on the metalled road; bullock carts on cart tracks; walking or pack animals on foot-paths. [1+1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2",
+   "marks": 10.0,
+   "answer": "(a) Gangetic Plain: plain of the Ganga across Uttar Pradesh, Bihar and West Bengal, shaded. [1]\n(b) Laterite soil in North India: e.g. Chota Nagpur area of Jharkhand / Meghalaya plateau / parts of Assam, shaded. [1]\n(c) Karakoram Mountains: extreme north of Ladakh. [1]\n(d) Palk Strait: between Tamil Nadu and Sri Lanka. [1]\n(e) River Cauvery: rises in the Western Ghats (Karnataka), flows south-east through Tamil Nadu to the Bay of Bengal. [1]\n(f) Mumbai: on the west coast of Maharashtra. [1]\n(g) Nathu La Pass: in Sikkim, on the border with Tibet (China). [1]\n(h) Digboi: oil field in north-east Assam. [1]\n(i) Deccan Plateau: triangular plateau south of the Narmada, between the Western and Eastern Ghats, shaded. [1]\n(j) River Jhelum: rises at Verinag in Kashmir, flows through Wular Lake into Pakistan. [1]",
+   "marking": "One mark for each item correctly marked and labelled.",
+   "chapter": "Map of India",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 2.0,
+   "answer": "(i) The monsoon is a seasonal wind that reverses its direction with the seasons; in summer it blows from the south-west (sea to land). [1]\n(ii) Any two: seasonal and uncertain in arrival; uneven distribution of rainfall; breaks in rainfall; mostly orographic; heavy rain in a few months. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "3(b)",
+   "marks": 2.0,
+   "answer": "(i) March to May (mid-June). [1]\n(ii) Low pressure develops over central and north-west India because of intense heat. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "3(c)",
+   "marks": 3.0,
+   "answer": "(i) Goa is on the windward side of the Western Ghats facing the south-west monsoon, while Puducherry lies in the rain-shadow during that season. [1]\n(ii) Mawsynram lies on the funnel-shaped southern slopes of the Khasi Hills, which trap the moist Bay of Bengal winds and force them to rise. [1]\n(iii) Mangaluru is on the coast and enjoys the moderating effect of the sea (and sea breezes), while Delhi has a continental climate. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "3(d)",
+   "marks": 3.0,
+   "answer": "(i) Interior: the annual range of temperature is very large (42 − 10 = 32°C). [1]\n(ii) Total rainfall = 2 + 1 + 0 + 5 + 15 + 62 + 71 + 81 + 59 + 12 + 10 + 3 = 321 cm [1]\n(iii) The south-west monsoon winds. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(a)",
+   "marks": 2.0,
+   "answer": "(i) Black (regur) soil. [1]\n(ii) Any two: Maharashtra, Gujarat, Madhya Pradesh, Karnataka, Telangana. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(b)",
+   "marks": 2.0,
+   "answer": "(i) Alluvial soil. [1]\n(ii) Red soil (or laterite soil). [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(c)",
+   "marks": 3.0,
+   "answer": "(i) Terraces cut across the slope check the speed of running water and hold the soil, so it is not washed down the hill. [1]\n(ii) Red soil is porous and has low water-holding capacity, and these areas get low rainfall; dry farming uses drought-resistant crops and conserves moisture. [1]\n(iii) Arid regions have loose, dry sandy soil with little vegetation cover, so strong winds easily blow the soil away. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(d)",
+   "marks": 3.0,
+   "answer": "(i) Any one: deforestation, overgrazing, faulty farming such as ploughing up and down slopes, mining and construction. [1]\n(ii) A deeper river bed holds more water, reducing floods and the scouring of banks, so less soil is washed away. [1]\n(iii) Any one: porous and coarse; brick-red colour; hardens like brick on exposure to air (when dry). [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(a)",
+   "marks": 2.0,
+   "answer": "Forests check soil erosion and floods and help bring rainfall (maintain ecological balance). [1]\nThey provide timber, fuel, raw materials and are the habitat of wildlife (any two reasons). [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 2.0,
+   "answer": "(i) Saline (brackish) water and tidal swampy coasts / deltas with soft mud. [1]\n(ii) Montane forest of the Nilgiris (sholas): evergreen, with temperate trees and grasslands; trees are short and dense in stunted patches (any one). [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 3.0,
+   "answer": "(i) Trees of many species grow mixed together, not in pure stands; [1]\ndense undergrowth, climbers and swampy ground make the forests inaccessible, and the hardwood is heavy to transport. [1]\n(ii) Any two: mahogany, rosewood, ebony, rubber, cinchona, bamboo. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(d)",
+   "marks": 3.0,
+   "answer": "(i) Very low rainfall and high temperature: trees have little water, so they are short with long roots and thorny leaves. [1]\n(ii) Afforestation, social forestry, laws protecting forests (Van Mahotsav, Forest Conservation Act) and public awareness. [1]\n(iii) They shed leaves in the dry hot season to reduce loss of water by transpiration. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 2.0,
+   "answer": "Modern methods like sprinklers and drip irrigation save water and can be used on uneven land. [1]\nTube wells give water whenever needed and do not depend on rainfall (any two reasons). [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 2.0,
+   "answer": "Soft alluvial soil, easy to dig, and a high water table (sub-soil water). [1]\nCheap electricity supply and farmers able to afford it (any two factors). [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 3.0,
+   "answer": "(i) Hard, rocky, uneven plateau surface and seasonal (rain-fed) rivers make canal digging difficult. [1]\n(ii) Water is limited and unevenly distributed, the population is growing and groundwater is being over-used and polluted. [1]\n(iii) Rainfall is seasonal, uncertain and unevenly distributed, so irrigation is needed to grow more than one crop and increase yield. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(d)",
+   "marks": 3.0,
+   "answer": "(i) An inundation canal draws water from a river during the flood (rainy) season only; it has no barrage or weir. [1]\n(ii) Collecting rainwater falling on rooftops and storing it in tanks or recharging it into the ground. [1]\n(iii) Water found on the surface of the earth in rivers, lakes, ponds and tanks. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 2.0,
+   "answer": "Bio-gas is cheap and made from waste (cow dung, farm waste), a renewable source. [1]\nIt burns without smoke and the slurry left over is good manure (any two advantages). [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 2.0,
+   "answer": "(i) Manganese. [1]\n(ii) Bhakra Nangal Project. [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 3.0,
+   "answer": "(i) It controls floods of the Mahanadi, irrigates large areas and provides hydro-electric power for industries. [1]\n(ii) Copper is a good conductor of electricity, ductile and does not corrode easily. [1]\n(iii) India lies in the tropical region and gets bright sunshine for most of the year. [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(d)",
+   "marks": 3.0,
+   "answer": "(i) Uranium (or thorium). [1]\n(ii) It is very valuable: it is used as a fuel and gives many by-products for petrochemical industries. [1]\n(iii) Coal causes air pollution (smoke, ash); it is also non-renewable and bulky to transport. [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(a)",
+   "marks": 2.0,
+   "answer": "Any two: supply of HYV seeds, fertilizers and pesticides (Green Revolution); [1]\nirrigation projects, credit facilities, minimum support prices and crop insurance. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(b)",
+   "marks": 2.0,
+   "answer": "(i) Any two: jowar, bajra, ragi. [1]\n(ii) Millets grow in poor, light sandy or loamy soils (even infertile soils). [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(c)",
+   "marks": 3.0,
+   "answer": "(i) Cotton needs high temperature (21–30°C), moderate rainfall (50–100 cm) and at least 210 frost-free days with bright sunshine. [1]\n(ii) Gujarat. [1]\n(iii) Kharif season. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(d)",
+   "marks": 3.0,
+   "answer": "(i) Wheat needs a cool, moist growing season and a warm, dry ripening season, which the northern plains get in winter (with fertile alluvial soil). [1]\n(ii) If one crop fails, the farmer still earns from other crops and from livestock, so income is secure. [1]\n(iii) Ratooning saves the cost of seed and preparation of land, and the crop matures sooner. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(a)",
+   "marks": 2.0,
+   "answer": "(i) Bhilai: Dalli-Rajhara mines (Chhattisgarh). [1]\n(ii) Vishakhapatnam: Bailadila mines (Chhattisgarh). [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(b)",
+   "marks": 2.0,
+   "answer": "Mulberry trees grow well in its mild climate, and there is a long tradition of sericulture. [1]\nSkilled and cheap labour, government support and good markets (any two reasons). [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(c)",
+   "marks": 3.0,
+   "answer": "(i) Sugarcane is bulky and loses its sucrose content quickly after cutting, so it must be crushed within 24 hours. [1]\n(ii) Any two: bagasse, molasses, pressmud. [1]\n(iii) North: Uttar Pradesh; South: Maharashtra (or Karnataka / Tamil Nadu). [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(d)",
+   "marks": 3.0,
+   "answer": "(i) Nearness to cotton-growing areas of Gujarat, humid climate, cheap labour and a port (Kandla / Mumbai) nearby. [1]\n(ii) They give employment in rural areas, need little capital and use local raw materials and skills. [1]\n(iii) They depend on the refineries for their raw materials (naphtha and other products). [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(a)",
+   "marks": 2.0,
+   "answer": "Roads reach remote villages and hilly areas and provide door-to-door service. [1]\nThey are cheaper to build and maintain, and they feed other means of transport (any two reasons). [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(b)",
+   "marks": 2.0,
+   "answer": "(i) They are seasonal, with rocky beds, rapids and waterfalls, and flow through plateau areas. [1]\n(ii) It is a cheap way of carrying heavy and bulky goods between ports. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(c)",
+   "marks": 3.0,
+   "answer": "(i) Air transport is very expensive for most people. [1]\n(ii) It brings raw materials to factories and carries finished goods to markets quickly. [1]\n(iii) Most rivers are seasonal or not navigable, and water transport is slow. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(d)",
+   "marks": 3.0,
+   "answer": "(i) Railways are cheaper and carry heavy and bulky goods over long distances. [1]\nThey carry large numbers of passengers and are useful in all weather. [1]\n(ii) Any one: not door-to-door; costly to build in hilly areas; fixed routes and timetables. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(a)",
+   "marks": 2.0,
+   "answer": "(i) Burning and rotting waste release harmful gases and foul smells that pollute the air. [1]\n(ii) Waste and leachate seep into rivers and groundwater, making the water polluted and unfit for use. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(b)",
+   "marks": 2.0,
+   "answer": "It breeds flies, mosquitoes and rats that spread diseases like cholera, malaria and dengue. [1]\nGases and smells cause breathing problems, and contaminated water causes stomach infections. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(c)",
+   "marks": 3.0,
+   "answer": "(i) Reduce, reuse and recycle: avoid plastic bags, reuse containers, compost kitchen waste. [1]\n(ii) So that biodegradable, recyclable and hazardous wastes can each be treated or recycled in the right way. [1]\n(iii) It turns biodegradable waste into useful manure and reduces the amount of waste sent to landfills. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(d)",
+   "marks": 3.0,
+   "answer": "(i) Trees absorb polluting gases and dust, give oxygen and reduce noise. [1]\n(ii) Chemical fertilizers harm soil fertility and pollute water; organic manure improves soil naturally. [1]\n(iii) Plastic is non-biodegradable, chokes drains and harms animals that swallow it. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "paper_id": "icse-2020-522",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:11:48",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 5.0,
+   "answer": "(i) D. Helium [1]\n(ii) B. Platinum [1]\n(iii) D. Carbon tetrachloride [1]\n(iv) C. Concentrated sulphuric acid [1]\n(v) A. C₃H₄ (propyne) [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 5.0,
+   "answer": "(i) Reddish-brown fumes of NO₂ are given off and the solution turns blue (copper dissolves). [1]\n(ii) The pale blue precipitate first formed dissolves to give a deep (inky) blue solution. [1]\n(iii) Sodium reacts slowly with effervescence, giving off colourless hydrogen gas. [1]\n(iv) Residue is yellow when hot and white when cold; a gas that turns lime water milky is given off. [1]\n(v) The ore particles float in the froth on the surface while the gangue settles at the bottom (froth flotation). [1]",
+   "marking": "",
+   "chapter": "Analytical Chemistry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 5.0,
+   "answer": "(i) C + 4HNO₃ → CO₂ + 2H₂O + 4NO₂ [1]\n(ii) 8NH₃ + 3Cl₂ → 6NH₄Cl + N₂ [1]\n(iii) Pb(NO₃)₂ + 2NH₄OH → Pb(OH)₂ + 2NH₄NO₃ [1]\n(iv) C₂H₅Br + 2[H] —(Zn/Cu, alcohol)→ C₂H₆ + HBr [1]\n(v) 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: HNO3",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 5.0,
+   "answer": "(i)1. 2,2-dimethylpentane: CH₃–C(CH₃)₂–CH₂–CH₂–CH₃ (all H shown) [1]\n(i)2. Methanol: H–C(H)(H)–O–H [1]\n(i)3. Propane: CH₃–CH₂–CH₃ (all H shown) [1]\n(ii)1. Ethanal [1]\n(ii)2. Ethyne [1]",
+   "marking": "\"Iso propane\" is not a real name; propane, CH₃–CH₂–CH₃, is the expected structure.",
+   "chapter": "Organic Chemistry: Alkanes & Alkenes",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 5.0,
+   "answer": "(i) Bromine vapours at the anode attack platinum but not graphite (graphite is inert and cheaper). [1]\n(ii) Soda lime is not deliquescent and does not attack glass, unlike NaOH; CaO keeps the mixture dry and porous. [1]\n(iii) On heating they lose their water of crystallisation and become anhydrous (white). [1]\n(iv) Concentrated nitric acid decomposes in light to give NO₂, which dissolves in the acid and makes it yellow. [1]\n(v) HCl is highly soluble in water; it dissolves in the moisture of air forming tiny droplets of hydrochloric acid (fumes). [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(f)",
+   "marks": 5.0,
+   "answer": "(i) 2 vol CO : 1 vol O₂ : 2 vol CO₂, so CO needed = 750 ml and O₂ needed = 375 ml [2]\n(ii) Moles of CO₂ = 80/44 = 1.82; volume = 1.82 × 22.4 = 40.7 litres [1]\n(iii) 4.4 g = 4.4/44 = 0.1 mole = 0.1 × 6.022 × 10²³ = 6.022 × 10²² molecules [1]\n(iv) Gay-Lussac's law of combining volumes [1]",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(g)",
+   "marks": 5.0,
+   "answer": "(i) Covalent bond [1]\n(ii) A thin plate of pure copper [1]\n(iii) Alloy [1]\n(iv) Electronegativity [1]\n(v) Esterification [1]",
+   "marking": "",
+   "chapter": "Chemical Bonding",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(h)",
+   "marks": 5.0,
+   "answer": "(i) ammonia [1]\n(ii) ferrous chloride (Fe + CuCl₂ → FeCl₂ + Cu) [1]\n(iii) 0.39 (11 ÷ 28) [1]\n(iv) lithium hydroxide [1]\n(v) bronze [1]",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 3.0,
+   "answer": "(i) Q (nitrogen, forms ammonia) [1]\n(ii) R (neon) [1]\n(iii) P (aluminium, the metal) [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "2(b)",
+   "marks": 3.0,
+   "answer": "(i) CaO: Ca transfers two electrons to O; [Ca]²⁺ [:O:]²⁻ with O showing 8 electrons (6 dots + 2 crosses) [1]\n(ii) Cl₂: one shared pair (one dot, one cross) between the two Cl atoms, each Cl with 3 lone pairs [1]\n(iii) H₂O: O shares one pair with each H, with 2 lone pairs on O [1]",
+   "marking": "",
+   "chapter": "Chemical Bonding",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "2(c)",
+   "marks": 4.0,
+   "answer": "(i) D. An electrolyte [1]\n(ii) A. Oxidation [1]\n(iii) B. Cathode [1]\n(iv) C. Anode [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "3(a)",
+   "marks": 3.0,
+   "answer": "Al₂O₃·2H₂O + 2NaOH → 2NaAlO₂ + 3H₂O [1]\nNaAlO₂ + 2H₂O → NaOH + Al(OH)₃ (precipitated by dilution/seeding) [1]\n2Al(OH)₃ —(1000 °C)→ Al₂O₃ + 3H₂O [1]",
+   "marking": "",
+   "chapter": "Metallurgy",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "3(b)",
+   "marks": 3.0,
+   "answer": "(i) low [1]\n(ii) phenolphthalein [1]\n(iii) conc. HCl [1]",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "3(c)",
+   "marks": 4.0,
+   "answer": "(i) Hydrogen sulphide – D [1]\n(ii) Nitric oxide – C [1]\n(iii) Carbon dioxide – B [1]\n(iv) Sulphur dioxide – A [1]",
+   "marking": "",
+   "chapter": "Analytical Chemistry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "4(a)",
+   "marks": 3.0,
+   "answer": "(i) Conductor: conducts by free electrons; electrolyte: conducts by free ions. [1]\n(ii) Cations form when an atom loses electrons; anions form when an atom gains electrons. [1]\n(iii) An acid gives H⁺ (H₃O⁺) ions as the only positive ions in water; an alkali gives OH⁻ ions in water. [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "4(b)",
+   "marks": 3.0,
+   "answer": "n-pentane: CH₃–CH₂–CH₂–CH₂–CH₃ [1]\n2-methylbutane (isopentane): CH₃–CH(CH₃)–CH₂–CH₃ [1]\n2,2-dimethylpropane (neopentane): C(CH₃)₄ [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkanes & Alkenes",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "4(c)",
+   "marks": 4.0,
+   "answer": "(i) NaCl + H₂SO₄ (conc.) —(below 200 °C)→ NaHSO₄ + HCl [1]\n(ii) Concentrated nitric acid is volatile and would distil over with HCl; sulphuric acid is non-volatile. [1]\n(iii) By upward displacement of air (it is heavier than air and very soluble in water). [1]\n(iv) Quicklime (CaO) / phosphorus pentoxide (P₂O₅) [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: HCl",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(a)",
+   "marks": 3.0,
+   "answer": "(i) Add NH₄OH (in excess): Zn(NO₃)₂ gives a white gelatinous precipitate soluble in excess; Ca(NO₃)₂ gives no precipitate. [1]\n(ii) Warm with NaOH solution: ammonium sulphate gives ammonia (pungent smell, turns moist red litmus blue); sodium sulphate gives no gas. [1]\n(iii) Add AgNO₃ solution: MgCl₂ gives a white precipitate (AgCl); Mg(NO₃)₂ gives none. [1]",
+   "marking": "",
+   "chapter": "Analytical Chemistry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 3.0,
+   "answer": "Molar mass of Na₃AlF₆ = 69 + 27 + 114 = 210; (i) % F = 114/210 × 100 = 54% [1]\n(ii) % Na = 69/210 × 100 = 33% [1]\n(iii) % Al = 27/210 × 100 = 13% [1]",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 4.0,
+   "answer": "(i) Molecular mass = 2 × V.D. = 16; moles = 40/16 = 2.5 [1]\nVolume = 2.5 × 22.4 = 56 litres [1]\n(ii) Molar mass of NaOH = 40 [1]\nMoles = 160/40 = 4 [1]",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 3.0,
+   "answer": "(i) P: copper carbonate (CuCO₃) [1]\n(ii) Q: lead nitrate (Pb(NO₃)₂) [1]\n(iii) R: manganese dioxide (MnO₂) [1]",
+   "marking": "",
+   "chapter": "Analytical Chemistry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 3.0,
+   "answer": "(i) Cathode (thin plate of pure silver) [1]\n(ii) Concentrated sulphuric acid [1]\n(iii) Platinum [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 4.0,
+   "answer": "(i) unsaturated [1]\n(ii) CₙH₂ₙ [1]\n(iii) addition [1]\n(iv) hydrogenation [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkanes & Alkenes",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 3.0,
+   "answer": "A. CuO + H₂SO₄ → CuSO₄ + H₂O [1]\nB. ZnSO₄ + Na₂CO₃ → ZnCO₃ + Na₂SO₄ [1]\nC. 2NH₄OH + H₂SO₄ → (NH₄)₂SO₄ + 2H₂O [1]",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 3.0,
+   "answer": "(i) Magnesium [1]\n(ii) Aluminium [1]\n(iii) Fluorine [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 4.0,
+   "answer": "(i) Cathode: a grey deposit of nickel forms and it gains mass [1]\nAnode: nickel dissolves and the anode loses mass [1]\n(ii) H⁺ ion [1]\n(iii) 1. Ni → Ni²⁺ + 2e⁻ [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Section II: attempt any four questions"
+  }
+ ]
+}

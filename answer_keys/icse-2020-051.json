@@ -1,0 +1,456 @@
+{
+ "paper_id": "icse-2020-051",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:21:17",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1",
+   "marks": 15.0,
+   "answer": "लगभग 250 शब्दों में किसी एक विषय पर लेख:\nविषय-वस्तु: विषय के हर भाग का उत्तर (जैसे (i) प्रिय खेल का वर्णन, उससे भविष्य में लाभ और अपनी भविष्य की योजनाएँ; (ii) गुरु, माता-पिता या किसी महान व्यक्ति के अच्छे गुण; (iii) स्वच्छता अभियान में नागरिकों की जागरूकता पर अपना मत और तर्क; (iv) 'बिना विचारे जो करे सो पाछे पछताए' को स्पष्ट करने वाली मौलिक कहानी; (v) बाढ़ में राहत-बचाव के चित्र से स्पष्ट संबंध); भूमिका, विस्तार और उपसंहार। [7]\nभाषा: शुद्ध वर्तनी और व्याकरण, उचित शब्द-चयन, मुहावरों का प्रयोग, अनुच्छेदों में क्रमबद्ध विचार। [8]",
+   "marking": "Composition: no single correct answer. Marked on content and on language.",
+   "chapter": "Grammar & Composition",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2",
+   "marks": 7.0,
+   "answer": "प्रारूप: पता, दिनांक, संबोधन, विषय (औपचारिक पत्र में), अभिवादन और समापन। [2]\nविषय-वस्तु: (i) परिवार के साथ किसी सुंदर शहर की यात्रा, वहाँ क्या-क्या देखा और शहर प्रसिद्ध क्यों है; (ii) क्षेत्र में मलेरिया और डेंगू का प्रकोप, गंदगी और रुके पानी की समस्या, दवा छिड़काव और सफ़ाई का विनम्र अनुरोध। [3]\nभाषा: उचित शैली (अनौपचारिक या औपचारिक), शुद्ध और स्पष्ट भाषा। [2]",
+   "marking": "Letter: (i) informal letter to a friend, (ii) formal letter to the head of the municipal corporation.",
+   "chapter": "Grammar & Composition",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 2.0,
+   "answer": "दूसरे विश्व महायुद्ध में सन् 1945 की गर्मियों में अमेरिका ने जापान पर अणुबम गिराया। [1]\nपरिणाम: जापान खंडहर बन गया, लाखों लोग मरे, चालीस प्रतिशत नगर नष्ट हुए, आबादी आधी रह गई और जनता दीन-हीन व क्षत-विक्षत हो गई। [1]",
+   "marking": "",
+   "chapter": "Grammar & Composition",
+   "choice": ""
+  },
+  {
+   "q": "3(ii)",
+   "marks": 2.0,
+   "answer": "जापान के पास न कोयला है, न लोहा, न तेल, न यूरेनियम; बस थोड़ी-सी कृषि योग्य भूमि है। [1]\nवह अपनी जनता के राष्ट्रीय गुणों, स्वाभाविक खूबियों और चरित्र (परिश्रम और लगन) के कारण फिर विकसित और समृद्ध राष्ट्र बना। [1]",
+   "marking": "",
+   "chapter": "Grammar & Composition",
+   "choice": ""
+  },
+  {
+   "q": "3(iii)",
+   "marks": 2.0,
+   "answer": "जापान की पराजय के बाद एक अमेरिकी व्यापारिक संस्था ने वहाँ अपनी शाखा खोली, जिसमें सभी कर्मचारी जापानी थे। [1]\nव्यवस्थापक को आश्चर्य हुआ कि सप्ताह में पाँच दिन काम और दो दिन (शनिवार-रविवार) छुट्टी की उदार व्यवस्था का जापानी कर्मचारी सामूहिक विरोध कर रहे थे। [1]",
+   "marking": "",
+   "chapter": "Grammar & Composition",
+   "choice": ""
+  },
+  {
+   "q": "3(iv)",
+   "marks": 2.0,
+   "answer": "वे दो दिन खाली नहीं रहना चाहते थे, उनके लिए सप्ताह में एक दिन का अवकाश काफ़ी था। [1]\nउन्होंने कहा कि ज़्यादा आराम से वे आलसी बनेंगे, स्वास्थ्य और राष्ट्रीय चरित्र गिरेगा, वे व्यर्थ घूमेंगे और फ़िज़ूलखर्ची करेंगे; ऐसी छुट्टी उन्हें नहीं चाहिए। [1]",
+   "marking": "",
+   "chapter": "Grammar & Composition",
+   "choice": ""
+  },
+  {
+   "q": "3(v)",
+   "marks": 2.0,
+   "answer": "व्यवस्थापक बहुत प्रभावित हुआ; उसने सम्मान में अपनी टोपी उतारकर कर्मचारियों का अभिवादन किया। [1]\nउसने कहा, \"आप जापानी भाइयों की समृद्धि और सफलता का रहस्य आपका परिश्रम और लगन है। आप कभी भी बीमार तथा गरीब नहीं रह सकते।\" [1]",
+   "marking": "",
+   "chapter": "Grammar & Composition",
+   "choice": ""
+  },
+  {
+   "q": "4",
+   "marks": 8.0,
+   "answer": "(i) विलोम (कोई दो): सेवक – स्वामी, बुद्धिमान – मूर्ख, न्याय – अन्याय, स्वदेश – विदेश [1]\n(ii) पर्यायवाची (कोई एक शब्द): कपड़ा – वस्त्र, पट; भाग्य – किस्मत, नसीब; सुगन्ध – खुशबू, सुवास [1]\n(iii) विशेषण (कोई दो): भारत – भारतीय, आदर – आदरणीय, पीड़ा – पीड़ित, डर – डरपोक [1]\n(iv) शुद्ध रूप (कोई दो): राक्षस, क्योंकि, आदरणीय, कार्यक्रम [1]\n(v) मुहावरा (कोई एक, अर्थ स्पष्ट करने वाला वाक्य): दाँत पीसना (बहुत क्रोध करना) – चोर को देखकर सिपाही दाँत पीसने लगा। / घुटने टेकना (हार मान लेना) – भारतीय सेना के सामने शत्रु ने घुटने टेक दिए। / ज़मीन ताकना (लज्जित होना) – चोरी पकड़ी जाने पर वह ज़मीन ताकने लगा। [1]\n(vi)(a) रमेश आस्तिक है। [1]\n(vi)(b) जज द्वारा अपराधी को सज़ा सुनाई गई। [1]\n(vi)(c) छात्र यात्रा पर जाएँगे। [1]",
+   "marking": "Each part 1 mark; any two words where two are asked (½ each).",
+   "chapter": "Grammar & Composition",
+   "choice": ""
+  },
+  {
+   "q": "5(i)",
+   "marks": 2.0,
+   "answer": "वक्ता: श्यामा, एक विधवा स्त्री, जिसके घर रामनिहाल रहता था; वह समझदार और स्नेहमयी है। [1]\nश्रोता: रामनिहाल, एक युवक जो श्यामा के घर में रहता था और नौकरी के सिलसिले में भटकता रहता था। [1]",
+   "marking": "Check names against your textbook.",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 2.0,
+   "answer": "जब रामनिहाल अपना सामान बाँधकर जाने की तैयारी कर रहा था और उसने मनोरमा का पत्र श्यामा को दिखाया, [1]\nतब श्यामा ने उसका भ्रम दूर करने और उसे दुखिया मनोरमा की सहायता के लिए भेजने हेतु यह कहा। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 3.0,
+   "answer": "मनोरमा मोहनलाल की पत्नी थी। [1]\nउसका संबंधी ब्रजकिशोर संपत्ति हड़पने के लिए मोहनलाल को पागल सिद्ध करने का षड्यंत्र कर रहा था, इसलिए उसे रक्षा की आवश्यकता थी। [1]\nउसने सहायता के लिए रामनिहाल को बुलाया। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "5(iv)",
+   "marks": 3.0,
+   "answer": "'संदेह' का अर्थ है शक या भ्रम। [1]\nपूरी कहानी पात्रों के आपसी संदेह पर आधारित है, इसलिए यह शीर्षक उचित है। [1]\nमोहनलाल अपनी पत्नी मनोरमा पर संदेह करता है, मनोरमा ब्रजकिशोर पर संदेह करती है, और रामनिहाल को संदेह (भ्रम) है कि मनोरमा उससे प्रेम करती है। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "6(i)",
+   "marks": 2.0,
+   "answer": "रमज़ान ज़िला मजिस्ट्रेट शेख सलीमुद्दीन का चौकीदार (नौकर) था [1]\nऔर रसीला का पड़ोसी तथा सच्चा मित्र; वह दयालु और दुख में साथ देने वाला था। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 2.0,
+   "answer": "रसीला इंजीनियर बाबू जगतसिंह के यहाँ और रमज़ान ज़िला मजिस्ट्रेट शेख सलीमुद्दीन के यहाँ नौकर था। [1]\nसमानता: दोनों गरीब नौकर थे, दोनों के मालिक पड़ोसी थे और रिश्वत लेते थे; दोनों आपस में घनिष्ठ मित्र थे। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 3.0,
+   "answer": "रसीला ने वर्षों बाबू जगतसिंह की सेवा की, पर ज़रूरत पड़ने पर मालिक ने उसकी सहायता नहीं की (वेतन नहीं बढ़ाया)। [1]\nरमज़ान ने बिना माँगे उसकी हथेली पर रुपये रख दिए और दुख में साथ दिया। [1]\nइसलिए रसीला ने कहा कि रमज़ान गरीब होते हुए भी आदमी नहीं, देवता है। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "6(iv)",
+   "marks": 3.0,
+   "answer": "कहानी की पूरी घटना एक अठन्नी के इर्द-गिर्द घूमती है। [1]\nरसीला ने मिठाई के पैसों में से केवल एक अठन्नी बचाई (चुराई) तो उसे छह महीने की सज़ा मिली, [1]\nजबकि हज़ारों की रिश्वत लेने वाले मालिक सम्मानित बने रहे; शीर्षक इस सामाजिक अन्याय पर व्यंग्य करता है, अतः सार्थक है। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "7(i)",
+   "marks": 2.0,
+   "answer": "यह कथन बूढ़े सियार ने भेड़ों से चुनाव-सभा में कहा। [1]\nवह भेड़ों को विश्वास दिलाना चाहता था कि भेड़िया संत बन गया है, ताकि भेड़ें उसे वोट देकर जिताएँ। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 2.0,
+   "answer": "वक्ता ने भेड़िए के हृदय-परिवर्तन की बात कही। [1]\nउसने कहा कि भेड़िया सात दिन से घास खा रहा है, दिन-रात भजन और परोपकार में लगा रहता है, जीव-मात्र की सेवा करता है और किसी का दिल नहीं दुखाता। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 3.0,
+   "answer": "बूढ़ा सियार चालाक, धूर्त, स्वार्थी और चापलूस था; वह भेड़िए के शिकार का बचा हुआ खाता था। [1]\nवह चुनाव में भेड़िए को जिताना चाहता था। [1]\nउसने भेड़िए को संत का रूप दिया (माथे पर तिलक, गले में कंठी, मुँह में घास) और तीन रंगे सियारों को विद्वान, कवि और नेता बनाकर उसका प्रचार कराया। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "7(iv)",
+   "marks": 3.0,
+   "answer": "चुनाव में भेड़िए जीत गए (भेड़ों ने भेड़ियों को चुन लिया)। [1]\nलेखक बताना चाहते हैं कि चालाक नेता भोली जनता को झूठे वादों और दिखावे से ठगकर चुनाव जीतते हैं और फिर उसी का शोषण करते हैं। [1]\nपहला नियम: हर भेड़िए को सवेरे नाश्ते में भेड़ का एक मुलायम बच्चा, दोपहर में एक पूरी भेड़ और शाम को आधी भेड़ दी जाए; इससे भेड़ियों को ही लाभ हुआ। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Short Stories",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "8(i)",
+   "marks": 2.0,
+   "answer": "जिसे राम और सीता प्रिय नहीं हैं, [1]\nउसे चाहे वह परम स्नेही ही क्यों न हो, करोड़ों शत्रुओं के समान त्याग देना चाहिए। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 2.0,
+   "answer": "प्रह्लाद ने पिता (हिरण्यकशिपु) को, विभीषण ने भाई (रावण) को और भरत ने माता (कैकेयी) को त्यागा। [1]\nबलि ने गुरु (शुक्राचार्य) को और ब्रज की गोपियों ने अपने पतियों को त्यागा; ये सब आनंद और मंगल के भागी बने। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 3.0,
+   "answer": "अंजन (काजल) आँखों की सुंदरता और भलाई के लिए लगाया जाता है। [1]\nपर जिस अंजन से आँख ही फूट जाए, वह किस काम का? [1]\nइसी प्रकार जो संबंध या व्यक्ति राम-भक्ति में बाधक हो, वह कितना भी प्रिय हो, व्यर्थ है और त्याग देने योग्य है। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "8(iv)",
+   "marks": 3.0,
+   "answer": "तुलसीदास के इष्टप्रभु श्रीराम हैं। [1]\nभाषा: अवधी और ब्रजभाषा, सरल, मधुर और गेय। [1]\nभक्तिभावना: दास्य भाव की भक्ति; राम के प्रति पूर्ण समर्पण, विनम्रता और राम-प्रेम को सबसे ऊपर मानना। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "9(i)",
+   "marks": 2.0,
+   "answer": "कवयित्री अपनी माँ (मातृभूमि, भारत माता) से फरियाद करना चाहती है। [1]\nवह कहना चाहती है कि माँ उसे याद करे और अपने मंदिर तक पहुँचकर सेवा (बलिदान) का अवसर दे; नहीं तो वह रूठ जाएगी। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 2.0,
+   "answer": "माँ का कलेजा बहुत कोमल और स्नेह से भरा होता है। [1]\nवह संतान के दोषों पर भी अभिमान करती है, उन्हें क्षमा कर देती है और सदा प्रेम करती है। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 3.0,
+   "answer": "'मातृ-वेदी' का अर्थ है मातृभूमि की बलिवेदी। [1]\nमातृभूमि ने अपनी स्वतंत्रता के लिए बलिदान की पुकार की है। [1]\nकवयित्री भगवान से प्रार्थना करती है कि उसे भी उस वेदी पर चढ़ा दें, अर्थात् वह देश के लिए अपने प्राण अर्पित करना चाहती है। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "9(iv)",
+   "marks": 3.0,
+   "answer": "देश-प्रेम की प्रेरणा: मातृभूमि को माँ के समान मानकर उससे प्रेम करना। [1]\nमातृभूमि की सेवा और स्वतंत्रता के लिए त्याग और बलिदान करने को तैयार रहना। [1]\nमार्ग की कठिनाइयों से न डरना और दृढ़ निश्चय के साथ आगे बढ़ना। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "10(i)",
+   "marks": 2.0,
+   "answer": "कबीर व्यंग्य करते हैं कि यदि पत्थर पूजने से भगवान मिलते, तो वे पूरा पहाड़ पूज लेते। [1]\nवे मूर्ति-पूजा और बाहरी आडंबर के विरोधी थे; उनका संदेश है कि ईश्वर मन के भीतर है, सच्ची भक्ति से मिलता है। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "10(ii)",
+   "marks": 2.0,
+   "answer": "उन्होंने चक्की की तुलना पूजी जाने वाली पत्थर की मूर्ति से की है। [1]\nचक्की अच्छी है क्योंकि उससे पिसा अनाज (आटा) सारा संसार खाता है, अर्थात् वह सबके काम आती है। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "10(iii)",
+   "marks": 3.0,
+   "answer": "सातों समुद्रों के जल को स्याही बनाने की बात कही है। [1]\nसारे वनों (वनराय) के पेड़ों को लेखनी बनाने की बात कही है। [1]\nवे सारी धरती को कागज़ बनाकर उस पर हरि-कथा (हरि के गुण) लिखना चाहते हैं। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "10(iv)",
+   "marks": 3.0,
+   "answer": "आशय: ईश्वर के गुण अनंत हैं; इतनी सामग्री से भी उनका पूरा वर्णन नहीं किया जा सकता। [1]\nभक्ति भावना की विशेषताएँ: निर्गुण, निराकार ईश्वर की भक्ति; आडंबर, मूर्ति-पूजा और कर्मकांड का विरोध; गुरु की महिमा। [1]\nवे सच्चे मन, प्रेम और नाम-स्मरण से भगवान की पूजा करना चाहते थे। [1]",
+   "marking": "",
+   "chapter": "Sahitya Sagar: Poems",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "11(i)",
+   "marks": 2.0,
+   "answer": "मेहमान अमित, उसके पिता मायाराम जी, माताजी और छोटी बहन मधु हैं। [1]\nवे मीनू के घर मीनू को देखने (अमित के विवाह-संबंध के लिए) आए हैं। [1]",
+   "marking": "Naya Rasta answers give the expected points; check names and details against your copy of the novel.",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "11(ii)",
+   "marks": 2.0,
+   "answer": "मीनू के परिवार के हर सदस्य के हृदय में जोश और उमंग था। [1]\nक्योंकि मीनू के लिए अच्छे घर का पढ़ा-लिखा लड़का (अमित) देखने आया था और वे यह रिश्ता पक्का होने की आशा कर रहे थे। [1]",
+   "marking": "Check details against the novel.",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "11(iii)",
+   "marks": 3.0,
+   "answer": "घर को साफ़-सुथरा करके सजाया गया। [1]\nतरह-तरह के पकवान, मिठाइयाँ और नाश्ता तैयार किया गया। [1]\nमीनू को अच्छे कपड़ों में सजाया गया और मेहमानों के आदर-सत्कार में कोई कमी नहीं छोड़ी गई। [1]",
+   "marking": "Check details against the novel.",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "11(iv)",
+   "marks": 3.0,
+   "answer": "अमित ने मीनू से उसकी पढ़ाई और रुचियों के बारे में पूछा। [1]\nमीनू ने बताया कि वह आगे पढ़ना और अपने पैरों पर खड़ी होना चाहती है। [1]\nबातचीत औपचारिक और संक्षिप्त रही; अमित मीनू से विशेष प्रभावित नहीं हुआ। [1]",
+   "marking": "Check details against the novel.",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "12(i)",
+   "marks": 2.0,
+   "answer": "धनीमल जी सरिता के पिता, एक धनी व्यापारी हैं; मायाराम जी अमित के पिता हैं। [1]\nदोनों अमित और सरिता के विवाह-संबंध (और लेन-देन, दहेज) के विषय में बातचीत कर रहे थे। [1]",
+   "marking": "Check details against the novel.",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "12(ii)",
+   "marks": 2.0,
+   "answer": "सरिता को देखकर अमित को लगा कि वह सुंदर, आधुनिक और धनी परिवार की लड़की है। [1]\nपर उसके मन में मीनू की सादगी और गुणों से उसकी तुलना भी आई और वह दुविधा में पड़ गया। [1]",
+   "marking": "Check details against the novel.",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "12(iii)",
+   "marks": 3.0,
+   "answer": "सरिता के पिता धनीमल जी बहुत धनी थे। [1]\nअमित के माता-पिता को इस रिश्ते से भरपूर दहेज और ऊँची प्रतिष्ठा मिलने की आशा थी। [1]\nउन्होंने तर्क दिया कि सरिता सुंदर है, बड़े घर की है और यह रिश्ता अमित के भविष्य के लिए लाभदायक होगा। [1]",
+   "marking": "Check details against the novel.",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "12(iv)",
+   "marks": 3.0,
+   "answer": "अमित पढ़ा-लिखा, सुशिक्षित और सभ्य युवक है। [1]\nवह माता-पिता का आज्ञाकारी है पर उसमें अपना निर्णय लेने का साहस नहीं है; वह उनके दबाव में आकर निर्णय करता है। [1]\nउसमें दृढ़ता की कमी है; बाद में उसे अपने निर्णय पर पछतावा होता है। [1]",
+   "marking": "",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "13(i)",
+   "marks": 2.0,
+   "answer": "मीनू पहले अपनी पढ़ाई पूरी करके आत्मनिर्भर बनना (वकालत करना) चाहती थी। [1]\nअमित के परिवार द्वारा उसे ठुकराए जाने के बाद उसने निश्चय किया कि पहले अपनी पहचान बनाएगी, तभी विवाह करेगी। [1]",
+   "marking": "Check details against the novel.",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "13(ii)",
+   "marks": 2.0,
+   "answer": "अब वह पढ़-लिखकर आत्मनिर्भर (सफल वकील) बन चुकी थी। [1]\nउसे ऐसा योग्य जीवनसाथी मिला जो उसके गुणों का सम्मान करता था और दहेज नहीं चाहता था। [1]",
+   "marking": "Check details against the novel.",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "13(iii)",
+   "marks": 3.0,
+   "answer": "तब की मीनू संकोची, दूसरों पर निर्भर और रिश्ते ठुकराए जाने से दुखी थी। [1]\nअब की मीनू शिक्षित, आत्मविश्वासी और आत्मनिर्भर है। [1]\nउसने समाज में अपनी पहचान बनाई और अपने जीवन के निर्णय स्वयं लेती है; उसने 'नया रास्ता' चुना। [1]",
+   "marking": "",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "13(iv)",
+   "marks": 3.0,
+   "answer": "दहेज-प्रथा समाज की एक बड़ी बुराई है, जिसमें विवाह के समय कन्या-पक्ष से धन और सामान माँगा जाता है। [1]\nइसके कारण गरीब माता-पिता कर्ज़ में डूबते हैं, लड़कियों को बोझ समझा जाता है और बहुओं पर अत्याचार होते हैं। [1]\nइसे रोकने के लिए शिक्षा, कानून का पालन, लड़कियों का आत्मनिर्भर होना और समाज में जागरूकता आवश्यक है। [1]",
+   "marking": "",
+   "chapter": "Naya Rasta",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "14(i)",
+   "marks": 2.0,
+   "answer": "माँ के छोटे बेटे अविनाश ने अपनी जाति से बाहर (दूसरी जाति की लड़की से) विवाह किया था, इसलिए परिवार ने उनसे नाता तोड़ लिया था। [1]\nअविनाश के बीमार होने पर बहू ने बिना किसी की सहायता के अकेले ही उसकी सेवा की, इसलिए कहा गया कि 'बहू अकेली थी'। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "14(ii)",
+   "marks": 2.0,
+   "answer": "बहू ने अपने प्राणों की परवाह न करके पति की सेवा की और उसे बचा लिया। [1]\nवह स्वाभिमानी थी, अकेली होने पर भी किसी के आगे हाथ नहीं फैलाया; उसके त्याग, सेवा और स्वाभिमान ने सास को सोचने पर विवश कर दिया। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "14(iii)",
+   "marks": 3.0,
+   "answer": "माँ पुराने संस्कारों और जाति-परंपराओं में बँधी हुई है, इसलिए उसने बेटे-बहू को अपनाया नहीं। [1]\nपर उसके भीतर ममता भरी है; वह अपने बेटे के लिए दुखी रहती है और उसके मन में संस्कार और भावना का संघर्ष चलता है। [1]\nअंत में भावना की जीत होती है और वह बहू के गुणों से प्रभावित होकर बेटे-बहू को अपनाने चल पड़ती है। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "14(iv)",
+   "marks": 3.0,
+   "answer": "जातिवाद समाज को ऊँच-नीच के भेदभाव में बाँट देता है। [1]\nइससे आपसी घृणा, वैमनस्य और संघर्ष बढ़ते हैं, परिवार टूटते हैं (जैसे इस एकांकी में)। [1]\nयह देश की एकता और प्रगति में बाधक है, इसलिए समाज के लिए अहितकर है। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "15(i)",
+   "marks": 2.0,
+   "answer": "वक्ता संजय और श्रोता धृतराष्ट्र हैं। [1]\nहस्तिनापुर के राजमहल में, महाभारत युद्ध के अंतिम दिन का समाचार सुनाते समय, जब संजय धृतराष्ट्र को दुर्योधन के छिपने की बात बताता है। [1]",
+   "marking": "Check against your textbook.",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "15(ii)",
+   "marks": 2.0,
+   "answer": "द्वैत वन कुरुक्षेत्र के पास स्थित था। [1]\nपांडव सुयोधन (दुर्योधन) के छिपे होने की सूचना पाकर उसे ढूँढ़ने और युद्ध के लिए ललकारकर युद्ध समाप्त करने वहाँ पहुँचे। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "15(iii)",
+   "marks": 3.0,
+   "answer": "सुयोधन दुर्योधन को कहा गया है। [1]\nआत्मरक्षा के लिए वह द्वैत वन के सरोवर में घुसकर जल-स्तंभ में छिपकर बैठ गया। [1]\nवह सफल नहीं हुआ: पांडवों ने उसे ललकारकर बाहर निकाला, भीम से गदा-युद्ध में उसकी जंघा टूट गई और वह मरणासन्न हो गया। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "15(iv)",
+   "marks": 3.0,
+   "answer": "महाभारत का युद्ध कौरवों और पांडवों के बीच हुआ था। [1]\nएकांकी की कथा युद्ध के अंत में एक संध्या (साँझ) की है, जब घायल दुर्योधन और युधिष्ठिर के बीच संवाद होता है। [1]\nउसी एक साँझ में पूरे महाभारत के कारणों और दुर्योधन के पक्ष पर प्रकाश पड़ता है, अतः शीर्षक उचित है। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "16(i)",
+   "marks": 2.0,
+   "answer": "वक्ता सोना है, रावल सरूप सिंह की पुत्री। [1]\nवह सोलह वर्ष की सुंदर, चंचल और उत्सव-प्रिय युवती है, जो बनवीर के दीपदान उत्सव में भाग ले रही है। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "16(ii)",
+   "marks": 2.0,
+   "answer": "'पहाड़' से तात्पर्य कठोर, अडिग और उत्सव से अलग रहने वाली धाय माँ (पन्ना) से है; 'नदी' से तात्पर्य सरल, बहते हुए, सबके साथ घुल-मिल जाने से है। [1]\nवह श्रोता पन्ना धाय को सुझाव देती है कि वह कठोर न बने, सबकी तरह दीपदान उत्सव में भाग ले और कुँवर उदयसिंह को भी उत्सव में भेजे। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "16(iii)",
+   "marks": 3.0,
+   "answer": "पन्ना सोना का सुझाव नहीं मानती। [1]\nउसे बनवीर के षड्यंत्र का संदेह है, इसलिए वह कुँवर उदयसिंह को उत्सव में नहीं जाने देती। [1]\nवह कहती है कि उसके लिए कर्तव्य (कुँवर की रक्षा) उत्सव से बढ़कर है; वह सोना को फटकारकर लौटा देती है। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  },
+  {
+   "q": "16(iv)",
+   "marks": 3.0,
+   "answer": "पन्ना धाय कर्तव्यनिष्ठ और स्वामिभक्त है। [1]\nकुँवर उदयसिंह की रक्षा के लिए उसने अपने पुत्र चंदन को उदयसिंह के पलंग पर सुला दिया और बनवीर ने चंदन को मार डाला। [1]\nउसका त्याग, बलिदान और देश-प्रेम हमें कर्तव्य को सबसे ऊपर रखने की प्रेरणा देता है। [1]",
+   "marking": "",
+   "chapter": "Ekanki Sanchay",
+   "choice": "Section B: four questions from two books, at least one from each"
+  }
+ ]
+}

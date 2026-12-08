@@ -1,0 +1,360 @@
+{
+ "paper_id": "icse-2023-522",
+ "source": "ai",
+ "generated_at": "2026-12-05T08:57:33",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(d) Argon (noble gas, stable octet) [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(c) Lithium (atomic size decreases across a period) [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(c) Fluorspar (CaF₂, an ore of calcium) [1]",
+   "marking": "",
+   "chapter": "Metallurgy",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(c) 16 (molecular mass 32 ÷ 2) [1]",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(a) Ag − 1e⁻ → Ag⁺ [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(b) Cu(OH)₂ [1]",
+   "marking": "",
+   "chapter": "Analytical Chemistry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(d) Benzene [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkanes & Alkenes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(b) concentrated sulphuric acid [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: HCl",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(d) Zinc nitrate (ZnO residue: yellow when hot, white when cold) [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: HNO3",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(c) KHSO₄ (KNO₃ + H₂SO₄ → KHSO₄ + HNO₃; the acid salt is the product in the laboratory preparation) [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: HNO3",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(d) Non-volatile acid property [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: H2SO4",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(b) Ethane (C₂H₅COONa + NaOH → C₂H₆ + Na₂CO₃) [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkanes & Alkenes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(d) CH₃COOH (monobasic acid) [1]",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(a) CₙH₂ₙ₊₂ [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkanes & Alkenes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(d) Phenolphthalein [1]",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 5.0,
+   "answer": "(a) Sodium chloride — 2. has high melting and boiling points [1]\n(b) Methane — 3. a greenhouse gas [1]\n(c) Hydrogen chloride gas — 4. has low melting and boiling points [1]\n(d) Oxidation reaction — 5. Zn − 2e⁻ → Zn²⁺ [1]\n(e) Water — 1. has two shared pairs of electrons [1]",
+   "marking": "",
+   "chapter": "Chemical Bonding",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 5.0,
+   "answer": "(a) Fluorspar, CaF₂ (calcium is divalent) [1]\n(b) Powdered coke (reduces heat loss and stops the anode burning) [1]\n(c) Hall–Heroult process (electrolytic reduction of alumina) [1]\n(d) Anode Y: 2O²⁻ − 4e⁻ → 2[O]; [O] + [O] → O₂ (oxygen then attacks the carbon anode to form CO₂) [1]\nCathode Z: Al³⁺ + 3e⁻ → Al [1]",
+   "marking": "",
+   "chapter": "Metallurgy",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 5.0,
+   "answer": "(a) reducing agents [1]\n(b) bad [1]\n(c) alkaline [1]\n(d) Silver chloride [1]\n(e) hydrogenation [1]",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iv)",
+   "marks": 5.0,
+   "answer": "(a) Electron affinity [1]\n(b) Catenation [1]\n(c) Haber's process [1]\n(d) Basic salt [1]\n(e) Vapour density [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(v)",
+   "marks": 5.0,
+   "answer": "(a)1. 2-chlorobutane: CH₃–CHCl–CH₂–CH₃ (H atoms shown on each carbon) [1]\n(a)2. Methanal: H–CHO (H₂C=O, both H on the carbon) [1]\n(a)3. But-2-yne: CH₃–C≡C–CH₃ [1]\n(b)1. Ethanoic acid (CH₃COOH) [1]\n(b)2. Butan-2-ol (CH₃–CH₂–CH(OH)–CH₃) [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkynes & Alcohols",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 2.0,
+   "answer": "(a) Pb²⁺ (lead) [1]\n(b) Ca²⁺ (calcium) [1]",
+   "marking": "",
+   "chapter": "Analytical Chemistry",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 2.0,
+   "answer": "(a) PbBr₂ (bromine vapours at the anode) [1]\n(b) Cu²⁺ (lower in the activity series) [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 3.0,
+   "answer": "(a) K > Ca > Mg > Al [1]\n(b) Be < C < N < O [1]\n(c) F > P > Si > Be (7, 5, 4, 2 valence electrons) [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 3.0,
+   "answer": "(a) 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃ [1]\n(b) CuSO₄ + 2NH₄OH → Cu(OH)₂ + (NH₄)₂SO₄ [1]\n(c) Cu + 4HNO₃ (conc.) → Cu(NO₃)₂ + 2H₂O + 2NO₂ [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: NH3",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(i)",
+   "marks": 2.0,
+   "answer": "(a) HCl is acidic and reacts with quicklime (basic CaO): CaO + 2HCl → CaCl₂ + H₂O [1]\n(b) Ammonia is highly soluble in water [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: HCl",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 2.0,
+   "answer": "(a) Duralumin [1]\n(b) Stainless steel [1]",
+   "marking": "",
+   "chapter": "Metallurgy",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 3.0,
+   "answer": "By Gay-Lussac's law, 2 vol C₂H₆ : 7 vol O₂ : 4 vol CO₂. 80 ml ethane needs 80 × 7/2 = 280 ml O₂ [1]\nUnused oxygen = 300 − 280 = 20 ml; CO₂ formed = 80 × 4/2 = 160 ml [1]\nResultant mixture: 160 ml CO₂ + 20 ml O₂ (water is a liquid at room temperature, so its volume is negligible) [1]",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(iv)",
+   "marks": 3.0,
+   "answer": "(a) Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃ [1]\n(b) Magnesium nitride is expensive and not readily available [1]\n(c) Pungent smell; turns moist red litmus blue / gives dense white fumes with a rod dipped in conc. HCl [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: NH3",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 2.0,
+   "answer": "(a) Bronze: coins, medals or statues [1]\n(b) Fuse metal: electric fuse wire (low melting point) [1]",
+   "marking": "",
+   "chapter": "Metallurgy",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 2.0,
+   "answer": "(a) NH₄⁺: N with three shared pairs to three H, and one lone pair donated to H⁺ (coordinate bond), whole ion in brackets with + charge [1]\n(b) N₂: N⋮⋮N, three shared pairs (triple bond) and one lone pair on each N [1]",
+   "marking": "",
+   "chapter": "Chemical Bonding",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 3.0,
+   "answer": "(a) C₂H₅OH —(conc. H₂SO₄, 170 °C)→ C₂H₄ + H₂O [1]\n(b) CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂ [1]\n(c) CH₄ + Cl₂ —(diffused sunlight)→ CH₃Cl + HCl [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkynes & Alcohols",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(iv)",
+   "marks": 3.0,
+   "answer": "(a) Nitrate ion, NO₃⁻ [1]\n(b) Sulphide ion, S²⁻ [1]\n(c) Sulphate ion, SO₄²⁻ [1]",
+   "marking": "",
+   "chapter": "Analytical Chemistry",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 2.0,
+   "answer": "(a) Electronegativity: the tendency of an atom in a molecule to attract the shared pair of electrons towards itself [1]\n(b) When gases react, they do so in volumes which bear a simple whole-number ratio to one another and to the volumes of the gaseous products, at the same temperature and pressure [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 2.0,
+   "answer": "Empirical formula mass of CHCl₂ = 12 + 1 + 71 = 84; n = 168 ÷ 84 = 2 [1]\nMolecular formula = C₂H₂Cl₄ [1]",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 3.0,
+   "answer": "(a) Copper [1]\n(b) Magnesium sulphite [1]\n(c) Ferrous sulphate [1]",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(iv)",
+   "marks": 3.0,
+   "answer": "(a) A pale blue precipitate forms, which does not dissolve in excess NaOH [1]\n(b) Ammonia burns with a yellowish-green flame [1]\n(c) Yellow PbO turns to grey metallic lead, and droplets of water form [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: NH3",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 2.0,
+   "answer": "(a) Isomers [1]\n(b) Homologous series [1]",
+   "marking": "",
+   "chapter": "Organic Chemistry: Alkanes & Alkenes",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 2.0,
+   "answer": "(a) Down a group the atomic size increases, so the outer electrons are held less firmly by the nucleus and need less energy to remove [1]\n(b) In the solid state the ions are held in fixed positions by strong electrostatic forces and are not free to move [1]",
+   "marking": "",
+   "chapter": "Periodic Table Properties",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 3.0,
+   "answer": "Molecular mass of Ca(H₂PO₄)₂ = 40 + 2(2 + 31 + 64) = 234 [1]\n% P = (62 ÷ 234) × 100 = 26.5% [1]\n(b) Empirical formula of C₈H₁₈ = C₄H₉ [1]",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(iv)",
+   "marks": 3.0,
+   "answer": "(a) Impure (blister) copper [1]\n(b) Pure reddish-brown copper deposits on the cathode, which grows thicker [1]\n(c) Cu²⁺ + 2e⁻ → Cu [1]",
+   "marking": "",
+   "chapter": "Electrolysis",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 2.0,
+   "answer": "(a) CH₄ (16) < C₂H₂ (26) < C₂H₄ (28) < C₃H₆ (42) [1]\n(b) Ag⁺ > Cu²⁺ > Zn²⁺ > Na⁺ (Ag⁺ discharged first) [1]",
+   "marking": "",
+   "chapter": "Mole Concept & Stoichiometry",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 2.0,
+   "answer": "(a) Cane sugar chars to a black spongy mass of carbon; blue hydrated copper sulphate turns white (both by dehydration) [1]\n(b) Sulphuric acid is dibasic and forms two salts (acid salt and normal salt, e.g. NaHSO₄, Na₂SO₄); hydrochloric acid is monobasic and forms only a normal salt (NaCl) [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: H2SO4",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 3.0,
+   "answer": "(a) 4NH₃ + 5O₂ —(Pt, 800 °C)→ 4NO + 6H₂O [1]\n(b) 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O [1]\n(c) FeS + 2HCl → FeCl₂ + H₂S [1]",
+   "marking": "",
+   "chapter": "Study of Compounds: NH3",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(iv)",
+   "marks": 3.0,
+   "answer": "(a) NH₄Cl [1]\n(b) PbO [1]\n(c) CCl₄ [1]",
+   "marking": "",
+   "chapter": "Acids, Bases & Salts",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

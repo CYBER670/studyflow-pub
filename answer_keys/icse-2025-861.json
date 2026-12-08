@@ -1,0 +1,296 @@
+{
+ "paper_id": "icse-2025-861",
+ "source": "ai",
+ "generated_at": "2026-12-04T12:31:28",
+ "max_marks": 100,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(b) java.lang [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(c) 122 [1]\n('Z' = 90; 90 + 32 = 122, an int is printed.)",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(d) 32 [1]\n(4 elements × 8 bytes)",
+   "marking": "",
+   "chapter": "Arrays (1D)",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(a) 1 [1]\n(42/6 = 7; 7 % 2 = 1)",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(a) P[1][1] [1]",
+   "marking": "",
+   "chapter": "Arrays (2D)",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(b) 1 and 3 [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(b) for(int i=2; i!=0; i-=3) [1]\n(i takes 2, −1, −4, … and never becomes 0.)",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(a) −5 [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(c) Game is a class and cricket is an object [1]",
+   "marking": "",
+   "chapter": "Class as the Basis of all Computation",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(a) public [1]",
+   "marking": "",
+   "chapter": "Encapsulation",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(a) Both (A) and (R) are true and (R) is a correct explanation of (A). [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(c) for [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(d) ar.length-1 [1]",
+   "marking": "",
+   "chapter": "Arrays (1D)",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(a) Both (A) and (R) are true and (R) is a correct explanation of (A). [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(d) void test(int a) and int test(int a) [1]\n(Methods cannot be overloaded by return type alone.)",
+   "marking": "",
+   "chapter": "User-defined Methods",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xvi)",
+   "marks": 1.0,
+   "answer": "(c) Double.parseDouble(\"25\") [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xvii)",
+   "marks": 1.0,
+   "answer": "(d) 00 [1]\n(The for loop ends with a semicolon; p becomes 4 → 2 → 0, then 0 is printed twice.)",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xviii)",
+   "marks": 1.0,
+   "answer": "(b) I said, \"It's wise to obey elders.\" [1]",
+   "marking": "",
+   "chapter": "String Handling",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xix)",
+   "marks": 1.0,
+   "answer": "(c) 6 [1]\n('R' − 'L' = 82 − 76 = 6)",
+   "marking": "",
+   "chapter": "String Handling",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xx)",
+   "marks": 1.0,
+   "answer": "(b) 3, 1, 4, 2 [1]",
+   "marking": "",
+   "chapter": "User-defined Methods",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 2.0,
+   "answer": "Math.sqrt(P) * Math.sqrt(Q) [1+1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 2.0,
+   "answer": "x.substring(3) = \"lent\" (x is \" talent\" with a leading space) [½]\ny.substring(3) = \"rix\" [½]\nOutput: lentrix [1]",
+   "marking": "",
+   "chapter": "String Handling",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 2.0,
+   "answer": "Robot sifra = new Robot(2.5, 3.5, 4.5); [2]\n(any three double values; 1 mark for Robot sifra, 1 for new Robot(…) with three doubles)",
+   "marking": "",
+   "chapter": "Constructors",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iv)",
+   "marks": 2.0,
+   "answer": "int a = 10, b = 1;\ndo\n{\nb += a;\nb++;\na -= 2;\n} while (a >= 1); [1]\nSystem.out.print(b); [1]\n(Output is 36 in both cases.)",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(v)",
+   "marks": 2.0,
+   "answer": "150 [1]\n20 [1]",
+   "marking": "",
+   "chapter": "Constructors",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(vi)",
+   "marks": 2.0,
+   "answer": "(a) length() [1]\n(b) charAt() [1]",
+   "marking": "",
+   "chapter": "String Handling",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(vii)",
+   "marks": 2.0,
+   "answer": "Compile-time (syntax) error: variable l is used before it is initialised. [1]\nCorrected:\nclass area\n{\ndouble area(double r, double h)\n{\ndouble l, a;\nl = Math.sqrt(r * r + h * h);\na = 22.0 / 7 * r * l;\nreturn a;\n}\n} [1]",
+   "marking": "",
+   "chapter": "User-defined Methods",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(viii)",
+   "marks": 2.0,
+   "answer": "(a) 14 (12 + 2) [1]\n(b) 0 [1]",
+   "marking": "",
+   "chapter": "Arrays (1D)",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ix)",
+   "marks": 2.0,
+   "answer": "(a) int x[][] = {{1, 3}, {5, 7}, {9, 11}}; [1]\n(b) x[0][1] + x[2][1] = 3 + 11 = 14 [1]",
+   "marking": "",
+   "chapter": "Arrays (2D)",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(x)",
+   "marks": 2.0,
+   "answer": "JAVA\nVA [1]\nThe loop is executed 2 times. [1]",
+   "marking": "",
+   "chapter": "String Handling",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass CloudStorage\n{\nint acno, space;\ndouble bill;\nvoid accept()\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter account number and storage space (GB):\");\nacno = sc.nextInt();\nspace = sc.nextInt();\n}\nvoid calculate()\n{\nif (space <= 15)\nbill = space * 15;\nelse if (space <= 30)\nbill = 15 * 15 + (space - 15) * 13;\nelse\nbill = 15 * 15 + 15 * 13 + (space - 30) * 11;\n}\nvoid display()\n{\nSystem.out.println(\"Account number: \" + acno);\nSystem.out.println(\"Storage space: \" + space + \" GB\");\nSystem.out.println(\"Bill: Rs \" + bill);\n}\npublic static void main(String args[])\n{\nCloudStorage ob = new CloudStorage();\nob.accept();\nob.calculate();\nob.display();\n}\n}",
+   "marking": "Marking: class and variables [2], accept() with Scanner [3], correct slab calculation [6], display() [2], main() creating the object and calling the methods [2].",
+   "chapter": "Class as the Basis of all Computation",
+   "choice": "Section B: answer any four questions"
+  },
+  {
+   "q": "4",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass Norm\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nint a[][] = new int[4][4];\nint sum = 0;\nSystem.out.println(\"Enter 16 numbers:\");\nfor (int i = 0; i < 4; i++)\nfor (int j = 0; j < 4; j++)\n{\na[i][j] = sc.nextInt();\nsum += a[i][j] * a[i][j];\n}\ndouble norm = Math.sqrt(sum);\nSystem.out.println(\"Sum of squares = \" + sum);\nSystem.out.println(\"NORM = \" + norm);\n}\n}",
+   "marking": "Marking: class, array declaration and input with nested loops [5], sum of squares [5], square root and output [5].",
+   "chapter": "Arrays (2D)",
+   "choice": "Section B: answer any four questions"
+  },
+  {
+   "q": "5",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass SuperString\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter a string:\");\nString s = sc.nextLine();\nint up = 0, low = 0;\nfor (int i = 0; i < s.length(); i++)\n{\nchar ch = s.charAt(i);\nif (Character.isUpperCase(ch))\nup++;\nelse if (Character.isLowerCase(ch))\nlow++;\n}\nSystem.out.println(\"Number of Uppercase letters - \" + up);\nSystem.out.println(\"Number of Lowercase letters - \" + low);\nif (up == low)\nSystem.out.println(\"String is a Super String\");\nelse\nSystem.out.println(\"String is not a Super String\");\n}\n}",
+   "marking": "Marking: input [3], loop over characters with charAt [4], counting with Character.isUpperCase / isLowerCase [5], comparison and message [3].",
+   "chapter": "String Handling",
+   "choice": "Section B: answer any four questions"
+  },
+  {
+   "q": "6",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass CharSearch\n{\npublic static void main(String args[])\n{\nchar a[] = {'A', 'H', 'N', 'P', 'S', 'U', 'W', 'Y', 'Z', 'b', 'd'};\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter a character:\");\nchar key = sc.next().charAt(0);\nint low = 0, high = a.length - 1, mid;\nboolean found = false;\nwhile (low <= high)\n{\nmid = (low + high) / 2;\nif (a[mid] == key)\n{\nfound = true;\nbreak;\n}\nelse if (key < a[mid])\nhigh = mid - 1;\nelse\nlow = mid + 1;\n}\nif (found)\nSystem.out.println(\"Search Successful\");\nelse\nSystem.out.println(\"Search is not Successful\");\n}\n}\n(The array is already in ascending order of ASCII codes: capitals 65–90 come before small letters.)",
+   "marking": "Marking: array initialisation [2], input of the character [2], binary search logic (low, high, mid, comparison, moving low/high) [8], output messages [3].",
+   "chapter": "Arrays (1D)",
+   "choice": "Section B: answer any four questions"
+  },
+  {
+   "q": "7",
+   "marks": 15.0,
+   "answer": "class Overload\n{\nvoid print()\n{\nfor (int i = 1; i <= 4; i++)\n{\nfor (int j = 1; j <= 5; j++)\n{\nif (j % 2 == 1)\nSystem.out.print(\"@\");\nelse\nSystem.out.print(\"#\");\n}\nSystem.out.println();\n}\n}\ndouble print(double a, double b)\n{\ndouble sum = 0;\nfor (double x = a; x <= b; x += 0.5)\nsum += x;\nSystem.out.println(\"Sum = \" + sum);\nreturn sum;\n}\nint print(char ch1, char ch2)\n{\nif (ch1 > ch2)\nreturn (int) ch1;\nelse\nreturn (int) ch2;\n}\npublic static void main(String args[])\n{\nOverload ob = new Overload();\nob.print();\nob.print(1.0, 4.0);\nSystem.out.println(ob.print('a', 'Z'));\n}\n}",
+   "marking": "Marking: void print() with nested loops [5], double print(double, double) [5], int print(char, char) [3], main/overloading correct [2].",
+   "chapter": "User-defined Methods",
+   "choice": "Section B: answer any four questions"
+  },
+  {
+   "q": "8",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass DigitSum\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter a number:\");\nint n = Math.abs(sc.nextInt());\nint large = 0, small = 9;\nif (n == 0)\nsmall = 0;\nwhile (n > 0)\n{\nint d = n % 10;\nif (d > large)\nlarge = d;\nif (d < small)\nsmall = d;\nn = n / 10;\n}\nSystem.out.println(\"Largest digit: \" + large);\nSystem.out.println(\"Smallest digit: \" + small);\nif ((large + small) % 2 == 0)\nSystem.out.println(\"Sum is even\");\nelse\nSystem.out.println(\"Sum is odd\");\n}\n}",
+   "marking": "Marking: input [2], extracting digits with % and / in a loop [5], finding largest and smallest [5], even/odd check and messages [3].",
+   "chapter": "Revision of Class IX",
+   "choice": "Section B: answer any four questions"
+  }
+ ]
+}

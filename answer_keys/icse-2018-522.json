@@ -1,0 +1,232 @@
+{
+ "paper_id": "icse-2018-522",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:33:12",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 5.0,
+   "answer": "(i) A. Calcium Nitrate [1]\n(ii) D. C₂H₆ [1]\n(iii) C. Redox reaction [1]\n(iv) B. Methoxy methane [1]\n(v) C. Vanadium pentoxide [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 5.0,
+   "answer": "(i) Electron affinity [1]\n(ii) Ionisation [1]\n(iii) Catenation [1]\n(iv) Efflorescence [1]\n(v) Froth flotation [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 5.0,
+   "answer": "(i) C + 2H₂SO₄ → CO₂ + 2SO₂ + 2H₂O [1]\n(ii) FeCl₃ + 3NaOH → Fe(OH)₃↓ + 3NaCl [1]\n(iii) 2Al(OH)₃ → (heat) Al₂O₃ + 3H₂O [1]\n(iv) Zn + 2KOH → K₂ZnO₂ + H₂ [1]\n(v) MgSO₃ + 2HCl → MgCl₂ + H₂O + SO₂ [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 5.0,
+   "answer": "(i)1. Methanal [1]\n(i)2. Propan-1-ol [1]\n(i)3. But-2-ene [1]\n(ii) n-butane: CH₃–CH₂–CH₂–CH₃ [1]\niso-butane (2-methylpropane): CH₃–CH(CH₃)–CH₃ [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 5.0,
+   "answer": "(i) A white precipitate forms, which dissolves in excess NaOH to give a colourless solution. [1]\n(ii) Reddish-brown vapours (bromine) are seen at the anode. [1]\n(iii) A white precipitate (PbCl₂) forms, which dissolves on heating. [1]\n(iv) It absorbs moisture from the air and becomes wet / dissolves (deliquescence). [1]\n(v) A white precipitate of barium sulphate forms. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(f)",
+   "marks": 5.0,
+   "answer": "(i) Ions are held by strong electrostatic forces of attraction, which need a lot of energy to break. [1]\n(ii) They have a stable (octet / duplet) electronic configuration, so they neither lose nor gain electrons. [1]\n(iii) Nuclear charge increases and atomic size decreases, so the outer electrons are held more firmly. [1]\n(iv) They have one valence electron, which they lose easily (low ionisation potential). [1]\n(v) HCl is a strong acid, fully ionised, giving more ions; acetic acid is a weak acid, only partly ionised. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(g)",
+   "marks": 5.0,
+   "answer": "(i) Nitrogen dioxide [1]\n(ii) Hydrogen sulphide [1]\n(iii) Nitric oxide (nitrogen monoxide) [1]\n(iv) Oxygen [1]\n(v) Hydrogen [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(h)",
+   "marks": 5.0,
+   "answer": "(i) solid [1]\n(ii) hydrogen gas [1]\n(iii) upward [1]\n(iv) haematite [1]\n(v) iron (III) chloride [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 3.0,
+   "answer": "(i) A pair of valence electrons that is not shared with another atom (not involved in bonding). [1]\n(ii) H₃O⁺: oxygen shares one electron pair with each of two H atoms, and one of its two lone pairs forms a coordinate bond with H⁺; [1]\none lone pair remains on O; whole structure in brackets with a + charge. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "2(b)",
+   "marks": 3.0,
+   "answer": "(i) higher [1]\n(ii) higher [1]\n(iii) smaller [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "2(c)",
+   "marks": 4.0,
+   "answer": "(i) Oxidation [1]\n(ii) 2Cl⁻ − 2e⁻ → Cl₂ (2Cl⁻ → Cl₂ + 2e⁻) [1]\n(iii) Reduction [1]\n(iv) Pb²⁺ + 2e⁻ → Pb [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "3(a)",
+   "marks": 3.0,
+   "answer": "(i) 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃ [1]\n(ii) Ammonia is basic and reacts with sulphuric acid to form ammonium sulphate. [1]\n(iii) Ammonia is highly soluble in water. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "3(b)",
+   "marks": 3.0,
+   "answer": "(i) Concentrated sulphuric acid. [1]\nIt is non-volatile (high boiling point), so it is not carried over with the HCl gas. [1]\n(ii) NaCl + H₂SO₄ → (below 200°C) NaHSO₄ + HCl [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "3(c)",
+   "marks": 2.0,
+   "answer": "(i) HCl is very soluble, so water would be sucked back into the generating flask (back suction). [1]\n(ii) The gas is passed into water through an inverted funnel just touching the water surface (funnel arrangement). [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "3(d)",
+   "marks": 2.0,
+   "answer": "(i) A thin sheet of pure copper. [1]\n(ii) Cu − 2e⁻ → Cu²⁺ (Cu → Cu²⁺ + 2e⁻) [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "4(a)",
+   "marks": 2.0,
+   "answer": "N: 82.35/14 = 5.88; H: 17.64/1 = 17.64 [1]\nRatio N : H = 1 : 3, empirical formula NH₃ [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "4(b)",
+   "marks": 4.0,
+   "answer": "(i) 144 g Al₄C₃ gives 4 × 78 = 312 g Al(OH)₃ [1]\n12 g gives (312/144) × 12 = 26 g [1]\n(ii) 144 g Al₄C₃ gives 3 × 22.4 = 67.2 L CH₄ [1]\n12 g gives (67.2/144) × 12 = 5.6 L (5600 cc) [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "4(c)",
+   "marks": 2.0,
+   "answer": "(i) X/2 molecules (equal volumes contain equal numbers of molecules). [1]\n(ii) Avogadro's law. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "4(d)",
+   "marks": 2.0,
+   "answer": "(i) Brass: copper (with zinc). [1]\n(ii) Duralumin: aluminium. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(a)",
+   "marks": 6.0,
+   "answer": "(A) Alkynes [1]\n(B) Ethyne [1]\n(C) Triple bond (C≡C) [1]\n(D) Alkanes [1]\n(E) Methane [1]\n(F) Single bond (C–C) [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 4.0,
+   "answer": "(i) Bauxite, Al₂O₃·2H₂O [1]\n(ii) Baeyer's process. [1]\n(iii) Al³⁺ + 3e⁻ → Al [2]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 4.0,
+   "answer": "(i) Y: ethyl acetate (ethyl ethanoate, CH₃COOC₂H₅); [1]\nZ: concentrated sulphuric acid. [1]\n(ii) X (acetic acid): CH₃–COOH, i.e. H–C(H)(H)–C(=O)–O–H [1]\n(iii) Esterification. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 4.0,
+   "answer": "2 vol C₂H₆ : 7 vol O₂ : 4 vol CO₂; 300 cc ethane needs (7/2) × 300 = 1050 cc O₂ [1]\n(i) CO₂ formed = (4/2) × 300 [1]\n= 600 cc [1]\n(ii) Unused O₂ = 1250 − 1050 = 200 cc [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 2.0,
+   "answer": "(i) Q (pH 5.2) [1]\n(ii) R (pH 12.2) [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 4.0,
+   "answer": "(i) Add ammonium hydroxide: lead nitrate gives a chalky white precipitate insoluble in excess; [1]\nzinc nitrate gives a gelatinous white precipitate that dissolves in excess. (Or dil. HCl: only lead nitrate gives a white precipitate.) [1]\n(ii) Add silver nitrate solution: sodium chloride gives a curdy white precipitate (AgCl); [1]\nsodium nitrate gives no precipitate. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 2.0,
+   "answer": "(i) CuCO₃ + H₂SO₄ → CuSO₄ + H₂O + CO₂ [1]\n(ii) ZnSO₄ + Na₂CO₃ → ZnCO₃↓ + Na₂SO₄ [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 2.0,
+   "answer": "(i) An acid salt (sodium / potassium hydrogen sulphate). [1]\n(ii) Nitric acid vapours are highly corrosive and attack rubber and cork. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(d)",
+   "marks": 2.0,
+   "answer": "(i) Dehydrating property. [1]\n(ii) Oxidising property. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section II: attempt any four questions"
+  }
+ ]
+}

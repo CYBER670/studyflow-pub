@@ -1,0 +1,312 @@
+{
+ "paper_id": "icse-2019-521",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:22:33",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 2.0,
+   "answer": "(i) Class I lever (fulcrum between effort and load). [1]\n(ii) A crowbar (or a pair of pliers / scissors for cutting thick sheets) used with a long effort arm. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 2.0,
+   "answer": "K = ½mv², so v² ∝ K/m: v_A²/v_B² = (125/9) × (1/5) = 25/9 [1]\nv_A : v_B = 5 : 3 [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 2.0,
+   "answer": "(i) Heat (heat energy). [1]\n(ii) 1 calorie = 4.186 J (≈ 4.2 J) [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 2.0,
+   "answer": "(i) Two equal and opposite parallel forces, not acting along the same line, form a couple. [1]\n(ii) newton metre (N m) [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 2.0,
+   "answer": "(i) The critical angle is the angle of incidence in the denser medium for which the angle of refraction in the rarer medium is 90°. [1]\n(ii) Any one: the colour (wavelength) of light, the nature (refractive index) of the medium pair, or temperature. [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 2.0,
+   "answer": "(i) Infrared radiation. [1]\n(ii) It has long wavelength, so it is scattered very little by fog particles and passes through fog. [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 2.0,
+   "answer": "(i) wμa = 1 / aμw [1]\n(ii) wμa = 1 ÷ (5/3) = 3/5 = 0.6 [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 2.0,
+   "answer": "Substance B is the better conductor of heat. [1]\nIts specific heat capacity is lower, so it needs less heat to warm up and its temperature rises (and heat passes through it) quickly. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(d)",
+   "marks": 2.0,
+   "answer": "The pitch decreases. [1]\nClosing holes near the mouth increases the length of the vibrating air column, so the frequency of the note falls. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(e)",
+   "marks": 2.0,
+   "answer": "At Q the ray makes 42° with BC, so the angle of incidence is 48°, which is greater than the critical angle 42°: the ray is totally internally reflected at Q (angle of reflection 48°). [1]\nThe reflected ray meets face CD at an angle of incidence of 90° − 48° = 42° (= critical angle), so it emerges grazing along the surface CD (angle of refraction 90°). [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 2.0,
+   "answer": "(i) The focal length increases. [1]\n(ii) A thin lens has the greater focal length. [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(b)",
+   "marks": 2.0,
+   "answer": "(i) Intensity ∝ amplitude², so intensities are 1 : 9 [1]\n(ii) Same pitch means same frequency: 1 : 1 [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(c)",
+   "marks": 2.0,
+   "answer": "(i) Metal: specific resistance increases. [1]\n(ii) Semiconductor: specific resistance decreases. [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(d)",
+   "marks": 2.0,
+   "answer": "(i) When a body is made to vibrate by a periodic force whose frequency equals its natural frequency, it vibrates with a very large amplitude: these are resonant vibrations. [1]\n(ii) Quality (timbre) of sound. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(e)",
+   "marks": 2.0,
+   "answer": "No. [1]\nAn alpha particle has 2 protons and 2 neutrons; the hydrogen nucleus has only one proton and no neutron. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(a)",
+   "marks": 2.0,
+   "answer": "5 Ω and 4 Ω in series = 9 Ω; 9 Ω in parallel with 3 Ω = (9 × 3)/(9 + 3) = 2.25 Ω [1]\nEffective resistance = 8 + 2.25 = 10.25 Ω [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(b)",
+   "marks": 2.0,
+   "answer": "(i) No, it changes. [1]\n(ii) Ice: 2100 J kg⁻¹ K⁻¹ while water: 4200 J kg⁻¹ K⁻¹. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(c)",
+   "marks": 2.0,
+   "answer": "x < y [1]\nCoil B has more turns, so a larger emf is induced in it for the same change in magnetic flux. [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(d)",
+   "marks": 2.0,
+   "answer": "(i) Fusion needs a very high temperature (about 10⁷ K) for the light nuclei to overcome repulsion and fuse. [1]\n(ii) ³₂He + ²₁H → ⁴₂He + ¹₁H (a proton) + Energy [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(e)",
+   "marks": 2.0,
+   "answer": "Any two: increase the current; increase the number of turns of the coil; use a stronger magnetic field; wind the coil on a soft iron core. [1+1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "5(a)",
+   "marks": 3.0,
+   "answer": "(i) Total mechanical energy = mgh = 10 × 10 × 5 [1]\n= 500 J (the same at every height, including 2 m, since no energy is lost) [1]\n(ii) Kinetic energy just before hitting the ground = 500 J [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 3.0,
+   "answer": "(i) Taking moments about F (30 cm): 40 gf × (30 − 5) = W × (50 − 30) [1]\nW = 1000/20 = 50 gf [1]\n(ii) F is shifted towards 0 cm (the anticlockwise moment increases to 40 × 30 = 1200 gf cm, so the fulcrum must move towards the 40 gf). [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 4.0,
+   "answer": "(i) Tension acts upwards on both strands supporting pulley A, and on the strand over B towards B (both ends of each strand pull away from the load / towards the supports). [1]\n(ii) Velocity ratio = 2 [1]\n(iii) T = E [1]\n(iv) Load is raised by x/2. [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 3.0,
+   "answer": "As the angle of incidence increases, the angle of deviation first decreases, [1]\nreaches a minimum value (angle of minimum deviation) and then increases. [1]\nGraph: a U-shaped curve of deviation (y-axis) against angle of incidence (x-axis), with its lowest point marking δ_min. [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 3.0,
+   "answer": "(i) Concave (diverging) lens. [1]\n(ii) Ray diagram: a ray parallel to the axis diverges as if from F on the object side; a ray through the optical centre goes undeviated. [1]\nTheir backward extensions meet between O and F on the object side, giving a virtual, erect, diminished image. [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 4.0,
+   "answer": "(i) Real, inverted and diminished (object beyond 2F). [1]\n(ii) 1/v − 1/u = 1/f: 1/v = 1/8 + 1/(−24) = 2/24 [1]\nv = +12 cm (on the other side of the lens) [1]\n(iii) m = v/u = 12/(−24) = −0.5 [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 3.0,
+   "answer": "(i) Loudness. [1]\n(ii) The bass drum has a much larger vibrating surface, so it sets a larger mass of air vibrating [1]\nwith a larger amplitude, so its sound is louder and is heard distinctly from a distance. [1]",
+   "marking": "Some books accept pitch (low frequency) with the matching reason.",
+   "chapter": "Sound",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 3.0,
+   "answer": "Time for 6 vibrations = 6/4 = 1.5 s [1]\n2d = v × t = 340 × 1.5 [1]\nd = 255 m [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 4.0,
+   "answer": "(i) C: free (natural) vibrations. [1]\n(ii) D: forced vibrations. [1]\n(iii) D vibrates with a much larger amplitude, in step with C. [1]\n(iv) Resonance. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(a)",
+   "marks": 3.0,
+   "answer": "(i) Each appliance gets the same (full) voltage and can be switched on or off independently. [1]\n(ii) Low melting point and high resistance (an alloy of tin and lead). [1]\n(iii) The earth wire. [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(b)",
+   "marks": 3.0,
+   "answer": "(i) Join the corresponding terminals of the two switches with two connecting wires and set both levers to the same connecting wire, so the circuit through the bulb is complete. [2]\n(ii) A is the live wire and B is the neutral wire (the switches must be in the live wire). [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(c)",
+   "marks": 4.0,
+   "answer": "(i) Key open: only the 5 Ω branch works: R = 5 + 0.5 = 5.5 Ω [1]\n(ii) I = 3.3/5.5 = 0.6 A [1]\n(iii) Key closed: (2 + 3) = 5 Ω in parallel with 5 Ω = 2.5 Ω; R = 2.5 + 0.5 = 3 Ω [1]\n(iv) I = 3.3/3 = 1.1 A [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(a)",
+   "marks": 3.0,
+   "answer": "(i) Calorimetry is the measurement of the quantity of heat. [1]\n(ii) Copper. [1]\n(iii) Thin sheets give it a low heat capacity, so it absorbs very little heat from its contents. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(b)",
+   "marks": 3.0,
+   "answer": "Temperature falls from 100°C to 80°C (sloping line). [1]\nIt stays constant at 80°C for some time (horizontal part): this is the freezing region, to be marked. [1]\nThen it falls from 80°C to 30°C and levels off at room temperature. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(c)",
+   "marks": 4.0,
+   "answer": "Heat lost by water = 104 × 4.2 × (30 − 10) = 8736 J [1]\nHeat lost by calorimeter = 42 × 0.4 × 20 = 336 J [1]\nHeat gained by ice = m × 336 + m × 4.2 × (10 − 0) = 378m [1]\n378m = 8736 + 336 = 9072, so m = 24 g [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(a)",
+   "marks": 3.0,
+   "answer": "Diagram with a rectangular armature coil ABCD between the poles N and S of a strong magnet. [1]\nTwo slip rings attached to the ends of the coil, with carbon brushes pressing on them. [1]\nBrushes connected to the external circuit (load / galvanometer); axle for rotation; all parts labelled. [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(b)",
+   "marks": 3.0,
+   "answer": "(i) Nuclear fission is the splitting of a heavy nucleus into two lighter nuclei of comparable mass when bombarded by a slow neutron, with release of energy. [1]\n(ii) Atomic number of Ba = 92 − 36 = 56 [1]\nMass number of Kr = 235 + 1 − 144 − 3 = 89 [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(c)",
+   "marks": 4.0,
+   "answer": "(i) The current flows from B to A (north to south) above the needle, so the north pole of the needle deflects towards the east. [1]\n(ii) The current produces a magnetic field around the conductor, which exerts a force on the magnetic needle. [1]\n(iii) The deflection is reversed (north pole deflects towards the west). [1]\n(iv) An electric bell (or electromagnet / galvanometer / electric motor). [1]",
+   "marking": "The direction follows the cell polarity shown; accept the reverse with the matching current direction.",
+   "chapter": "Electromagnetism",
+   "choice": "Section II: attempt any four questions"
+  }
+ ]
+}

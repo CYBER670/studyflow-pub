@@ -1,0 +1,384 @@
+{
+ "paper_id": "icse-2017-502",
+ "source": "ai",
+ "generated_at": "2026-12-05T19:14:31",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 2.0,
+   "answer": "(i) Highest point: spot height 365 (south-east of Rampura Khera): 089066 (accept 088 to 090 / 065 to 067). [1]\n(ii) Surveyed tree (marked 254) north of Rampura Khera: 072074 (accept a nearby value). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 2.0,
+   "answer": "(i) Butri: left bank. [1]\n(ii) Padrugarh: right bank. (The Sukli Nadi flows northwards from the hills near Santura to join the Sipu Nadi.) [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 2.0,
+   "answer": "(i) 0704: dendritic: small streams join together like the branches of a tree. [1]\n(ii) 0705: radial: streams flow outwards in different directions from the high ground (hillocks). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 2.0,
+   "answer": "Any two: the rivers (Sipu, Sukli) are shown with dry sandy beds; streams disappear or are broken; many causeways are built across the streams; there are many wells and tanks; the vegetation is scrub. [1+1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 2.0,
+   "answer": "About 5.5 km along the cart track (measure the track with the twine and use 2 cm = 1 km; accept 5 to 6 km). [2]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(f)",
+   "marks": 2.0,
+   "answer": "(i) Dattani is south-east of Marol. [1]\n(ii) Dhavli is south-east of Makawal (the village near Easting 09-10, Northing 01). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(g)",
+   "marks": 2.0,
+   "answer": "(i) A fair is held at Marol every month (Fair (monthly)): people meet there for trade and social gathering. [1]\n(ii) Agriculture (farming), with some cattle rearing. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(h)",
+   "marks": 2.0,
+   "answer": "(i) A foot-path (pack track). [1]\n(ii) A line of longitude (a meridian of the graticule). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(i)",
+   "marks": 2.0,
+   "answer": "Wells: many wells are shown around Bhatana and there is no perennial river nearby (a small tank is also shown). [2]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(j)",
+   "marks": 2.0,
+   "answer": "(i) Natural feature in 0905: hillocks / broken ground (brown contours) or a seasonal stream. [1]\n(ii) Man-made feature in 1003: the settlement of Dattani (huts), its post office or temple, or a cart track. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2",
+   "marks": 10.0,
+   "answer": "(a) Tropic of Cancer drawn as a line at 23½°N across India and named. [1]\n(b) River Godavari labelled (from the Western Ghats near Nasik to the Bay of Bengal). [1]\n(c) Garo Hills marked in western Meghalaya. [1]\n(d) C marked at Jharia in Jharkhand. [1]\n(e) An arrow over the Bay of Bengal pointing from north-east to south-west, named NE monsoon. [1]\n(f) Gulf of Kutch shaded in north-west Gujarat. [1]\n(g) Coromandel coast (Tamil Nadu coastal plain) shaded and named. [1]\n(h) Delhi marked with a dot and named. [1]\n(i) Deccan lava region (Maharashtra) shaded for black cotton soil. [1]\n(j) Arrow pointing at Kerala (densely populated). [1]",
+   "marking": "",
+   "chapter": "Map of India",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 2.0,
+   "answer": "Cold weather season: December to February; hot weather season: March to May. [1]\nSouth-west monsoon (rainy) season: June to September; retreating monsoon: October to November. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "3(b)",
+   "marks": 2.0,
+   "answer": "(i) Westerly depressions bring winter rain to Punjab, which is very useful for the rabi crop of wheat. [1]\n(ii) Kalbaisakhi (Nor'westers) bring pre-monsoon showers to Assam, useful for tea (and jute, rice). [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "3(c)",
+   "marks": 3.0,
+   "answer": "(i) Kolkata is near the Bay of Bengal and receives the moist Bay of Bengal branch first; the winds lose moisture as they move inland towards Lucknow. [1]\n(ii) The south-east trade winds cross the equator and are deflected to the right by the earth's rotation (Ferrel's law), becoming south-westerly. [1]\n(iii) The Aravallis lie parallel to the Arabian Sea branch, so the winds pass without being forced to rise; the Bay branch is dry by the time it arrives. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "3(d)",
+   "marks": 3.0,
+   "answer": "(i) Annual range = 36.2 − 12.0 = 24.2 °C [1]\n(ii) Total rainfall = 112.9 cm [1]\n(iii) The large annual range of temperature (extreme/continental climate) shows the station is far from the moderating influence of the sea. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(a)",
+   "marks": 2.0,
+   "answer": "Alluvial soil is formed by deposition of silt by rivers; black soil is formed by weathering of basaltic lava rocks. [1]\nAlluvial soil is light, porous and rich in potash; black soil is clayey, retains moisture and is rich in iron, lime and magnesium. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(b)",
+   "marks": 2.0,
+   "answer": "(i) Sheet erosion: the Deccan plateau / foothills of the Shiwaliks (Punjab, Himachal Pradesh). [1]\n(ii) Gully erosion: the Chambal valley (ravines of Madhya Pradesh). [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(c)",
+   "marks": 3.0,
+   "answer": "Soil conservation is the protection of soil from erosion and maintaining its fertility. [1]\n(i) Arid/semi-arid: planting shelter belts (rows of trees as windbreaks) / afforestation. [1]\n(ii) Flood-prone valleys: building dams and embankments, and afforestation in the catchment area. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(d)",
+   "marks": 3.0,
+   "answer": "(i) Alluvial soil (black soil also accepted) [1]\n(ii) Laterite soil [1]\n(iii) Alluvial soil (transported) [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(a)",
+   "marks": 2.0,
+   "answer": "They have long roots to reach underground water and thick, fleshy stems to store water. [1]\nLeaves are small, thick or modified into spines to reduce transpiration. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 2.0,
+   "answer": "(i) Teak [1]\n(ii) Sundari (mangrove) [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 3.0,
+   "answer": "Forests are cleared for agriculture and to settle a growing population (urbanisation). [1]\nTrees are cut for industries, timber and fuel wood; mining and dams submerge forests. [1]\nOvergrazing and shifting cultivation also destroy forests. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(d)",
+   "marks": 3.0,
+   "answer": "(i) Tropical evergreen forests [1]\n(ii) Montane (temperate) forests / shola forests [1]\n(iii) Tropical desert (thorn and scrub) vegetation [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 2.0,
+   "answer": "(i) Punjab grows wheat and rice which need assured water; rainfall is low and uncertain. [1]\n(ii) Rajasthan is arid with scanty rainfall; irrigation (Indira Gandhi Canal) makes farming possible. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 2.0,
+   "answer": "(i) Punjab / Uttar Pradesh [1]\n(ii) Tamil Nadu / Karnataka [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 3.0,
+   "answer": "(i) It saves water, spreads it evenly with little evaporation, and suits uneven sandy land. [1]\n(ii) A tube well is costly and needs a high water table and electricity, so it pays only where land is fertile and productive. [1]\n(iii) The plains are level with soft alluvial soil, easy for digging canals, and the rivers are perennial. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(d)",
+   "marks": 3.0,
+   "answer": "(i) Rainwater harvesting (rooftop). [1]\n(ii) To recharge groundwater and raise the water table. [1]\nTo meet water needs in the dry season and reduce run-off and flooding. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 2.0,
+   "answer": "Magnetite, haematite [1]\nLimonite, siderite [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 2.0,
+   "answer": "(i) Aliabet [1]\n(ii) Barauni [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 3.0,
+   "answer": "(i) Madhya Pradesh (Rajasthan in recent data). [1]\n(ii) Used in making cement; [1]\nas a flux in the iron and steel industry (also in chemical industries). [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(d)",
+   "marks": 3.0,
+   "answer": "(i) Manganese: making steel and ferro-manganese alloy (also bleaching powder, dry cells). [1]\n(ii) Coal: fuel for thermal power stations; coking coal for smelting iron ore. [1]\n(iii) Aluminium: making aircraft, electric cables and utensils. [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(a)",
+   "marks": 2.0,
+   "answer": "Mixed farming is growing crops together with rearing livestock on the same farm. [1]\nBenefit: extra income; animals give manure and use crop residue as fodder. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(b)",
+   "marks": 2.0,
+   "answer": "Hot humid climate, 21–27 °C, rainfall 75–150 cm (or irrigation), frost-free. [1]\nDeep, fertile, well-drained loamy (alluvial) or black soil. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(c)",
+   "marks": 3.0,
+   "answer": "(i) Retting: soaking jute stalks in water to loosen the fibres; jute. [1]\n(ii) Ratooning: allowing a second crop to grow from the stubble left after harvest; sugarcane. [1]\n(iii) Ginning: separating the seeds from the cotton fibre; cotton. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(d)",
+   "marks": 3.0,
+   "answer": "(i) Pruning keeps the bush at a convenient height (about 1 m) for plucking and encourages fresh tender leaves. [1]\n(ii) Roasting gives coffee its flavour, aroma and colour. [1]\n(iii) Millets grow with low rainfall (50–100 cm) on poor soils without irrigation; they are drought-resistant. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(a)",
+   "marks": 2.0,
+   "answer": "Mineral-based industries use minerals as raw materials, e.g. iron and steel / cement. [1]\nAgro-based industries use agricultural products, e.g. cotton textile / sugar. [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(b)",
+   "marks": 2.0,
+   "answer": "Maharashtra's tropical climate gives cane with higher sugar content and a longer crushing season. [1]\nHigher yield per hectare, and efficient co-operative mills with modern machinery. [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(c)",
+   "marks": 3.0,
+   "answer": "(i) Tassar silk [1]\n(ii) Bagasse [1]\n(iii) Sericulture [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(d)",
+   "marks": 3.0,
+   "answer": "(i) Mumbai is a port for importing machinery and exporting cloth, [1]\nand has a humid climate good for spinning, a cotton-growing hinterland, capital and labour. [1]\n(ii) Ahmedabad and Coimbatore (also Kanpur, Solapur). [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(a)",
+   "marks": 2.0,
+   "answer": "It provides the basic material (steel) for machinery, transport, construction and other industries. [1]\nIt supports defence, creates employment and is essential for industrial growth. [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(b)",
+   "marks": 2.0,
+   "answer": "(i) Rourkela Steel Plant [1]\n(ii) Iron ore from Sundargarh and Keonjhar districts (Barsua, Kiriburu); manganese from Barajamda / Sundargarh. [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(c)",
+   "marks": 3.0,
+   "answer": "(i) Bengaluru (HAL) [1]\n(ii) Bengaluru (also Pinjore) [1]\n(iii) Perambur, Chennai (ICF) / Kapurthala [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(d)",
+   "marks": 3.0,
+   "answer": "(i) Plastics, synthetic fibres (nylon, polyester), synthetic rubber, detergents (any two). [1]\n(ii) Heavy machinery, locomotives, turbines, boilers (any two). [1]\n(iii) Television sets, computers, mobile phones, radios (any two). [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(a)",
+   "marks": 2.0,
+   "answer": "Rail travel is much cheaper than air travel. [1]\nRailways reach many more towns and can carry large numbers of people and bulky goods. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(b)",
+   "marks": 2.0,
+   "answer": "Silting of river beds and seasonal changes in water level reduce navigability. [1]\nCompetition from faster rail and road transport, and diversion of river water for irrigation. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(c)",
+   "marks": 3.0,
+   "answer": "(i) Sewage: waste water from homes and industries containing human excreta, detergents and chemicals. [1]\n(ii) Eutrophication: excess nutrients (nitrates, phosphates) in a water body cause algal blooms, which use up oxygen and kill aquatic life. [1]\n(iii) Recycling: processing waste material to make new products. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(d)",
+   "marks": 3.0,
+   "answer": "Paddy fields (flooded rice cultivation). [1]\nLivestock (cattle) and decomposing organic waste in landfills. [1]\nCoal mines / natural gas leakage. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  }
+ ]
+}

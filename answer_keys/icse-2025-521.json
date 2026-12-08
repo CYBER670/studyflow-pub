@@ -1,0 +1,408 @@
+{
+ "paper_id": "icse-2025-521",
+ "source": "ai",
+ "generated_at": "2026-12-04T12:31:26",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(b) have only rotational motion [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(d) moment of couple [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(c) chemical → heat + light [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(b) Frequency of the wave [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(a) gamma-rays, visible light, microwaves [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(a) Mechanical advantage [1]\n(Slope = load ÷ effort = M.A.)",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(b) beyond 2F [1]\n(Real image smaller than the object, so the object is beyond 2F.)",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(b) 60° [1]\n(Angle of incidence at the second face = 60°; deviation on reflection = 180° − 2 × 60° = 60°; the reflected ray meets the third face normally and leaves undeviated.)",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(b) V = ε − Ir [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(d) 0.5 J g⁻¹ K⁻¹ [1]\n(c = C/m = 2.5/5 = 0.5 J g⁻¹ K⁻¹; it does not depend on mass.)",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(c) (A) is true but (R) is false. [1]\n(Frequency depends on the length of the AIR column, not the water column.)",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(b) parallel in both the circuits [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(d) Two groups to the left of P [1]\n(α-emission lowers the atomic number by 2.)",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(d) Lead [1]\n(Lowest specific heat capacity gives the highest rise in temperature.)",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(c) anticlockwise when magnet is above the ring and clockwise when the magnet is below the ring [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(a)",
+   "marks": 1.0,
+   "answer": "away from the centre [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(b)",
+   "marks": 1.0,
+   "answer": "angle of incidence [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(c)",
+   "marks": 1.0,
+   "answer": "mass [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(d)",
+   "marks": 1.0,
+   "answer": "equal to [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(e)",
+   "marks": 1.0,
+   "answer": "more than 1 [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)(f)",
+   "marks": 1.0,
+   "answer": "γ [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)(a)",
+   "marks": 1.0,
+   "answer": "R [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)(b)",
+   "marks": 1.0,
+   "answer": "For a freely suspended body, the centre of gravity lies vertically below the point of suspension; R lies on the vertical line through the string. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)(a)",
+   "marks": 1.0,
+   "answer": "Increase the tension in the wire. [1]\n(PR is one time period; more tension → higher frequency → shorter time period.)",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)(b)",
+   "marks": 1.0,
+   "answer": "Pitch [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 2.0,
+   "answer": "No. [1]\nTotal internal reflection occurs only when light travels from a denser to a rarer medium; here light goes from water (rarer) to glass (denser). [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 2.0,
+   "answer": "(a) Green [1]\n(b) Brown [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 2.0,
+   "answer": "(a) Alternating current (a.c.) [1]\n(b) 50 Hz [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 2.0,
+   "answer": "Q = m L = 200 × 146 [1]\n= 29200 J (29.2 kJ) [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(v)",
+   "marks": 2.0,
+   "answer": "(a) Bar FT with end F marked N and end T marked S. [1]\n(Current enters the coil at F; seen from end F it flows anticlockwise, so F becomes the North pole. Steel keeps its magnetism.)\n(b) Two closed lines of force drawn outside the bar, starting from F (N) and ending at T (S), with arrows from F to T. [1]",
+   "marking": "Diagram question: one mark for the poles, one mark for two field lines with arrows.",
+   "chapter": "Electromagnetism",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(vi)",
+   "marks": 2.0,
+   "answer": "(a) Resistance increases. [1]\n(b) Resistivity increases. [1]\n(The conductor heats up; both rise with temperature.)",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(vii)",
+   "marks": 3.0,
+   "answer": "(a) P (96 protons, 247 − 96 = 151 neutrons) [1]\n(b) R [1]\n(After 1 α: Z = 94, A = 243; after 2 β: Z = 96, A = 243, so neutrons = 243 − 96 = 147.)\n(c) 243 [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(i)",
+   "marks": 3.0,
+   "answer": "(a) J [1]\n(J enters the hypotenuse normally and meets the vertical face at 60°, which is more than the critical angle 42°.)\n(b) Diagram: J goes undeviated into the prism and is totally reflected at the vertical face (angle of incidence 60°, i = r). [1]\nIt travels down to the base, meets it at 30° (< 42°) and emerges into air bending away from the normal. [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 3.0,
+   "answer": "(a) Real depth = μ × apparent depth = 1.5 × 4 = 6 cm [1]\n(b) Yellow [1]\n(μ for yellow is less than for blue, so apparent depth = real depth/μ is greater.)\n(c) False [1]\n(Seen from CD the real depth is 15 − 6 = 9 cm, apparent depth = 9/1.5 = 6 cm, not 4 cm.)",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 4.0,
+   "answer": "(a) Ray diagram: a ray parallel to the axis refracts through F on the other side; a ray through the optical centre goes straight on. [1]\nArrows on the rays drawn correctly. [1]\nImage formed at 2F on the other side: real, inverted and of the same size as the object. [1]\n(b) The size of the image increases. [1]\n(The object is now within 2F of the new lens, so the image is magnified.)",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(i)",
+   "marks": 3.0,
+   "answer": "u = −45 cm, v = −30 cm (image on the same side as the object) [1]\n1/f = 1/v − 1/u = −1/30 + 1/45 = −1/90 [1]\nf = −90 cm (focal length 90 cm, the negative sign shows a diverging lens) [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 3.0,
+   "answer": "(a) RS [1]\n(b) PQ [1]\n(c) RS [1]\n(Both rays have i = 35°, but RS bends more towards the normal, so the block has a higher refractive index for it: it is the shorter wavelength, travels slower, deviates and scatters more.)",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 4.0,
+   "answer": "(a) 1. Ultraviolet radiation [1]\n2. Infrared radiation [1]\n3. Visible light (red, yellow/amber, green) [1]\n(b) Any one: all travel with the speed of light (3 × 10⁸ m s⁻¹) in vacuum / are transverse waves / need no material medium. [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(i)",
+   "marks": 3.0,
+   "answer": "Diagram: metre scale, 2 N at X (0 cm), 5 N at Y (100 cm), knife edge at 70 cm, weight W of the ruler at 50 cm. [1]\nAnticlockwise moment = clockwise moment about the knife edge: 2 × 70 + W × 20 = 5 × 30 [1]\n140 + 20 W = 150, W = 0.5 N [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 3.0,
+   "answer": "(a) Class I levers (fulcrum between load and effort) [1]\n(b) X [1]\nIn X the fulcrum is nearest the load, so the effort arm is the longest and M.A. = effort arm / load arm is the greatest. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 4.0,
+   "answer": "(a) m = 40 kg, K.E. = ½ m v² = ½ × 40 × 10² = 2000 J [1]\n(b) mgh = 2000 [1]\nh = 2000 / (40 × 10) = 5 m [1]\n(c) K.E. at R = 2000 − mgh(R) − 500 = 2000 − 40 × 10 × 3 − 500 = 300 J [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(i)",
+   "marks": 3.0,
+   "answer": "Upper fixed block and lower movable block, with three pulleys in all (e.g. two in the upper block, one in the lower) [1]\nOne string wound round all the pulleys, with its end tied to the hook of the lower block so that 3 segments of string support the lower block [1]\nLoad on the lower block, effort applied at the free end, arrows marked. [1]",
+   "marking": "Diagram question.",
+   "chapter": "Force",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 3.0,
+   "answer": "t = 1 min 40 s = 100 s [1]\n2d = v t [1]\nd = 1500 × 100 / 2 = 75000 m = 75 km [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 4.0,
+   "answer": "(a) Resonance [1]\nThe natural frequency of wire B equals 300 Hz, the frequency of the fork, so B vibrates with a large amplitude and throws off the rider. [1]\n(b) Less than 300 Hz [1]\nWire A is thicker (greater mass per unit length); with the same length and tension, frequency ∝ 1/√m, so its natural frequency is lower. [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(i)",
+   "marks": 3.0,
+   "answer": "(a) X is the main (company/pole) fuse, rating about 50 A (accept 30 A) [1]\n(b) Z is a double-pole switch: it breaks both the live and the neutral wires at the same time, while household switches are single-pole and break only the live wire. [1]\n(c) kilowatt hour (kWh) [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 3.0,
+   "answer": "(a) Nuclear fission [1]\n(b) X = 236 [1]\n(c) Y is a neutron, ¹₀n (3 neutrons are released) [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 4.0,
+   "answer": "(a) 1. R = V²/P = 12² / 18 = 8 Ω [1]\n2. B₂ and B₃ in parallel = 4 Ω; total R = 8 + 4 = 12 Ω [1]\nI = V/R = 12/12 = 1 A [1]\n(b) Decrease [1]\n(Total resistance becomes 16 Ω, so current = 0.75 A.)",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "9(i)",
+   "marks": 3.0,
+   "answer": "Heat gained by ice = 30 × 336 + 30 × 4.2 × (20 − 0) = 10080 + 2520 = 12600 J [1]\nHeat lost by water = m × 4.2 × (70 − 20) = 210 m [1]\nHeat lost = heat gained: 210 m = 12600, m = 60 g [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 3.0,
+   "answer": "(a) X [1]\n(b) Y (lower specific heat capacity) [1]\n(c) False [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 4.0,
+   "answer": "(a) False [1]\n(The magnetic field is vertically downward (N above, S below) and the current flows through PQ from Q to P; by Fleming's left hand rule PQ moves towards A, away from C.)\n(b) Fleming's left hand rule [1]\n(c) The force increases. [1]\n(d) A thicker rod has less resistance, so a larger current flows; force F = B I l increases with current. [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Attempt any four questions from Section B"
+  }
+ ]
+}

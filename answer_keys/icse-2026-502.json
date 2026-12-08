@@ -1,0 +1,424 @@
+{
+ "paper_id": "icse-2026-502",
+ "source": "ai",
+ "generated_at": "2026-12-06T13:24:47",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 2.0,
+   "answer": "(a) The temple at 362001 is where an annual fair is held in February: people of the surrounding villages gather there for worship, social meeting and trade. [1]\n(b) The south-east quarter is hilly and rugged (Jawar Hill, heights over 500 m, closely spaced contours) and covered with dense mixed jungle, so it is unsuitable for farming and settlement. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2.0,
+   "answer": "(a) .3r is a relative height: the feature there (a bank or mound) is 3 metres above the land around it. [1]\n(b) A hill with spot height 522 m (closely spaced contours). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2.0,
+   "answer": "(a) The water body in 3903 is a reservoir made by an embankment (dam): it stores the monsoon rainfall and stream water, so it holds water all year although the streams are seasonal. [1]\n(b) Wells (perennial wells, shown by blue dots). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2.0,
+   "answer": "(a) The streams are seasonal: they flow only in the rainy season and are dry most of the year, so causeways (low roads across the dry stream beds) are built instead of costly bridges. [1]\n(b) Radial drainage: the streams flow outwards from the hill with spot height 438. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2.0,
+   "answer": "(a) Highest point 592 m (triangulated height in the north-east); contour in 3203 is 200 m; difference = 592 - 200 = 392 m. [1]\n(b) A line of latitude (a parallel of the graticule). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2",
+   "marks": 10.0,
+   "answer": "(i) An old fold mountain: the Aravalli range, from Gujarat through Rajasthan to Delhi. [1]\n(ii) River Kosi: arrow on the river flowing from Nepal into north Bihar to the Ganga. [1]\n(iii) Gulf of Kutch: the gulf on the north-west coast of Gujarat, north of the Kathiawar peninsula. [1]\n(iv) Karakoram Pass: on the northern border of Ladakh with China. [1]\n(v) Offshore oil field: Mumbai High, in the Arabian Sea off the Mumbai coast. [1]\n(vi) Laterite soil in the north-east: shade the hills of Meghalaya (Garo, Khasi, Jaintia) / parts of Assam. [1]\n(vii) Chandigarh: north of Delhi, between Punjab and Haryana. [1]\n(viii) Western Ghats: along the west coast from the Tapi to Kanyakumari. [1]\n(ix) River Krishna: from the Western Ghats near Mahabaleshwar across Maharashtra, Karnataka and Andhra Pradesh to the Bay of Bengal. [1]\n(x) An area of dense population: the Ganga plain (e.g. Uttar Pradesh, Bihar, West Bengal) shaded. [1]",
+   "marking": "One mark for each item correctly marked and labelled.",
+   "chapter": "Map of India",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 1.0,
+   "answer": "(b) South-west monsoon wind – Bay of Bengal branch [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 1.0,
+   "answer": "(d) It undergoes desilication. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 1.0,
+   "answer": "(b) Tropical Desert vegetation : Small leaves and spines [1]\n(Each pair links a vegetation type with its main feature.)",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 1.0,
+   "answer": "(d) Both (A) and (R) are true but (R) is not the correct explanation of (A). [1]\n(Irrigation is needed because rainfall is seasonal, uneven and unreliable.)",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(v)",
+   "marks": 1.0,
+   "answer": "(d) Anthracite [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(vi)",
+   "marks": 1.0,
+   "answer": "(a) groundnut [1]\n(Groundnut oil cake is used as cattle feed and manure.)",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(vii)",
+   "marks": 1.0,
+   "answer": "(c) Mustard [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(viii)",
+   "marks": 1.0,
+   "answer": "(d) Sugar industry [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(ix)",
+   "marks": 1.0,
+   "answer": "(c) Neem soap [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(x)",
+   "marks": 1.0,
+   "answer": "(a) Prayagraj and Haldia [1]\n(National Waterway 1 on the Ganga.)",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "4(i)",
+   "marks": 2.0,
+   "answer": "(a) Kerala (Tamil Nadu also gets rain till the end of the retreat). [1]\n(b) Clear skies and rising temperature with high humidity ('October heat'), then cooler nights; cyclonic storms from the Bay of Bengal bring heavy rain to the east coast. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 2.0,
+   "answer": "(a) 1. A: Western Disturbances (temperate cyclones from the Mediterranean); 2. B: North-East (retreating / winter) monsoon winds. [½+½]\n(b) A: the winter rain helps the rabi crops, especially wheat, in Punjab and Haryana; B: it gives Tamil Nadu its main rainfall, used for growing rice and filling tanks. [½+½]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 3.0,
+   "answer": "(a) Nainital is much farther from the Equator (higher latitude) [1]\nand is at a high altitude in the Himalayas, so winters are cold enough for snow; Ooty is near the Equator, so even at its altitude it stays ice-free. [1]\n(b) Kochi is on the coast near the Equator, so he will find it warm and humid with very little difference between summer and winter (maritime, equable climate). [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(iv)",
+   "marks": 3.0,
+   "answer": "(a) In June the South-West monsoon arrives; clouds and rain lower the temperature. [1]\n(b) Rainy season (June–September): 43.9 + 51.4 + 39.8 + 20.9 = 156.0 cm [1]\n(c) Away from the sea: the annual range of temperature is large (38.6 − 13.5 = 25.1 °C), showing a continental climate. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 2.0,
+   "answer": "(a) A: Khadar (new alluvium on the flood plain); B: Bhangar (old alluvium on the river terrace). [1]\n(b) A (Khadar) is more fertile because it is renewed every year by fresh silt deposited by floods. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 2.0,
+   "answer": "(a) Humus [1]\n(b) It adds nutrients and improves soil texture and water-holding capacity, so crops grow well. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 3.0,
+   "answer": "(a) Rows of trees across the wind act as shelter belts / wind breaks that reduce wind speed and stop soil erosion by wind. [1]\n(b) Black soil is clayey and very fine, holds moisture and becomes sticky, so water cannot easily wash down its minerals. [1]\n(c) Red soil is porous and does not retain water, while rice needs standing water, so irrigation is needed. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(iv)",
+   "marks": 3.0,
+   "answer": "(a) Soil conservation means protecting the soil from erosion and loss of fertility. [1]\n(b) Any two: the Chambal ravines / the Shiwalik foothills (Himalayan slopes) / the Thar desert fringe in Rajasthan / Punjab and Haryana (wind erosion). [1]\n(c) Any two: afforestation / terrace farming / contour ploughing / shelter belts / strip cropping / check dams / plugging gullies. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 2.0,
+   "answer": "Any two: forests supply timber, fuel and raw materials for paper, plywood, matches and furniture industries; [1]\nthey give minor products such as lac, resin, gum, cane and medicinal plants and provide jobs and income to tribal people / earn foreign exchange / attract tourists. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 2.0,
+   "answer": "(a) Agro-forestry [1]\n(b) Social forestry [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 3.0,
+   "answer": "(a) Tidal (mangrove / littoral) forest [1]\n(b) Breathing roots (pneumatophores) that grow above the water / stilt roots that hold the tree in soft mud. [1]\n(c) The Sundarbans (Ganga–Brahmaputra delta) / deltas of the Mahanadi, Godavari and Krishna. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(iv)",
+   "marks": 3.0,
+   "answer": "(a) Long roots reach water deep under the ground in a dry desert. [1]\n(b) The conical shape and sloping branches let snow slide off easily. [1]\n(c) The trees shed their leaves in the dry season (spring and early summer) to save water. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 2.0,
+   "answer": "(a) Drip (or sprinkler) irrigation [1]\n(b) Water is given drop by drop at the roots of the plants through pipes, so little is lost to evaporation and seepage. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 2.0,
+   "answer": "Inundation canals are taken from rivers without a dam or barrage and carry water only when the river floods (rainy season). [1]\nPerennial canals are taken from rivers with a dam or barrage that stores water, so they supply water all the year. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 3.0,
+   "answer": "(a) Groundwater is water stored below the surface in the rocks and soil (in aquifers); surface water is in rivers, lakes, ponds and tanks. [1]\n(b) Over-use by tube wells for irrigation, industry and growing cities, while less water soaks in because of concrete surfaces and deforestation. [1]\n(c) Rainwater harvesting (recharge pits / wells) / building check dams / percolation tanks. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(iv)",
+   "marks": 3.0,
+   "answer": "(a) The soil is soft alluvium and the water table is high in the northern plains, so wells are easy and cheap to dig. [1]\n(b) Overuse of tube wells has lowered the water table rapidly (and uses a lot of electricity). [1]\n(c) Karnataka has hard, rocky, uneven land with many natural hollows where rain water collects; rivers are seasonal and the soil does not let water soak in, so tanks are easy to build. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 2.0,
+   "answer": "Any two: natural gas is cleaner and causes less pollution than coal; [1]\nit is easy to transport through pipelines / leaves no ash / has a higher heating value / can be used as a raw material for fertilisers and petrochemicals. [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 2.0,
+   "answer": "(a) Any two: Gurumahisani, Badampahar (Mayurbhanj), Kiriburu / Bonai (Sundargarh), Keonjhar. [1]\n(b) Any two: electrical wires and cables / electronic goods / utensils / alloys like brass and bronze / coins. [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 3.0,
+   "answer": "(a) Punjab, Haryana and Rajasthan (with Himachal Pradesh). [1]\n(b) The Sutlej. [1]\n(c) Any two: irrigation for Punjab, Haryana and Rajasthan / hydro-electric power / flood control / drinking water / fish breeding and tourism. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(iv)",
+   "marks": 3.0,
+   "answer": "(a) Tidal energy [1]\n(b) Bauxite [1]\n(c) Manganese [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(i)",
+   "marks": 2.0,
+   "answer": "Subsistence farming: crops are grown mainly for the farmer's family, on small plots with traditional methods. [1]\nCommercial farming: crops are grown on large farms for sale and export, using modern machines, fertilisers and high-yield seeds. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 2.0,
+   "answer": "(a) West Bengal [1]\n(b) Any one: the fertile alluvial soil of the delta renewed by floods / hot, humid climate with heavy rainfall / plenty of water for retting. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 3.0,
+   "answer": "(a) Silver oak trees give shade to coffee plants, which need protection from direct sunlight; cardamom gives the planter extra income. [1]\n(b) Any two: temperature of 15–28 °C / rainfall of 150–250 cm well distributed / no frost or strong sun / dry weather at ripening. [1 + 1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(iv)",
+   "marks": 3.0,
+   "answer": "(a) Kharif [1]\n(b) Wheat needs a cool, moist winter; in West Bengal and the southern states winters are too warm (and humid) for it. [1]\n(c) Soyabean is rich in protein and oil, has high demand for food and cattle feed, and fixes nitrogen in the soil, so it pays farmers well. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(i)",
+   "marks": 2.0,
+   "answer": "Any two: large industry needs raw materials, power, water, labour, markets and transport close together, which many areas lack; [1]\nhilly, forested or desert areas and places with poor infrastructure or capital are not suitable. [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(ii)",
+   "marks": 2.0,
+   "answer": "Any two: it creates jobs for skilled workers and earns foreign exchange through exports; [1]\nit supports other sectors (communication, defence, health, IT, space) and speeds up modernisation. [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(iii)",
+   "marks": 3.0,
+   "answer": "(a) Sugarcane must be crushed soon after it is cut and is harvested only in one season, so the mills work only for a few months. [1]\n(b) Cotton is a pure (weight-losing very little) raw material, there is a big market everywhere, and power and labour are widely available, so mills are found in many places. [1]\n(c) Being a coastal plant it can import coking coal and export steel through the port, and get iron ore by rail from Bailadila (Chhattisgarh). [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(iv)",
+   "marks": 3.0,
+   "answer": "(a) TISCO (Tata Iron and Steel Company). [1]\n(b) Jamshedpur, Jharkhand. [1]\n(c) Jharia (or Bokaro / Raniganj). [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(i)",
+   "marks": 2.0,
+   "answer": "Northern rivers are perennial (fed by snow) and navigable, flowing over a flat plain; [1]\npeninsular rivers are seasonal, with rapids and waterfalls over the rocky plateau. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(ii)",
+   "marks": 2.0,
+   "answer": "The Golden Quadrilateral links the four metro cities Delhi, Mumbai, Chennai and Kolkata by wide highways [1]\nto reduce travel time and cost and speed up the movement of goods and people. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(iii)",
+   "marks": 3.0,
+   "answer": "(a) Railways [1]\n(b) Airways [1]\n(c) Roadways (car, bus or metro) [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(iv)",
+   "marks": 3.0,
+   "answer": "(a) India has a long coastline with many ports, so most foreign trade by volume moves cheaply by sea. [1]\n(b) Air travel is fast and more people can afford it; the UDAN scheme is linking smaller towns. [1]\n(c) Railways can carry heavy, bulky goods (coal, ores, grain) cheaply over long distances. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(i)",
+   "marks": 2.0,
+   "answer": "Any two: it pollutes the soil, water and air (bad smell, toxic gases like methane); [1]\nit breeds flies, mosquitoes and rats that spread disease, and spoils the look of the area. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(ii)",
+   "marks": 2.0,
+   "answer": "(a) Composting (making manure from kitchen waste). [1]\n(b) Any two: reduces the waste sent to landfills / gives natural manure that improves soil fertility / reduces the use of chemical fertilisers. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(iii)",
+   "marks": 3.0,
+   "answer": "Any three: segregate wet and dry waste at home; [1]\nuse cloth or jute bags instead of plastic and reuse things; [1]\ncompost kitchen waste / avoid littering / save water and electricity / plant trees. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(iv)",
+   "marks": 3.0,
+   "answer": "(a) Segregation lets each type be treated properly (biodegradable waste composted, plastics and metal recycled, hazardous waste handled safely). [1]\n(b) Open dumping pollutes soil and groundwater through leachate, releases harmful gases and spreads disease. [1]\n(c) Radioactive waste gives off harmful radiation for thousands of years and causes cancer and genetic damage. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  }
+ ]
+}

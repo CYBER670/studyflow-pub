@@ -1,0 +1,216 @@
+{
+ "paper_id": "icse-2020-861",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:14:26",
+ "max_marks": 100,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 2.0,
+   "answer": "Java byte code is the intermediate, machine-independent code produced when the Java compiler compiles source code (.class file) [1]\nwhich is then executed by the Java Virtual Machine (JVM) on any platform. [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 2.0,
+   "answer": "A class is a blueprint (template) that defines data members and methods; [1]\nan object is an instance of a class that exists in memory and has its own values (state). [1]",
+   "marking": "",
+   "chapter": "Class as the Basis of all Computation",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 2.0,
+   "answer": "(i) final [1]\n(ii) System.exit(0) [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 2.0,
+   "answer": "(i) double [1]\n(iii) char [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 2.0,
+   "answer": "An operator is a symbol that performs an operation on one or more operands. [1]\nAny two: arithmetic, relational, logical, assignment, unary, ternary. [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 2.0,
+   "answer": "Autoboxing is the automatic conversion of a primitive value into an object of its wrapper class. [1]\nExample: int a = 5; Integer ob = a; [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 2.0,
+   "answer": "length is a property (variable) that gives the number of elements in an array, e.g. arr.length [1]\nlength() is a String method that returns the number of characters in a string, e.g. s.length() [1]",
+   "marking": "",
+   "chapter": "String Handling",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 2.0,
+   "answer": "Defining more than one constructor in a class with the same name (class name) [1]\nbut with different parameter lists (number or type of parameters). [1]",
+   "marking": "",
+   "chapter": "Constructors",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(d)",
+   "marks": 2.0,
+   "answer": "The import statement makes the classes of a package available in the program, [1]\ne.g. import java.util.*; allows use of the Scanner class. [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(e)",
+   "marks": 2.0,
+   "answer": "A loop that never terminates because its condition is always true. [1]\nExample: for (int i = 1; i > 0; i++) or while (true) { } [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 2.0,
+   "answer": "Math.sqrt(b * b - 4 * a * c) [2]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(b)",
+   "marks": 2.0,
+   "answer": "x = 7 + (7 + 8 + 6) [1]\nx = 28 [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(c)",
+   "marks": 2.0,
+   "answer": "Earth is Beautiful [1]\nfalse [1]",
+   "marking": "",
+   "chapter": "String Handling",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(d)",
+   "marks": 2.0,
+   "answer": "A picture is worth \t\"A thousand words.\" (a tab space after \"worth\", and the quotes are printed) [2]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(e)",
+   "marks": 2.0,
+   "answer": "Output: 26 (the println is outside the loop) [1]\nThe loop executes 3 times (k = 5, 12, 19). [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(f)",
+   "marks": 2.0,
+   "answer": "(i) boolean [1]\n(ii) int [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(g)",
+   "marks": 2.0,
+   "answer": "if (x > 5 && x > y) [1]\nSystem.out.println(x + y); [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(h)",
+   "marks": 2.0,
+   "answer": "switch (ch) { case 'c': case 'C': System.out.print(\"COMPUTER\"); break; [1]\ncase 'h': case 'H': System.out.print(\"HINDI\"); break; default: System.out.print(\"PHYSICAL EDUCATION\"); } [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 2.0,
+   "answer": "(i) 6.0 + 5.0 = 11.0 [1]\n(ii) 5.0 + 7.0 = 12.0 [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(j)",
+   "marks": 2.0,
+   "answer": "r = (n1 > n2) ? true : false;  (or simply r = n1 > n2;) [2]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass CabService\n{\nString car_type;\ndouble km, bill;\nCabService()\n{\ncar_type = \"\";\nkm = 0.0;\nbill = 0.0;\n}\nvoid accept()\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter car type (AC / NON AC):\");\ncar_type = sc.nextLine();\nSystem.out.println(\"Enter kilometres travelled:\");\nkm = sc.nextDouble();\n}\nvoid calculate()\n{\nif (car_type.equalsIgnoreCase(\"AC\"))\n{\nif (km <= 5)\nbill = 150;\nelse\nbill = 150 + (km - 5) * 10;\n}\nelse\n{\nif (km <= 5)\nbill = 120;\nelse\nbill = 120 + (km - 5) * 8;\n}\n}\nvoid display()\n{\nSystem.out.println(\"CAR TYPE: \" + car_type);\nSystem.out.println(\"KILOMETER TRAVELLED: \" + km);\nSystem.out.println(\"TOTAL BILL: \" + bill);\n}\npublic static void main(String args[])\n{\nCabService ob = new CabService();\nob.accept();\nob.calculate();\nob.display();\n}\n}",
+   "marking": "Marking: class and variables [2], constructor [2], accept() with Scanner [3], calculate() [5], display() [2], main() [1].",
+   "chapter": "Class as the Basis of all Computation",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass BinarySearch\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nint a[] = {31, 36, 45, 50, 60, 75, 86, 90};\nSystem.out.println(\"Enter the number to search:\");\nint n = sc.nextInt();\nint low = 0, high = a.length - 1, pos = -1;\nwhile (low <= high)\n{\nint mid = (low + high) / 2;\nif (a[mid] == n)\n{\npos = mid;\nbreak;\n}\nelse if (a[mid] < n)\nlow = mid + 1;\nelse\nhigh = mid - 1;\n}\nif (pos != -1)\nSystem.out.println(\"Search Successful. Element: \" + a[pos]);\nelse\nSystem.out.println(\"Search Unsuccessful\");\n}\n}",
+   "marking": "Marking: array initialised [2], input [2], binary search loop with low/high/mid [8], messages [3].",
+   "chapter": "Arrays (1D)",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass WordsUpper\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter a sentence:\");\nString s = sc.nextLine().toUpperCase() + \" \";\nString w = \"\";\nfor (int i = 0; i < s.length(); i++)\n{\nchar ch = s.charAt(i);\nif (ch != ' ')\nw = w + ch;\nelse\n{\nif (w.length() > 0)\nSystem.out.println(w);\nw = \"\";\n}\n}\n}\n}",
+   "marking": "Marking: input [2], convert to uppercase [3], extract words with a loop [7], print each word on a new line [3].",
+   "chapter": "String Handling",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7",
+   "marks": 15.0,
+   "answer": "class Overload\n{\nvoid Number(int num, int d)\n{\nint c = 0, t = num;\nwhile (t > 0)\n{\nif (t % 10 == d)\nc++;\nt = t / 10;\n}\nSystem.out.println(\"Frequency of digit \" + d + \" = \" + c);\n}\nvoid Number(int n1)\n{\nint s = 0, t = n1;\nwhile (t > 0)\n{\nint dg = t % 10;\nif (dg % 2 == 0)\ns = s + dg;\nt = t / 10;\n}\nSystem.out.println(\"Sum of even digits = \" + s);\n}\npublic static void main(String args[])\n{\nOverload ob = new Overload();\nob.Number(2565685, 5);\nob.Number(29865);\n}\n}",
+   "marking": "Marking: each overloaded method [6] (signature, digit loop, output), main() [3].",
+   "chapter": "User-defined Methods",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass Menu\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"1. Value of c = a*a + 2ab\");\nSystem.out.println(\"2. Pattern\");\nSystem.out.println(\"Enter your choice:\");\nint ch = sc.nextInt();\nswitch (ch)\n{\ncase 1:\ndouble b = 3.0;\nfor (double a = 1.0; a <= 20.0; a = a + 2.0)\n{\ndouble c = a * a + 2 * a * b;\nSystem.out.println(\"a = \" + a + \"  c = \" + c);\n}\nbreak;\ncase 2:\nfor (int i = 1; i <= 5; i++)\n{\nfor (int j = 0; j < i; j++)\nSystem.out.print((char)('A' + j));\nSystem.out.println();\n}\nbreak;\ndefault:\nSystem.out.println(\"Invalid choice\");\n}\n}\n}",
+   "marking": "Marking: menu and input [3], case 1 loop and formula [5], case 2 nested loop pattern [5], default message [2].",
+   "chapter": "Revision of Class IX",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass LeftDiagonal\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nint a[][] = new int[3][3];\nint sum = 0;\nSystem.out.println(\"Enter 9 integers:\");\nfor (int i = 0; i < 3; i++)\nfor (int j = 0; j < 3; j++)\na[i][j] = sc.nextInt();\nfor (int i = 0; i < 3; i++)\nsum = sum + a[i][i];\nSystem.out.println(\"Sum of the left diagonal elements = \" + sum);\n}\n}",
+   "marking": "Marking: 3 × 3 array input with nested loops [6], left diagonal sum [6], output [3].",
+   "chapter": "Arrays (2D)",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

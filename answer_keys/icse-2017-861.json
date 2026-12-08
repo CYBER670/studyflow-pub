@@ -1,0 +1,216 @@
+{
+ "paper_id": "icse-2017-861",
+ "source": "ai",
+ "generated_at": "2026-12-05T19:12:03",
+ "max_marks": 100,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 2.0,
+   "answer": "Inheritance is the mechanism by which one class (sub/derived class) acquires the properties and methods of another class (super/base class), using the keyword extends. [1]\nIt promotes reusability of code. [1]",
+   "marking": "",
+   "chapter": "Class as the Basis of all Computation",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 2.0,
+   "answer": "(i) < relational operator (ii) ++ increment (unary) operator [1]\n(iii) && logical AND operator (iv) ? : ternary (conditional) operator [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 2.0,
+   "answer": "char: 2 bytes [1]\nint: 4 bytes [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 2.0,
+   "answer": "/ (division) gives the quotient, [1]\n% (modulus) gives the remainder of a division. [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 2.0,
+   "answer": "(i) NOKIA [1]\n(ii) 8 [1]",
+   "marking": "",
+   "chapter": "Arrays (1D)",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 2.0,
+   "answer": "(i) import [1]\n(ii) String (or array / class / interface) [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 2.0,
+   "answer": "Call by value (pure function), [1]\ncall by reference (impure function). [1]",
+   "marking": "",
+   "chapter": "User-defined Methods",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 2.0,
+   "answer": "Data type: char [1]\nValue: 'T' [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(d)",
+   "marks": 2.0,
+   "answer": "Output: 12 [1]\nThe loop is executed 2 times (a = 6, then a = 12 when 12 % 4 == 0 and it breaks). [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(e)",
+   "marks": 2.0,
+   "answer": "'F' has ASCII code 70, so m = 75 [1]\nOutput: 75 F [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 2.0,
+   "answer": "a * Math.pow(x, 5) + b * Math.pow(x, 3) + c [2]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(b)",
+   "marks": 2.0,
+   "answer": "x1 = ++x (6) − x++ (6, x becomes 7) + --x (6) [1]\nx1 = 6 [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(c)",
+   "marks": 2.0,
+   "answer": "A class is a template (blueprint); an object is created from it with its own copy of the instance variables, [1]\nso every object is a real, specific example (instance) of that class. [1]",
+   "marking": "",
+   "chapter": "Class as the Basis of all Computation",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(d)",
+   "marks": 2.0,
+   "answer": "int i, d = 5; [1]\nfor (i = 1; i <= 5; i++) { d = d * 2; System.out.println(d); } [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(e)",
+   "marks": 2.0,
+   "answer": "A constructor has the same name as the class and no return type (not even void); it is called automatically when an object is created. [1]\nA function can have any name and must have a return type (or void); it is called explicitly. [1]",
+   "marking": "",
+   "chapter": "Constructors",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(f)",
+   "marks": 2.0,
+   "answer": "0 [1]\nToday i Holiday [1]",
+   "marking": "",
+   "chapter": "String Handling",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(g)",
+   "marks": 2.0,
+   "answer": "(i) r1 = 5.83 [1]\n(ii) r2 = 4.0 [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(h)",
+   "marks": 2.0,
+   "answer": "Result 1 = 26100200 [1]\nResult 2 = 126 [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 2.0,
+   "answer": "(i) The inner loop executes 3 times (once for i = 3, twice for i = 4). [1]\n(ii) WIN / WIN (WIN printed on two lines) [1]",
+   "marking": "",
+   "chapter": "Revision of Class IX",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(j)",
+   "marks": 2.0,
+   "answer": "next() reads only a single token (a word), up to the next whitespace. [1]\nnextLine() reads the whole line, including spaces, up to the end of the line. [1]",
+   "marking": "",
+   "chapter": "Library Classes",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass ElectricBill\n{\nString n;\nint units;\ndouble bill;\nvoid accept()\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter name and units consumed:\");\nn = sc.nextLine();\nunits = sc.nextInt();\n}\nvoid calculate()\n{\nif (units <= 100)\nbill = units * 2.0;\nelse if (units <= 300)\nbill = 100 * 2.0 + (units - 100) * 3.0;\nelse\n{\nbill = 100 * 2.0 + 200 * 3.0 + (units - 300) * 5.0;\nbill = bill + bill * 2.5 / 100;\n}\n}\nvoid print()\n{\nSystem.out.println(\"Name of the customer: \" + n);\nSystem.out.println(\"Number of units consumed: \" + units);\nSystem.out.println(\"Bill amount: \" + bill);\n}\npublic static void main(String args[])\n{\nElectricBill ob = new ElectricBill();\nob.accept();\nob.calculate();\nob.print();\n}\n}",
+   "marking": "Marking: class and data members [2], accept() with Scanner [3], calculate() with slab rates [5] and surcharge [2], print() [2], main() [1].",
+   "chapter": "Class as the Basis of all Computation",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass SpyNumber\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"Enter a number:\");\nint n = sc.nextInt();\nint t = n, sum = 0, prod = 1;\nwhile (t > 0)\n{\nint d = t % 10;\nsum = sum + d;\nprod = prod * d;\nt = t / 10;\n}\nif (sum == prod)\nSystem.out.println(n + \" is a Spy number\");\nelse\nSystem.out.println(n + \" is not a Spy number\");\n}\n}",
+   "marking": "Marking: input [3], extracting digits in a loop [5], sum and product [4], comparison and message [3].",
+   "chapter": "User-defined Methods",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass Menu\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nSystem.out.println(\"1. Sum of series  2. Display series\");\nSystem.out.println(\"Enter your choice:\");\nint ch = sc.nextInt();\nswitch (ch)\n{\ncase 1:\nint x = 2;\ndouble s = 0;\nfor (int i = 1; i <= 20; i++)\n{\nif (i % 2 == 1)\ns = s + Math.pow(x, i);\nelse\ns = s - Math.pow(x, i);\n}\nSystem.out.println(\"Sum = \" + s);\nbreak;\ncase 2:\nint t = 0;\nfor (int i = 1; i <= 5; i++)\n{\nt = t * 10 + 1;\nSystem.out.print(t + \" \");\n}\nbreak;\ndefault:\nSystem.out.println(\"Incorrect option\");\n}\n}\n}",
+   "marking": "Marking: menu and switch [3], series sum with alternating signs [5], 1 11 111 series [5], default error message [2].",
+   "chapter": "Revision of Class IX",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass ArrayOps\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nint a[] = new int[20];\nSystem.out.println(\"Enter 20 integers:\");\nfor (int i = 0; i < 20; i++)\na[i] = sc.nextInt();\nint max = a[0], min = a[0], sum = 0;\nfor (int i = 0; i < 20; i++)\n{\nif (a[i] > max) max = a[i];\nif (a[i] < min) min = a[i];\nsum = sum + a[i];\n}\nSystem.out.println(\"Largest number = \" + max);\nSystem.out.println(\"Smallest number = \" + min);\nSystem.out.println(\"Sum = \" + sum);\n}\n}",
+   "marking": "Marking: array declaration and input [4], largest [4], smallest [4], sum and output [3].",
+   "chapter": "Arrays (1D)",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8",
+   "marks": 15.0,
+   "answer": "class Overload\n{\nvoid check(String str, char ch)\n{\nint c = 0;\nfor (int i = 0; i < str.length(); i++)\n{\nif (str.charAt(i) == ch)\nc++;\n}\nSystem.out.println(\"number of \" + ch + \" present is = \" + c);\n}\nvoid check(String s1)\n{\ns1 = s1.toLowerCase();\nfor (int i = 0; i < s1.length(); i++)\n{\nchar c = s1.charAt(i);\nif (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u')\nSystem.out.print(c + \" \");\n}\nSystem.out.println();\n}\npublic static void main(String args[])\n{\nOverload ob = new Overload();\nob.check(\"success\", 's');\nob.check(\"computer\");\n}\n}",
+   "marking": "Marking: class and overloaded signatures [3], frequency count [5], lower-case conversion and vowel display [5], main() calling both [2].",
+   "chapter": "User-defined Methods",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9",
+   "marks": 15.0,
+   "answer": "import java.util.*;\nclass SortWords\n{\npublic static void main(String args[])\n{\nScanner sc = new Scanner(System.in);\nString w[] = new String[40];\nSystem.out.println(\"Enter 40 words:\");\nfor (int i = 0; i < 40; i++)\nw[i] = sc.next();\nfor (int i = 0; i < 39; i++)\n{\nint pos = i;\nfor (int j = i + 1; j < 40; j++)\n{\nif (w[j].compareTo(w[pos]) > 0)\npos = j;\n}\nString t = w[i];\nw[i] = w[pos];\nw[pos] = t;\n}\nSystem.out.println(\"Sorted array:\");\nfor (int i = 0; i < 40; i++)\nSystem.out.println(w[i]);\n}\n}",
+   "marking": "Marking: input of 40 words [3], selection sort loops [5], compareTo for descending order and swap [5], output [2].",
+   "chapter": "Arrays (1D)",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

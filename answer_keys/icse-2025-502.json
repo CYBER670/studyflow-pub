@@ -1,0 +1,424 @@
+{
+ "paper_id": "icse-2025-502",
+ "source": "ai",
+ "generated_at": "2026-12-04T12:31:26",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 2.0,
+   "answer": "(a) Spot height 437 (Bhuni Magri, south-east): 672295 (accept 671 to 673 / 294 to 296). [1]\n(b) 1. Pamera (Malgaon also has an annual fair). [½]\n2. March (Annual fair (March) is written beside it). [½]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2.0,
+   "answer": "(a) Right bank (the Sukli Nadi flows from north-east to south-west and Pamera lies to its north-west). [1]\n(b) Scattered (dispersed): a few huts spread far apart. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2.0,
+   "answer": "(a) The reservoir near Tokra is held back by an embankment (dam) with a sluice: it stores the monsoon rain and stream water, so it has water in the dry season too. [1]\n(b) Artificial (man-made). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2.0,
+   "answer": "(a) About 2.3 km (accept 2.2 to 2.5 km). [1]\n(b) North-east. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2.0,
+   "answer": "(a) Any two in 6534: the settlement of Wahan (huts and houses), a temple, a metalled road, a cart track. [1]\n(b) Contour interval is the fixed difference in height between two successive contour lines (20 m on this map). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2",
+   "marks": 10.0,
+   "answer": "(i) Nathu La: on the Sikkim–Tibet (China) border, east of Gangtok. [1]\n(ii) Malabar coastal plain: the western coastal strip of Kerala, shaded. [1]\n(iii) Digboi: in north-east Assam (Tinsukia district). [1]\n(iv) Chilka lake: on the Odisha coast, south-west of the Mahanadi delta. [1]\n(v) North-East monsoon (winter monsoon): arrows from the Bay of Bengal towards the Tamil Nadu coast. [1]\n(vi) River Sutlej: rises in Tibet, enters India in Himachal Pradesh, flows through Punjab and joins the Beas. [1]\n(vii) Standard Meridian of India: 82½° E line passing through Mirzapur/Prayagraj. [1]\n(viii) Satpura range: between the Narmada and Tapi rivers, in Madhya Pradesh. [1]\n(ix) Chota Nagpur plateau: Jharkhand and adjoining parts, shaded. [1]\n(x) Visakhapatnam: on the coast of Andhra Pradesh. [1]",
+   "marking": "One mark for each item correctly marked and labelled.",
+   "chapter": "Map of India",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 1.0,
+   "answer": "(a) Both (A) and (R) are true and (R) is the correct explanation for (A). [1]\n(Mumbai is on the windward side of the Western Ghats; Pune is in the rain shadow.)",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 1.0,
+   "answer": "(c) Red soil and laterite soil [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 1.0,
+   "answer": "(c) Tropical evergreen [1]\n(The picture shows tall trees in layers (storeys) with climbers.)",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 1.0,
+   "answer": "(c) Sprinkler [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(v)",
+   "marks": 1.0,
+   "answer": "(d) Petroleum [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(vi)",
+   "marks": 1.0,
+   "answer": "(c) Retting [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(vii)",
+   "marks": 1.0,
+   "answer": "(b) Electronic [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(viii)",
+   "marks": 1.0,
+   "answer": "(d) Plastic mug [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(ix)",
+   "marks": 1.0,
+   "answer": "(b) Roadway [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(x)",
+   "marks": 1.0,
+   "answer": "(a) Recycling [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "4(i)",
+   "marks": 2.0,
+   "answer": "(a) Any two: Odisha / Andhra Pradesh / Tamil Nadu / West Bengal. [½+½]\n(b) Any two: temperate cyclones are less violent, with lower wind speeds / they bring light, widespread drizzle instead of torrential rain / they affect only the north-west in winter and do not cause storm surges like the coastal tropical cyclones. [½+½]\n(Award 1 mark for (a) and 1 for (b).)",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 2.0,
+   "answer": "(a) Kalbaisakhi (Nor'westers) [1]\n(b) It helps the cultivation of tea, jute and rice (Aus paddy). [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 3.0,
+   "answer": "(a) Figure A: South-West monsoon winds; Figure B: North-East monsoon winds (retreating / winter monsoon). [1+1]\n(b) Figure A winds blow from sea to land, are moist and bring rain to most of India; Figure B winds blow from land to sea, are dry and bring rain only to the Coromandel (Tamil Nadu) coast after crossing the Bay of Bengal. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(iv)",
+   "marks": 3.0,
+   "answer": "(a) Annual range = 30.0 − 24.0 = 6.0°C [1]\n(b) July [1]\n(c) South-West monsoon winds (Arabian Sea branch) [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 2.0,
+   "answer": "(a) Alluvial soil [1]\n(b) Any two: rich in potash and humus / fine, porous and easy to plough / renewed every year by flood deposits / retains moisture well. [½+½]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 2.0,
+   "answer": "(a) Soil erosion is the removal (washing or blowing away) of the top fertile layer of soil by natural agents. [1]\n(b) Any two: running water / wind / glaciers / sea waves / human activities like deforestation and overgrazing. [½+½]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 3.0,
+   "answer": "(a) Topsoil, which takes centuries to form, is being lost fast through erosion; it is needed to feed a growing population. [1]\n(b) Red soil is porous, sandy and has a loose structure, so water drains away quickly. [1]\n(c) Heavy rain leaches away silica, lime and plant nutrients, leaving iron and aluminium oxides; it also lacks humus and nitrogen. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(iv)",
+   "marks": 3.0,
+   "answer": "(a) Formed by weathering of basaltic lava (Deccan Trap) rocks. [1]\n(b) It is clayey, fine-textured and rich in clay particles that hold water; it swells when wet and develops cracks when dry, which helps aeration. [1]\n(c) Any two: iron / lime / magnesium / calcium / potash / aluminium. [½+½]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 2.0,
+   "answer": "(a) Any two: clearing forests for agriculture / urbanisation and industries / mining / construction of dams and roads / forest fires / overgrazing. [½+½]\n(b) Afforestation / social forestry / agro-forestry. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 2.0,
+   "answer": "Heavy rainfall of over 200 cm a year [1]\nand high temperature (above 22°C) with high humidity throughout the year. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 3.0,
+   "answer": "Any three: deciduous forests get 100–200 cm of rain, desert vegetation less than 50 cm / deciduous trees shed leaves in the dry season, desert plants have small leaves or spines / deciduous trees are tall (teak, sal), desert plants are thorny bushes and stunted trees (kikar, babul, cacti) / deciduous forests are commercially valuable, desert vegetation is of little value / desert plants have long roots to reach water. [1+1+1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(iv)",
+   "marks": 3.0,
+   "answer": "(a) Any two: variation in rainfall / variation in temperature / differences in relief and altitude / different types of soil. [1+1]\n(b) Forests absorb carbon dioxide and release oxygen, and trap dust and pollutants, keeping the air clean. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 2.0,
+   "answer": "Advantage: cheap and simple; can be dug anywhere with groundwater / water can be used as needed. [1]\nDisadvantage: only small areas can be irrigated / wells may dry up in drought / overuse lowers the water table. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 2.0,
+   "answer": "Any two: rainwater harvesting / recycling and reuse of waste water / fixing leaks and reducing wastage / repairing and reviving old lakes and tanks. [1+1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 3.0,
+   "answer": "(a) The northern plains have perennial rivers, porous alluvial soil and a flat surface, which are suited to canals and wells, not tanks. [1]\n(b) Punjab is a flat plain with perennial rivers (Sutlej, Beas) and low rainfall, so canals are easy to build and needed. [1]\n(c) Tube wells are costly to install and need a regular supply of electricity, which small farmers cannot afford. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(iv)",
+   "marks": 3.0,
+   "answer": "Any three: to meet the rising demand for water / to raise the groundwater table / to reduce surface run-off and soil erosion / to reduce flooding of roads / to improve the quality of groundwater. [1+1+1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 2.0,
+   "answer": "(a) Tidal energy (or wave energy) [1]\n(b) It is clean, renewable and available round the clock. [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 2.0,
+   "answer": "(a) Biogas is formed by the decomposition of animal dung, plant waste and other organic matter by bacteria in the absence of oxygen (anaerobic). [1]\n(b) It produces gas for fuel and also leaves slurry that is a good manure / uses waste, so it is cheap and available in villages. [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 3.0,
+   "answer": "(a) Iron is strong, malleable and cheap, and can be mixed with other metals to make alloys, so it is used to make almost everything from pins to ships. [1]\n(b) Farmers earn extra income from the windmills while still farming the land, and get electricity for pumping water. [1]\n(c) Coal is available in large quantities in India and is cheaper than other fuels. [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(iv)",
+   "marks": 3.0,
+   "answer": "(a) Hydroelectricity [1]\n(b) Water is a renewable resource and costs nothing; once the dam is built, running costs are very low. [1]\n(c) Bhakra Nangal project (or Tehri / Salal / Dulhasti) [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(i)",
+   "marks": 2.0,
+   "answer": "Any two: temperature 20°C–30°C / moderate rainfall of 50–75 cm / plenty of sunshine / frost-free climate. [1+1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 2.0,
+   "answer": "Any two: fertile black soil that retains moisture / long, warm growing season / good irrigation facilities / co-operative sugar mills. [1+1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 3.0,
+   "answer": "(a) To provide shade to the coffee plants from direct sunlight. [1]\n(b) Picking of cotton bolls is done by hand and takes a long time. [1]\n(c) Tea needs well-drained soil; water must not stand at the roots, and slopes give good drainage. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(iv)",
+   "marks": 3.0,
+   "answer": "(a) Mixed farming: growing crops and rearing animals together on the same farm. [1]\n(b) Zayad: the short summer crop season between rabi and kharif (March–June), e.g. watermelon, cucumber, vegetables. [1]\n(c) Transplantation: raising seedlings in a nursery and then planting them in the main field (e.g. rice). [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(i)",
+   "marks": 2.0,
+   "answer": "Any two: port facilities for import of machinery and export of goods / humid climate / cheap labour / large market / coal from nearby Jharkhand / banking facilities. [1+1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(ii)",
+   "marks": 2.0,
+   "answer": "Any two: suitable climate for growing mulberry / cheap and skilled labour / government support and research institutes / long tradition of silk weaving (Mysore silk). [1+1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(iii)",
+   "marks": 3.0,
+   "answer": "(a) Bhilai Steel Plant [1]\n(b) 1. Iron ore from Dalli-Rajhara mines [1]\n2. Coal from Korba (and Bokaro/Jharia) [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(iv)",
+   "marks": 3.0,
+   "answer": "(a) Sugar industry [1]\n(b) Any two: bagasse / molasses / press mud. [1+1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(i)",
+   "marks": 2.0,
+   "answer": "Any two: connects producing and consuming areas and helps trade / moves raw materials and finished goods / helps national unity and defence / helps tourism and movement of people. [1+1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(ii)",
+   "marks": 2.0,
+   "answer": "Any two: provides door-to-door service / cheaper and quicker for short distances / roads can be built in hilly areas / feeds railways, ports and airports. [1+1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(iii)",
+   "marks": 3.0,
+   "answer": "(a) Railways [1]\n(b) East–West Corridor [1]\n(c) Waterways [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(iv)",
+   "marks": 3.0,
+   "answer": "(a) The North-East is hilly, forested with heavy rain and many rivers, where roads and railways are hard to build. [1]\n(b) The Northern Plains are flat and level, with dense population and many farms and industries. [1]\n(c) Peninsular rivers are seasonal, have waterfalls and rapids, and flow through rocky, uneven land. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(i)",
+   "marks": 2.0,
+   "answer": "(a) Rapid change in technology and the growing use of electronic goods that are quickly thrown away. [1]\n(b) Dumping is throwing waste in low-lying open areas or landfills without treatment. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(ii)",
+   "marks": 2.0,
+   "answer": "Any two with examples: segregate dry and wet waste at home / compost kitchen waste / use cloth bags instead of plastic / reuse and recycle paper and bottles / spread awareness. [1+1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(iii)",
+   "marks": 3.0,
+   "answer": "(a) Reuse [1]\n(b) Recycle [1]\n(c) Reduce [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(iv)",
+   "marks": 3.0,
+   "answer": "(a) Chemical fertilisers harm soil fertility and pollute water, while organic manure adds humus and keeps the soil healthy. [1]\n(b) Polythene and plastics are non-biodegradable, block drains and harm animals and soil. [1]\n(c) Waste contains harmful, toxic and infectious materials that can cause disease and injury to handlers. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  }
+ ]
+}

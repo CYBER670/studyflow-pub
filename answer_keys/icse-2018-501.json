@@ -1,0 +1,360 @@
+{
+ "paper_id": "icse-2018-501",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:36:12",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 1.0,
+   "answer": "A Money Bill. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 1.0,
+   "answer": "The minimum number of members (one-tenth of the total membership) who must be present for a House to conduct its business. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 1.0,
+   "answer": "Six months. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 1.0,
+   "answer": "The President of India. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 1.0,
+   "answer": "A law issued by the President when Parliament is not in session; it has the force of an Act of Parliament. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(f)",
+   "marks": 1.0,
+   "answer": "Any one: the President is only a nominal head, so direct election would be a waste of time and money; direct election could make him a rival centre of power to the Prime Minister. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(g)",
+   "marks": 1.0,
+   "answer": "Any one: it formulates policies and coordinates the work of different ministries / makes important appointments (through the President). [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(h)",
+   "marks": 1.0,
+   "answer": "Any two: Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto. [½+½]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "The Court of the Sessions Judge (Sessions Court). [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(j)",
+   "marks": 1.0,
+   "answer": "'People's courts' that settle disputes (especially pending and minor cases) quickly and cheaply by compromise and mutual consent. [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 2.0,
+   "answer": "Any two: ruin of Indian handicrafts and cottage industries; exploitation of peasants through heavy land revenue; [1]\ndrain of wealth to Britain; unemployment and frequent famines; discriminatory trade and tariff policies. [1]",
+   "marking": "",
+   "chapter": "History: Growth of Nationalism",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 2.0,
+   "answer": "First session (1885, Bombay): W.C. Bonnerjee. [1]\nSecond session (1886, Calcutta): Dadabhai Naoroji. [1]",
+   "marking": "",
+   "chapter": "History: Growth of Nationalism",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 2.0,
+   "answer": "Bal Gangadhar Tilak. [1]\nAny one: started the newspapers 'Kesari' and 'Maratha'; organised Ganapati and Shivaji festivals to unite people; founded the Home Rule League (1916); supported Swadeshi and boycott. [1]",
+   "marking": "",
+   "chapter": "History: First Phase of the Indian National Movement",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(d)",
+   "marks": 2.0,
+   "answer": "To promote loyalty to the British government among Muslims; [1]\nto protect and advance the political rights and interests of Muslims (and to prevent hostility towards other communities). [1]",
+   "marking": "",
+   "chapter": "History: First Phase of the Indian National Movement",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(e)",
+   "marks": 2.0,
+   "answer": "Any two: rejection of the Nehru Report / Simon Commission without Indian members; [1]\nthe economic depression; Lahore Congress resolution for Purna Swaraj (1929); the government ignored Gandhi's eleven demands. [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(f)",
+   "marks": 2.0,
+   "answer": "Lord Mountbatten. [1]\nAny one: two dominions, India and Pakistan, would be created from 15 August 1947; British paramountcy over the Princely States would lapse; the Constituent Assemblies would act as legislatures. [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(g)",
+   "marks": 2.0,
+   "answer": "Any two: both believed in a totalitarian state and the glorification of the state; [1]\nboth opposed democracy, communism and liberalism; both glorified war and aggressive nationalism and believed in one leader. [1]",
+   "marking": "",
+   "chapter": "History: Rise of Dictatorships",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(h)",
+   "marks": 2.0,
+   "answer": "Germany, Italy [1]\nand Japan. [1]",
+   "marking": "",
+   "chapter": "History: WWII",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 2.0,
+   "answer": "United Nations Educational, [1]\nScientific and Cultural Organisation. [1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(j)",
+   "marks": 2.0,
+   "answer": "Any two: mutual respect for each other's territorial integrity and sovereignty; non-aggression; [1]\nnon-interference in each other's internal affairs; equality and mutual benefit; peaceful co-existence. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 3.0,
+   "answer": "Lok Sabha: 2 members (of the Anglo-Indian community) may be nominated by the President. [1]\nRajya Sabha: 12 members nominated for their distinction in literature, science, art or social service. [1]\nReason (Lok Sabha): if the Anglo-Indian community is not adequately represented. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "3(b)",
+   "marks": 3.0,
+   "answer": "Must be a citizen of India; [1]\nmust be at least 25 years of age; [1]\nmust be registered as a voter / must not hold an office of profit, be insane or bankrupt. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "3(c)",
+   "marks": 4.0,
+   "answer": "A session is the period during which Parliament meets to conduct its business, from its first sitting to its prorogation. [1]\nBudget Session (February–May) [1]\nMonsoon Session (July–September) [1]\nWinter Session (November–December) [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "4(a)",
+   "marks": 3.0,
+   "answer": "Must be a citizen of India; [1]\nmust be at least 35 years of age; [1]\nmust be qualified to be elected a member of the Rajya Sabha (and must not hold an office of profit). [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "4(b)",
+   "marks": 3.0,
+   "answer": "He is the ex-officio Chairman of the Rajya Sabha and presides over its meetings. [1]\nHe acts as President when the office falls vacant (death, resignation, removal) until a new President is elected (within six months). [1]\nHe discharges the President's functions when the President is unable to act due to illness or absence. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "4(c)",
+   "marks": 4.0,
+   "answer": "Legislative (any two): summons and prorogues Parliament and can dissolve the Lok Sabha; no bill becomes law without his assent; [1]\nhe can issue ordinances; he addresses Parliament at the start of the first session each year; he nominates members. [1]\nExecutive (any two): appoints the Prime Minister and other ministers; appoints Governors, judges, the Attorney General and ambassadors; [1]\nhe is the Supreme Commander of the armed forces; all executive actions are taken in his name. [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "5(a)",
+   "marks": 3.0,
+   "answer": "Disputes between the Union government and one or more States; [1]\ndisputes between the Union and some States on one side and other States on the other; [1]\ndisputes between two or more States (also cases about enforcement of Fundamental Rights). [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "5(b)",
+   "marks": 3.0,
+   "answer": "Any three: judges are appointed by the President on the advice of the collegium, not on political grounds; [1]\nthey have security of tenure and can be removed only by impeachment for proved misbehaviour or incapacity; [1]\ntheir salaries are charged on the Consolidated Fund and cannot be reduced during their term; retired judges cannot practise in courts. [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "5(c)",
+   "marks": 4.0,
+   "answer": "Advisory: the President may seek the Supreme Court's opinion on any question of law or fact of public importance; [1]\nthe Court's advice is not binding on the President. [1]\nRevisory: the Supreme Court can review (revise) its own judgements or orders [1]\nto correct any mistake or injustice. [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "6(a)",
+   "marks": 3.0,
+   "answer": "Doctrine of Lapse: states without a natural heir were annexed (Satara, Jhansi, Nagpur). [1]\nAnnexation of Awadh on grounds of misgovernment. [1]\nIll-treatment of Bahadur Shah II and Nana Saheb (pension stopped); policy of effective control. [1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "6(b)",
+   "marks": 3.0,
+   "answer": "New Enfield rifles were introduced whose cartridges had to be bitten off before loading. [1]\nIt was rumoured that the cartridges were greased with cow and pig fat, offending both Hindu and Muslim sepoys. [1]\nMangal Pandey refused to use them and attacked officers at Barrackpore (March 1857); the revolt spread from Meerut. [1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "6(c)",
+   "marks": 4.0,
+   "answer": "Any four: the rule of the East India Company ended and power passed to the British Crown (Act of 1858); [1]\nthe Governor General became the Viceroy; a Secretary of State for India was appointed; [1]\nthe policy of annexation and the Doctrine of Lapse were given up; the Indian army was reorganised (more British troops, divide and rule); [1]\nQueen Victoria's Proclamation promised religious tolerance and equal treatment in jobs. [1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "7(a)",
+   "marks": 3.0,
+   "answer": "The failure of the Cripps Mission (1942), which offered only dominion status after the war. [1]\nThe threat of a Japanese invasion of India and the British inability to defend it; [1]\ngrowing discontent due to rising prices and shortages during the war. [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "7(b)",
+   "marks": 3.0,
+   "answer": "Any three: it showed the people's determination to win freedom and made the British realise they could not rule India much longer; [1]\nit was a mass movement involving youth, women, peasants and workers; [1]\nit led to parallel governments (Satara, Ballia) and raised the prestige of the Congress, making independence the immediate issue. [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "7(c)",
+   "marks": 4.0,
+   "answer": "Any four: India would be divided into two dominions, India and Pakistan; [1]\nthe provinces of Punjab and Bengal would be partitioned; [1]\na referendum would be held in the N.W.F.P. and Sylhet district; a Boundary Commission would demarcate boundaries; [1]\nthe Princely States could join either dominion; each dominion would have its own Constituent Assembly. [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "8(a)",
+   "marks": 3.0,
+   "answer": "Subhas Chandra Bose (Netaji). [1]\nPolitical party: the Forward Bloc (1939). [1]\nMilitary organisation: the Indian National Army (Azad Hind Fauj). [1]",
+   "marking": "Picture assumed to be Subhas Chandra Bose; check the photograph.",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "8(b)",
+   "marks": 3.0,
+   "answer": "Any three: to achieve complete independence for India and fight British imperialism; [1]\nto bring all radical and left-wing elements together; [1]\nto establish a socialist state after independence, abolish landlordism and organise peasants and workers. [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "8(c)",
+   "marks": 4.0,
+   "answer": "Any four: to free India from British rule by armed struggle; [1]\nto organise a provisional government of Free India (Azad Hind); [1]\nto mobilise Indians abroad (South-East Asia) and Indian prisoners of war; [1]\nto promote national unity across religion and region, and to include women (Rani of Jhansi Regiment). [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "9(a)",
+   "marks": 3.0,
+   "answer": "Nationalism: aggressive nationalism made nations consider themselves superior; it caused rivalry (France vs Germany over Alsace-Lorraine; Slav nationalism in the Balkans). [1]\nImperialism: the European powers competed for colonies and markets in Asia and Africa, [1]\nleading to conflicts and rivalry (e.g. Germany vs Britain and France), which created tension. [1]",
+   "marking": "",
+   "chapter": "History: WWI",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "9(b)",
+   "marks": 3.0,
+   "answer": "Germany lost Alsace-Lorraine to France and other territories to Belgium, Denmark and Poland; the Saar was placed under the League; [1]\nGermany lost all its colonies, which were given to the Allies as mandates; [1]\nAustria-Hungary was broken up; new states such as Poland, Czechoslovakia, Yugoslavia, Austria and Hungary were formed. [1]",
+   "marking": "",
+   "chapter": "History: WWI",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "9(c)",
+   "marks": 4.0,
+   "answer": "Any four: the dissatisfaction with the Treaty of Versailles; [1]\nthe rise of Nazism and Fascism (aggressive nationalism); [1]\nthe policy of appeasement by Britain and France; [1]\nthe failure of the League of Nations, and Germany's invasion of Poland (immediate cause). [1]",
+   "marking": "",
+   "chapter": "History: WWII",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "10(a)",
+   "marks": 3.0,
+   "answer": "It settles legal disputes between states submitted to it. [1]\nIt gives advisory opinions on legal questions referred to it by the UN organs. [1]\nIt interprets international treaties and laws. [1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "10(b)",
+   "marks": 3.0,
+   "answer": "All member states of the UN are members of the General Assembly. [1]\nEach member can send up to five representatives, [1]\nbut each member state has only one vote. [1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  },
+  {
+   "q": "10(c)",
+   "marks": 4.0,
+   "answer": "UNICEF (any two): provides food, medicines and health care for children and mothers; [1]\npromotes primary education and child welfare, and helps in emergencies. [1]\nWHO (any two): works to control and eradicate diseases (e.g. smallpox, polio); [1]\npromotes health care, research, vaccination and sanitation; sets international health standards. [1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part II: two questions from Section A and three from Section B"
+  }
+ ]
+}

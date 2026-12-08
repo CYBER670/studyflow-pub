@@ -1,0 +1,384 @@
+{
+ "paper_id": "icse-2023-501",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:01:30",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(c) Six (within six weeks of Parliament reassembling) [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(b) Ministers of State [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(a) Adjournment Motion [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(b) Revisory [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(b) President [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(b) Criminal [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(b) 1906 [1]",
+   "marking": "",
+   "chapter": "History: First Phase of the Indian National Movement",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(c) Lord Curzon [1]",
+   "marking": "",
+   "chapter": "History: First Phase of the Indian National Movement",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(a) Simon Commission [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(c) Purna Swaraj [1]",
+   "marking": "",
+   "chapter": "History: First Phase of the Indian National Movement",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(a) Gopal Krishna Gokhale [1]",
+   "marking": "",
+   "chapter": "History: First Phase of the Indian National Movement",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(b) The Congress and the Muslim League [1]",
+   "marking": "",
+   "chapter": "History: First Phase of the Indian National Movement",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(d) Failure of the Cripps Mission [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(d) 15 [1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(b) Abdel Nasser [1]",
+   "marking": "Non-Aligned Movement",
+   "chapter": "History: The UN",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(xvi)",
+   "marks": 1.0,
+   "answer": "(c) Sarajevo Crisis [1]",
+   "marking": "",
+   "chapter": "History: WWI",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 2.0,
+   "answer": "Any two: judges are appointed by the President on the advice of the collegium, not by politicians alone; security of tenure (removed only by impeachment); salaries are charged on the Consolidated Fund and cannot be reduced during their term; conduct of judges cannot be discussed in Parliament; no practice after retirement. [1+1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 2.0,
+   "answer": "Any two: the Cabinet decides the bills to be introduced in Parliament (most bills are government bills); it advises the President on summoning and proroguing Parliament and dissolving the Lok Sabha; it drafts the President's address; it advises the President on issuing ordinances. [1+1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 2.0,
+   "answer": "Any two: Vernacular Press Act, 1878; Arms Act, 1878; holding the grand Delhi Durbar during a famine; lowering the maximum age for the ICS exam from 21 to 19. [1+1]",
+   "marking": "",
+   "chapter": "History: Growth of Nationalism",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(iv)",
+   "marks": 2.0,
+   "answer": "Any two: to stop the communal riots and bloodshed; the Muslim League was obstructing the Interim Government, so a united India was unworkable; to secure early transfer of power and independence; the plan kept a strong centre for the Indian Union. [1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(v)",
+   "marks": 2.0,
+   "answer": "Any two: to promote loyalty of Muslims to the British Government; to protect and advance the political rights of Muslims; to present Muslim needs to the Government; to prevent hostility among Muslims towards other communities. [1+1]",
+   "marking": "",
+   "chapter": "History: First Phase of the Indian National Movement",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(vi)",
+   "marks": 2.0,
+   "answer": "Any two: Germany held guilty for the war (war guilt clause) and made to pay reparations; Alsace-Lorraine returned to France; Saar coal mines given to France for 15 years; German army limited to 1,00,000 men and air force banned; Germany lost all her colonies; Rhineland demilitarised. [1+1]",
+   "marking": "",
+   "chapter": "History: WWI",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2(vii)",
+   "marks": 2.0,
+   "answer": "Triple Alliance (Germany, Austria-Hungary, Italy) [1]\nTriple Entente (Britain, France, Russia) [1]",
+   "marking": "",
+   "chapter": "History: WWI",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 3.0,
+   "answer": "Any three: must be a citizen of India; at least 25 years of age; name must be on the electoral roll of some constituency; must not hold an office of profit under the government; must not be of unsound mind or an undischarged insolvent. [1+1+1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 3.0,
+   "answer": "Any three: makes laws on subjects of the Union List; can make laws on the Concurrent List (Union law prevails); can make laws on the State List during an emergency or when the Rajya Sabha passes a resolution; residuary powers; can amend the Constitution; approves ordinances. [1+1+1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 4.0,
+   "answer": "Any four: question hour and supplementary questions; adjournment motion; no-confidence motion; censure motion; cut motions on the budget; calling attention notice; debate on the President's address. [1+1+1+1]",
+   "marking": "",
+   "chapter": "Civics: The Union Legislature",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "4(i)",
+   "marks": 3.0,
+   "answer": "National Emergency (Article 352: war, external aggression or armed rebellion) [1]\nPresident's Rule / State Emergency (Article 356: failure of constitutional machinery in a State) [1]\nFinancial Emergency (Article 360) [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 3.0,
+   "answer": "Any three: summons and prorogues Parliament and can dissolve the Lok Sabha; addresses the first session after a general election and every year; nominates 12 members to the Rajya Sabha; assent is needed for a bill to become law (can return a bill once); can issue ordinances; calls a joint sitting. [1+1+1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 4.0,
+   "answer": "Reason 1: direct election by a huge electorate would be very costly and time-consuming [1]\nReason 2: a directly elected President could become a rival power centre to the Prime Minister, against the parliamentary system / the President is only a nominal head [1]\nThe Electoral College consists of the elected members of both Houses of Parliament [1]\nand the elected members of the Legislative Assemblies of all States, including Delhi and Puducherry [1]",
+   "marking": "",
+   "chapter": "Civics: The Union Executive",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 3.0,
+   "answer": "The President appoints the judges, in consultation with the Chief Justice of India and the Governor of the State (collegium system) [1]\nMust be a citizen of India and have held a judicial office in India for at least 10 years [1]\nor must have been an advocate of a High Court for at least 10 years [1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 3.0,
+   "answer": "Any three: cases relating to Fundamental Rights (writs); disputes about elections to Parliament and State Legislatures; matrimonial and divorce cases; wills, company law and contempt of court; admiralty matters. [1+1+1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 4.0,
+   "answer": "Lok Adalats are 'people's courts' that settle disputes by compromise and conciliation, presided over by retired judges and social workers [1]\nAny three advantages: no court fee, so justice is cheap; quick settlement, reducing the burden of courts; informal procedure, parties can speak directly; decision is binding and no appeal lies, so the matter ends there. [1+1+1]",
+   "marking": "",
+   "chapter": "Civics: The Judiciary",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 3.0,
+   "answer": "Any three: Doctrine of Lapse; Subsidiary Alliance; annexation on the grounds of misgovernment (Awadh); abolition of titles and pensions; wars of conquest. [1+1+1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 3.0,
+   "answer": "Any three: Indian sepoys got low pay and no promotion compared to British soldiers; General Service Enlistment Act, 1856 required service overseas (crossing the sea was against religion); stopping of foreign service allowance (batta); greased cartridges of the Enfield rifle; the high ratio of Indian to British soldiers. [1+1+1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 4.0,
+   "answer": "Any four: ruin of Indian trade and handicrafts by one-way free trade; heavy land revenue and peasants losing land to moneylenders; drain of wealth to Britain; unemployment of soldiers and officials of annexed states; famines; ruin of zamindars by inquiries such as the Inam Commission. [1+1+1+1]",
+   "marking": "",
+   "chapter": "History: The First War of Independence (1857)",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 2.0,
+   "answer": "The Dandi March (Salt March), 1930 [1]\nIt launched the Civil Disobedience Movement [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 4.0,
+   "answer": "Any three causes: the Rowlatt Act; the Jallianwala Bagh massacre; the Khilafat issue; economic hardship after the First World War. [1+1+1]\nIt was suspended after the Chauri Chaura incident (1922) [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 4.0,
+   "answer": "Congress agreed to suspend the Civil Disobedience Movement [1]\nCongress agreed to take part in the Second Round Table Conference [1]\nBritish agreed to release all political prisoners not guilty of violence [1]\nBritish agreed to allow people near the coast to make salt and to permit peaceful picketing / return confiscated property [1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 3.0,
+   "answer": "Any three: to unite all radical and left-wing groups; to achieve complete independence; to fight British imperialism with an uncompromising struggle; to work for socialism and abolish landlordism; to organise kisans and workers. [1+1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 3.0,
+   "answer": "Any three: founded the Forward Bloc; reorganised the INA and gave it the slogan 'Delhi Chalo'; set up the Provisional Government of Free India in Singapore (1943); gave the slogan 'Give me blood and I will give you freedom'; INA trials united Indians and hastened independence. [1+1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 4.0,
+   "answer": "Captain Mohan Singh founded the INA (1942), with Rash Behari Bose; Subhas Chandra Bose later reorganised it [1]\nAny three objectives: to free India from British rule by armed struggle; to organise a national army from Indian prisoners of war and Indians abroad; to set up a provisional government of free India; to promote unity among Indians of all communities. [1+1+1]",
+   "marking": "",
+   "chapter": "History: Second Phase",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "9(i)",
+   "marks": 3.0,
+   "answer": "Any three: both opposed democracy and believed in a one-party state with one leader; both glorified war and aggressive nationalism; both were against communism; both gave total power to the State (totalitarianism) and used propaganda and secret police. [1+1+1]",
+   "marking": "",
+   "chapter": "History: Rise of Dictatorships",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 3.0,
+   "answer": "Any three: defeat of the Axis powers and the fall of dictators; huge loss of life and property, including the atomic bombing of Hiroshima and Nagasaki; formation of the UNO; emergence of the USA and USSR as superpowers and the Cold War; freedom movements in Asia and Africa (end of colonialism). [1+1+1]",
+   "marking": "",
+   "chapter": "History: WWII",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 4.0,
+   "answer": "Any four: dissatisfaction with the Treaty of Versailles; rise of Fascism and Nazism; failure of the League of Nations; policy of appeasement; Japan's invasion of China; immediate cause: German invasion of Poland (1 September 1939). [1+1+1+1]",
+   "marking": "",
+   "chapter": "History: WWII",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "10(i)",
+   "marks": 3.0,
+   "answer": "15 members [1]\n5 permanent members: USA, UK, France, Russia and China; 10 non-permanent members [1]\nNon-permanent members are elected by the General Assembly for a term of 2 years [1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "10(ii)",
+   "marks": 3.0,
+   "answer": "Any three: discusses and makes recommendations on any matter of international peace; elects the non-permanent members of the Security Council and members of other councils; approves the UN budget; elects judges of the ICJ (with the Security Council) and appoints the Secretary-General on the Council's recommendation; admits new members. [1+1+1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  },
+  {
+   "q": "10(iii)",
+   "marks": 4.0,
+   "answer": "United Nations Educational, Scientific and Cultural Organisation [1]\nAny three: promotes education and fights illiteracy; encourages scientific research and cooperation; protects world heritage sites and culture; promotes freedom of press and exchange of ideas. [1+1+1]",
+   "marking": "",
+   "chapter": "History: The UN",
+   "choice": "Part II: Section A any two questions, Section B any three questions"
+  }
+ ]
+}

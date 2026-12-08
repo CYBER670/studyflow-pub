@@ -1,0 +1,424 @@
+{
+ "paper_id": "icse-2023-502",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:02:24",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 2.0,
+   "answer": "(a) 2706 (∆224 is south of the lime kiln and covered tank near Rampura). [1]\n(b) 20 metres. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 2.0,
+   "answer": "(a) Any two in 2706: huts (a small settlement), a covered tank, a lime kiln, a cart track. [1]\n(b) Any two in 2905: a river with a sandy bed, seasonal streams, broken ground (low brown hillocks). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 2.0,
+   "answer": "(a) It is the scale as a Representative Fraction: 1 cm on the map stands for 50,000 cm (0.5 km) on the ground. [1]\n(b) Dendritic: many small streams join like the branches of a tree. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 2.0,
+   "answer": "(a) A relative height of 10 metres: the feature there (a mound or sand dune) rises 10 m above the land around it. [1]\n(b) South-west. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 2.0,
+   "answer": "Eastings 26 to 29 = 3 km; Northings 05 to 11 = 6 km; area = 3 x 6 = 18 km². [1+1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2",
+   "marks": 10.0,
+   "answer": "(i) Satpura Range: in central India, between the Narmada and Tapi rivers (Madhya Pradesh / Maharashtra border). [1]\n(ii) Gulf of Kutch: the inlet of the Arabian Sea north of the Kathiawar peninsula, Gujarat, shaded. [1]\n(iii) River Chambal: rises near Mhow in the Vindhyas, flows north-east along the Madhya Pradesh–Rajasthan border and joins the Yamuna. [1]\n(iv) Delhi: on the River Yamuna, north of Agra. [1]\n(v) 80°30′ E longitude: a line passing just east of Chennai and through eastern Madhya Pradesh / Uttar Pradesh. [1]\n(vi) Jharia coalfield: in the Damodar valley near Dhanbad, Jharkhand. [1]\n(vii) Southwest Monsoon: arrows from the Arabian Sea towards the west coast and from the Bay of Bengal towards the north-east, labelled. [1]\n(viii) Karakoram Pass: in the extreme north of Ladakh, on the Karakoram Range. [1]\n(ix) Sparsely populated region in western India: the Thar Desert (western Rajasthan), shaded. [1]\n(x) Alluvial soil: the northern plains (Punjab, Haryana, Uttar Pradesh, Bihar, West Bengal) or the east-coast deltas, shaded. [1]",
+   "marking": "One mark for each item correctly marked and labelled.",
+   "chapter": "Map of India",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 1.0,
+   "answer": "(c) Coromandel coast [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 1.0,
+   "answer": "(b) Alluvial soil [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 1.0,
+   "answer": "(c) Littoral Forest [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 1.0,
+   "answer": "(c) Spring [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(v)",
+   "marks": 1.0,
+   "answer": "(b) Brass [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(vi)",
+   "marks": 1.0,
+   "answer": "(b) River Mahanadi [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(vii)",
+   "marks": 1.0,
+   "answer": "(c) Two main cropping seasons [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(viii)",
+   "marks": 1.0,
+   "answer": "(a) Iron and Steel Industry [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(ix)",
+   "marks": 1.0,
+   "answer": "(b) Rice [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(x)",
+   "marks": 1.0,
+   "answer": "(c) Dumping [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "4(i)",
+   "marks": 2.0,
+   "answer": "Cold weather season: December to February; Hot weather season: March to May [1]\nRainy season (advancing SW monsoon): June to September; Retreating monsoon season: October to November [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 2.0,
+   "answer": "Intense summer heat creates a low-pressure area over north-west India [1]\nMoisture-laden winds from the high pressure over the Indian Ocean are drawn in as the South-West monsoon, bringing heavy rain [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 3.0,
+   "answer": "(a) The Malabar coast lies on the windward side of the Western Ghats and gets heavy relief rain from the Arabian Sea branch in July; the Coromandel coast lies in the rain-shadow and parallel to the Bay of Bengal branch. [1]\n(b) Punjab gets winter rain from the Western Disturbances (temperate cyclones from the Mediterranean). [1]\n(c) Mumbai is on the coast and has a maritime (equable) climate; Delhi is far from the sea and has a continental climate with cold winters. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(iv)",
+   "marks": 3.0,
+   "answer": "(a) Annual range = 28.0 – 21.0 = 7.0 °C [1]\n(b) The North-East monsoon (retreating monsoon) [1]\n(c) The Coromandel (eastern) coast, e.g. Chennai [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 2.0,
+   "answer": "(a) Any two: deforestation; overgrazing; heavy rainfall and floods; faulty farming methods (shifting cultivation, ploughing up and down slopes); strong winds in dry areas. [1]\n(b) Shelter belts (rows of trees) and wind breaks; strip cropping / covering soil with grass; checking the spread of sand dunes. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 2.0,
+   "answer": "Any two: rich in iron, lime, magnesium and potash, poor in nitrogen and phosphorus; clayey and very fine textured; high moisture-holding capacity; swells when wet and develops deep cracks when dry (self-ploughing); black colour from titaniferous magnetite. [1+1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 3.0,
+   "answer": "(a) Laterite soil [1]\n(b) Black soil (regur) [1]\n(c) Red soil (varies from sandy to clayey) [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(iv)",
+   "marks": 3.0,
+   "answer": "(a) Terraces cut across the slope reduce the speed of running water, so less topsoil is washed down. [1]\n(b) Khadar is new alluvium deposited every year by floods, so it is more fertile than old Bhangar soil. [1]\n(c) Deforestation and overgrazing on the steep slopes with heavy rainfall cause gully and sheet erosion. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 2.0,
+   "answer": "Any two: forests prevent soil erosion; they maintain the oxygen–carbon dioxide balance; they bring rainfall and control floods; they provide habitat for wildlife. [1+1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 2.0,
+   "answer": "Any two: long roots to reach groundwater; thick, fleshy stems to store water; leaves reduced to spines or thick waxy leaves to reduce transpiration. [1+1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 3.0,
+   "answer": "(a) Littoral (tidal / mangrove) forest, e.g. the Sundarbans [1]\n(b) It has valuable hardwoods such as teak and sal [1]\nThe trees grow in pure stands and the forests are easily accessible [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(iv)",
+   "marks": 3.0,
+   "answer": "(a) The Western Ghats (or the north-east states / Andaman and Nicobar Islands) [1]\n(b) Rainfall over 200 cm [1]\nTemperature about 25–27 °C throughout the year, with high humidity [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 2.0,
+   "answer": "(a) Rainfall in India is seasonal, uneven and uncertain, so crops need assured water. [1]\n(b) The northern plains have soft alluvial soil and a high water table, so wells are easy and cheap to dig. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 2.0,
+   "answer": "Inundation canals are taken out of rivers without a barrage and carry water only in the rainy season when the river floods. [1]\nPerennial canals are taken out of rivers through a dam or barrage and supply water throughout the year. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 3.0,
+   "answer": "(a) The Deccan plateau, especially Tamil Nadu, Andhra Pradesh and Karnataka [1]\n(b) The hard rocky surface does not let water soak in, and the rivers are seasonal / the undulating land makes natural depressions [1]\n(c) Tanks are cheap to build and can be made by individual farmers / store rainwater for the dry season [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(iv)",
+   "marks": 3.0,
+   "answer": "(a) Collecting and storing rainwater, from rooftops or the ground, for later use or to recharge groundwater. [1]\n(b) It recharges the falling groundwater table [1]\nIt meets water shortages in dry seasons and reduces urban flooding [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 2.0,
+   "answer": "(a) Madhya Pradesh (or Odisha) [1]\n(b) Manganese is needed to make steel hard and to remove impurities; about 10 kg is used per tonne of steel [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 2.0,
+   "answer": "Conventional sources (coal, petroleum) are non-renewable [1]\nBurning them releases smoke and greenhouse gases that pollute the air and cause global warming [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 3.0,
+   "answer": "(a) It provides irrigation through canals and hydroelectric power for farms and industries [1]\n(b) Jharkhand and Odisha (also Chhattisgarh, West Bengal) [1]\n(c) It is renewable and pollution-free / cheap once installed [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(iv)",
+   "marks": 3.0,
+   "answer": "(a) Uranium (or thorium) [1]\n(b) Solar energy [1]\n(c) Mumbai High [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(i)",
+   "marks": 2.0,
+   "answer": "Intensive farming: small plots, high inputs of labour, fertilizers and irrigation for high yield per hectare [1]\nExtensive farming: large farms using machines, low labour, lower yield per hectare but large total production [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 2.0,
+   "answer": "Any two: small and fragmented land holdings; dependence on the monsoon; lack of credit and debt; poor marketing and storage; use of traditional methods. [1+1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 3.0,
+   "answer": "(a) Transplantation gives higher yield, as healthy seedlings are planted in rows and weeding is easier [1]\n(b) Ginning is separating the cotton fibre (lint) from the seeds [1]\n(c) Any two: gram, arhar (tur), moong, masoor, urad [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(iv)",
+   "marks": 3.0,
+   "answer": "(a) Retting: soaking jute stalks in water so the fibres loosen from the stem [1]\n(b) Deep, well-drained, light loamy soil rich in humus and iron (acidic forest soil) on slopes [1]\n(c) Pruning keeps the bush low (about 1 m) for easy plucking and encourages new tender leaves [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(i)",
+   "marks": 2.0,
+   "answer": "Any two: they provide employment; they increase national income and exports; they add value to raw materials; they help modernise agriculture. [1+1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(ii)",
+   "marks": 2.0,
+   "answer": "Agro-based industries use agricultural products as raw materials, e.g. cotton textiles / sugar [1]\nForest-based industries use forest products, e.g. paper / lac / furniture [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(iii)",
+   "marks": 3.0,
+   "answer": "(a) Any two: humid climate suitable for spinning; port for importing machinery and exporting cloth; cheap labour; nearness to cotton-growing areas; availability of capital. [1+1]\n(b) Petrochemical products such as plastics, synthetic fibres and fertilizers are cheap, light, durable and used widely [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(iv)",
+   "marks": 3.0,
+   "answer": "(a) Any two: low sugarcane yield and seasonal production; old machinery; high cost of production. [1]\n(b) Jamshedpur, Jharkhand [1]\n(c) Competition from cheaper synthetic fibres and imported (Chinese) silk [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(i)",
+   "marks": 2.0,
+   "answer": "Transport links producing and consuming areas and helps trade [1]\nIt helps national integration, defence and development of remote areas [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(ii)",
+   "marks": 2.0,
+   "answer": "It is the fastest mode of transport and saves time [1]\nIt can reach remote and hilly areas and helps in emergencies / growing tourism and business travel [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(iii)",
+   "marks": 3.0,
+   "answer": "(a) They are seasonal and rocky, flow on a plateau with waterfalls and rapids, and are not navigable [1]\n(b) Cheapest mode for bulky, heavy goods [1]\nDoes not pollute much and needs no track to be built [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(iv)",
+   "marks": 3.0,
+   "answer": "(a) Roads give door-to-door service, reach hilly and remote areas and are cheap to build [1]\n(b) Carry heavy and bulky goods over long distances cheaply [1]\nSafe and comfortable for passengers / help national integration [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(i)",
+   "marks": 2.0,
+   "answer": "It keeps the school clean and healthy, and stops the spread of diseases [1]\nIt teaches students habits such as segregation, reuse and recycling [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(ii)",
+   "marks": 2.0,
+   "answer": "Advantage: it is cheap and easy, and low-lying land can be reclaimed [1]\nDisadvantage: it pollutes soil and groundwater, smells and breeds flies and diseases [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(iii)",
+   "marks": 3.0,
+   "answer": "(a) It separates biodegradable from non-biodegradable waste, making composting and recycling easy [1]\n(b) Reuse plastic bottles and jars as containers / old clothes as dusters [1]\n(c) It produces manure that improves soil fertility and reduces waste going to landfills [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "12(iv)",
+   "marks": 3.0,
+   "answer": "(a) Recycling saves raw materials and energy and reduces waste [1]\nExample: waste paper made into new paper / plastic bottles into fibre [1]\n(b) Swachh Bharat Abhiyan / Solid Waste Management Rules, 2016 [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "paper_id": "icse-2024-511",
+ "source": "ai",
+ "generated_at": "2026-12-04T14:15:10",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(c) 12% (CGST = 120 ÷ 2000 = 6%, so GST = 2 × 6%) [1]",
+   "marking": "",
+   "chapter": "GST",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(d) 31 (remainder f(3) = 27 + 9 − 6 + 1 = 31) [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(b) q² = 4pr [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(c) 8 (A² = [4 8; 0 4]) [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(c) 62 (median = (x + x + 4) ÷ 2 = 64) [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(d) 7 − 3x (slope of BC = −3, so y + 2 = −3(x − 3)) [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Equation of a Line",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(d) x = 3, y = 150 (speed = 30 m/s) [1]",
+   "marking": "",
+   "chapter": "Ratio & Proportion",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(a) (1/a + 6) (d = 1, T₇ = a₁ + 6d) [1]",
+   "marking": "",
+   "chapter": "Arithmetic Progression",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(d) ₹900 (15 × ₹60) [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(b) at equal distance from the three vertices of the triangle. [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(a) only 1 (cosec²θ − cot²θ = 1, not +) [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(d) 50° (PS = PT so ∠PTS = 50°; SQ ∥ PT gives ∠QST = ∠STP) [1]",
+   "marking": "",
+   "chapter": "Tangents & Intersecting Chords",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(b) A is false, R is true. (P(even) = 3/6 = 1/2) [1]",
+   "marking": "",
+   "chapter": "Probability",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(a) 1 : 1 (both curved surfaces = 11 × 7 = 77 cm²) [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(b) ΔABD ∼ ΔPQS [1]",
+   "marking": "",
+   "chapter": "Similarity",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 4.0,
+   "answer": "AB = [x 0; 1 1][4 0; y 1] = [4x 0; 4 + y 1] [2]\nEquating with C: 4x = 4, so x = 1 [1]\n4 + y = x = 1, so y = −3 [1]",
+   "marking": "",
+   "chapter": "Matrices",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 4.0,
+   "answer": "Each half = half curved surface + rectangular face + two semicircles = πrh + 2r × h + πr² [1]\n= (22/7 × 3.5 × 10) + (7 × 10) + (22/7 × 3.5 × 3.5) = 110 + 70 + 38.5 = 218.5 cm² [1]\n(a) Total for both halves = 2 × 218.5 = 437 cm² [1]\n(b) Cost = 437 × 30 = ₹13110 [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 4.0,
+   "answer": "(a) a = 15, r = 2, so Tₙ = 15 × 2ⁿ⁻¹ [1]\n(b) Sₙ = 15(2ⁿ − 1) ÷ (2 − 1) = 945 [1]\n2ⁿ − 1 = 63, so 2ⁿ = 64 [1]\nn = 6 terms [1]",
+   "marking": "",
+   "chapter": "Geometric Progression",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 4.0,
+   "answer": "sin³θ + cos³θ = (sinθ + cosθ)(sin²θ − sinθcosθ + cos²θ) [1]\n= (sinθ + cosθ)(1 − sinθcosθ) [1]\nLHS = (sinθ + cosθ)(1 − sinθcosθ) ÷ (sinθ + cosθ) + sinθcosθ [1]\n= 1 − sinθcosθ + sinθcosθ = 1 = RHS [1]",
+   "marking": "",
+   "chapter": "Trigonometric Identities",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 4.0,
+   "answer": "(a) OQ ⊥ PR (radius ⊥ tangent), so ∠OQM = 90° − 42° = 48° [1]\n(b) Alternate segment: ∠QNM = ∠PQM = 42° and ∠MNS = ∠PSM = 25°, so ∠QNS = 67° [1]\n(c) ∠QOS = 2∠QNS = 134° (angle at the centre) [1]\n(d) QMSN is cyclic, so ∠QMS = 180° − 67° = 113° [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 5.0,
+   "answer": "(a) A(0, 3), B(2, 1), C(4, −1) plotted correctly. [1]\n(b) B′(−2, 1) [1]\nC′(−4, −1) [1]\n(c), (d) BB′ is the line y = 1, so A′ = (0, −1), plotted. [1]\n(e) ABA′B′ is a square (diagonals AA′ and BB′ are equal, 4 units each, and bisect each other at right angles). [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Reflection",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "4(i)",
+   "marks": 3.0,
+   "answer": "I = P × n(n + 1)/(2 × 12) × r/100, so 1040 = 2000 × n(n + 1)/24 × 8/100 [1]\nn(n + 1) = 1040 × 24 × 100 ÷ (2000 × 8) = 156 [1]\nn = 12 months, so the account was held for 1 year. [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 3.0,
+   "answer": "Class marks 105, 115, 125, 135, 145, 155; A = 125, h = 10, so u = −2, −1, 0, 1, 2, 3 [1]\nΣf = 50; Σfu = −10 − 10 + 0 + 8 + 12 + 12 = 12 [1]\nMean = A + h × Σfu/Σf = 125 + 10 × 12/50 = 127.4 minutes [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 4.0,
+   "answer": "(a) Taking cube roots: (a + b)/(a − b) = 4/3 [2]\n(b) Componendo and dividendo: 2a/2b = (4 + 3)/(4 − 3) = 7/1 [1]\na : b = 7 : 1 [1]",
+   "marking": "",
+   "chapter": "Ratio & Proportion",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 5.0,
+   "answer": "(a) Heights 30–40: 4, 40–50: 2, 50–60: 8, 60–70: 12, 70–80: 6, 80–90: 3, 90–100: 4 [2]\n(b) Modal class: 60–70 [1]\n(c) Mode = 60 + (12 − 8)/(24 − 8 − 6) × 10 = 64 cm (where the dotted lines cross) [1]\n(d) 3 plants [1]",
+   "marking": "",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 5.0,
+   "answer": "Let DC = 100 m be the tree. In ΔDCB: tan 45° = 100/BC, so BC = 100 m [1]\nIn ΔDCA: tan 52° = 100/AC [1]\nAC = 100 ÷ 1.2799 = 78.13 m [1]\nAB = AC + BC = 78.13 + 100 = 178.13 m [1]\nAB ≈ 178 m [1]",
+   "marking": "",
+   "chapter": "Heights & Distances",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 3.0,
+   "answer": "x = [10 ± √(100 − 40)] ÷ 4 = (10 ± √60) ÷ 4 [1]\n√60 = 7.746, so x = 17.746 ÷ 4 = 4.4365 [1]\nor x = 2.254 ÷ 4 = 0.5635; x = 4.44 or 0.564 [1]",
+   "marking": "",
+   "chapter": "Quadratic Equations",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 3.0,
+   "answer": "(a) T₁ = 6 × 6 = 36, T₂ = 6 × 5 = 30 [1]\nd = 30 − 36 = −6 [1]\n(b) S₂₅ = 25/2 [2 × 36 + 24 × (−6)] = 12.5 × (72 − 144) = −900 [1]",
+   "marking": "",
+   "chapter": "Arithmetic Progression",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 4.0,
+   "answer": "(a) In ΔAPD and ΔBPC: ∠ADP = ∠BCP = 90° and ∠APD = ∠BPC (vertically opposite), so ΔAPD ∼ ΔBPC (AA). [1]\n(b) BD = √(AB² − AD²) = √(100 − 36) = 8 cm, so PB = BD − DP = 8 − 4.5 = 3.5 cm [1]\n(c) From the similarity, PA/PB = AD/BC = 6/2.4 = 2.5, so PA = 2.5 × 3.5 = 8.75 cm [1]\n(d) Area ΔAPD : area ΔBPC = (AD/BC)² = (2.5)² = 25 : 4 [1]",
+   "marking": "(c) Note: the data given are not fully consistent; Pythagoras in ΔADP would give PA = 7.5 cm. Working by the intended similarity route is shown.",
+   "chapter": "Similarity",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 3.0,
+   "answer": "(a) OM ⊥ AC bisects ∠AOC, so ∠AOC = 2 × 65° = 130° and ∠ABC = ½ × 130° = 65° [1]\n(b) AB = AC, so ∠ACB = ∠ABC = 65° and ∠BAC = 180° − 130° = 50° [1]\n(c) ∠BCQ = ∠BAC = 50° (angle in the alternate segment) [1]",
+   "marking": "",
+   "chapter": "Circles",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 3.0,
+   "answer": "−3 + x ≤ 7x/2 + 2 gives −5 ≤ 5x/2, so x ≥ −2 [1]\n7x/2 + 2 < 8 + 2x gives 3x/2 < 6, so x < 4 [1]\nSolution set {−2, −1, 0, 1, 2, 3}, shown as dots on the number line. [1]",
+   "marking": "",
+   "chapter": "Linear Inequations",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 4.0,
+   "answer": "(a) A(0, 6), D(−3, 0) [1]\n(b) Centroid = ((0 + 4 − 4)/3, (6 − 4 − 2)/3) = (0, 0) [1]\n(c) D = ((−4k + 0)/(k + 1), (−2k + 6)/(k + 1)); −4k/(k + 1) = −3 gives k = 3 [1]\n(d) Slope of BD = (0 + 4)/(−3 − 4) = −4/7; y = −4/7 (x + 3), so 4x + 7y + 12 = 0 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Distance & Section Formula",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 3.0,
+   "answer": "f(1) = 3 + 8 − 15 + k = 0, so k = 4 [1]\n3x³ + 8x² − 15x + 4 = (x − 1)(3x² + 11x − 4) [1]\n= (x − 1)(3x − 1)(x + 4) [1]",
+   "marking": "",
+   "chapter": "Factorisation of Polynomials",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 3.0,
+   "answer": "(a) Letters of MONDAY in the box: M, O, N, D, A, Y = 6, so P = 6/8 = 3/4 [1]\n(b) S, U: P = 2/8 = 1/4 [1]\n(c) N, D, A, Y: P = 4/8 = 1/2 [1]",
+   "marking": "",
+   "chapter": "Probability",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 4.0,
+   "answer": "Volume of oil = ¾ × 4/3 × π × 28³ = π × 28³ [1]\nVolume in cylinder = π × 21² × h [1]\nh = 28³ ÷ 21² = 21952 ÷ 441 [1]\n= 49.78 ≈ 50 cm [1]",
+   "marking": "",
+   "chapter": "Mensuration: Cylinder, Cone, Sphere",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(i)",
+   "marks": 3.0,
+   "answer": "PB = PA − AB = 24 − 18 = 6 cm and OP = 24 − 9 = 15 cm [1]\nOQ ⊥ PQ, so PQ² = OP² − OQ² = 225 − 81 = 144 [1]\nPQ = 12 cm [1]",
+   "marking": "",
+   "chapter": "Tangents & Intersecting Chords",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(ii)",
+   "marks": 3.0,
+   "answer": "(a) Market value of one share = 100 + 10 = ₹110 [1]\nNumber of shares = 33000 ÷ 110 = 300 [1]\n(b) Dividend = 300 × 100 × 12/100 = ₹3600 [1]",
+   "marking": "",
+   "chapter": "Banking",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "9(iii)",
+   "marks": 4.0,
+   "answer": "Ogive: plot (20, 0), (25, 2), (30, 6), (35, 18), (40, 38), (45, 66), (50, 88), (55, 96), (60, 100) with the given scale and join by a smooth curve. [2]\n(a) n/2 = 50, so median ≈ 42 years (40 + 12/28 × 5 = 42.1) [1]\n(b) At 52 years the cumulative frequency ≈ 91, so about 100 − 91 = 9 policy holders. [1]",
+   "marking": "Graph answers within a small range are accepted.",
+   "chapter": "Statistics",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(i)",
+   "marks": 3.0,
+   "answer": "Laddu: 2 × 500 = ₹1000, GST 5% = ₹50; Pastries: 12 × 100 = ₹1200, GST 18% = ₹216 [1]\n(a) Total GST = 50 + 216 = ₹266 [1]\n(b) Total bill = 1000 + 1200 + 266 = ₹2466 [1]",
+   "marking": "",
+   "chapter": "GST",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(ii)",
+   "marks": 3.0,
+   "answer": "(a) Slopes are k and 3; perpendicular so 3k = −1, k = −1/3 [1]\n(b) Slope = 3: y − 1 = 3(x + 1) [1]\ny = 3x + 4 [1]",
+   "marking": "",
+   "chapter": "Coordinate Geometry: Equation of a Line",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "10(iii)",
+   "marks": 4.0,
+   "answer": "(a) Perpendicular bisector of BC [1]\n(b) Perpendicular bisector of AB [1]\n(c) They meet at O (the midpoint of AC); circle with centre O and radius OA (= 5 cm) passes through A, B and C [1]\n(d) Bisector of ∠ABC [1]",
+   "marking": "Construction: marks for accurate construction with arcs shown.",
+   "chapter": "Circles",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

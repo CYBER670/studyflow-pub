@@ -1,0 +1,384 @@
+{
+ "paper_id": "icse-2018-502",
+ "source": "ai",
+ "generated_at": "2026-12-05T09:36:57",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 2.0,
+   "answer": "(i) ∆268: 952834 (accept 951 to 953 / 833 to 835). [1]\n(ii) Temple south-east of Khara: 966861 (accept a nearby value). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 2.0,
+   "answer": "(i) 9185: dendritic: the streams join like the branches of a tree. [1]\n(ii) 9787: scattered (dispersed): a few huts spread far apart. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 2.0,
+   "answer": "(i) 3r is a relative height: the feature there (a bank or mound) is 3 m above the land around it. [1]\n(ii) 200 is a contour value: every point on that brown line is 200 m above mean sea level. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 2.0,
+   "answer": "Any two east of Easting 93: dense mixed jungle, open mixed jungle, open scrub. [1+1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 2.0,
+   "answer": "Any two: the river bed (south of Chekhla) is shown dry and sandy; the streams are seasonal and are crossed by causeways; there are many wells and tanks; much of the land is open scrub. [1+1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(f)",
+   "marks": 2.0,
+   "answer": "Northings 85 to 90 = 5 km; Eastings 90 to 95 = 5 km. [1]\nArea = 5 x 5 = 25 km². [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(g)",
+   "marks": 2.0,
+   "answer": "Man-made (any two in 9080): huts of Ranavas, a cart track, a temple, wells. [1]\nNatural (any two): the dry sandy river bed, scrub, a seasonal stream. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(h)",
+   "marks": 2.0,
+   "answer": "About 3.8 km (accept 3.6 to 4.0 km). [2]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(i)",
+   "marks": 2.0,
+   "answer": "(i) Bullock carts on cart tracks (buses and cars on the metalled road). [1]\n(ii) Agriculture (farming), with cattle rearing. [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "1(j)",
+   "marks": 2.0,
+   "answer": "(i) Rampura is south-west (west-south-west) of Karja. [1]\n(ii) A hill (the 542 m hill, shown by closely spaced closed contours). [1]",
+   "marking": "Read from the map extract on the last page of the paper. Distances and heights: accept a nearby value.",
+   "chapter": "Topographical Maps",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "2",
+   "marks": 10.0,
+   "answer": "(a) Thar Desert: western Rajasthan, shaded. [1]\n(b) River Narmada: rises at Amarkantak, flows west between the Vindhyas and Satpuras into the Gulf of Khambhat. [1]\n(c) Wular Lake: in the Kashmir valley, on the Jhelum. [1]\n(d) Kanara coast: the Karnataka coast of the Arabian Sea, shaded. [1]\n(e) Mount Kanchenjunga: in Sikkim, on the Nepal border. [1]\n(f) Densely populated region: e.g. the Ganga plain (Uttar Pradesh, Bihar, West Bengal), shaded. [1]\n(g) Red soil: e.g. Tamil Nadu / eastern Deccan (Chhattisgarh, Odisha, Karnataka), shaded. [1]\n(h) Chennai: on the east coast of Tamil Nadu. [1]\n(i) Arabian Sea branch of the S.W. monsoon: arrows from the south-west striking the west coast. [1]\n(j) Singhbhum: iron ore area in southern Jharkhand. [1]",
+   "marking": "One mark for each item correctly marked and labelled.",
+   "chapter": "Map of India",
+   "choice": "Part I is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 2.0,
+   "answer": "North-west India gets light winter rain from western disturbances (cyclones from the Mediterranean). [1]\nSouth-east India (Tamil Nadu coast) gets heavy winter rain from the retreating / north-east monsoon winds that pick up moisture from the Bay of Bengal. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "3(b)",
+   "marks": 2.0,
+   "answer": "(i) Kerala. [1]\n(ii) Pre-monsoon showers help the early ripening of mangoes (and coffee blossoms: 'cherry blossoms'). [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "3(c)",
+   "marks": 3.0,
+   "answer": "(i) It lies near the equator and is surrounded by the sea on three sides, which moderates its temperature. [1]\n(ii) Central Maharashtra lies in the rain-shadow (leeward side) of the Western Ghats. [1]\n(iii) Jaipur is far from the sea (continental climate), while Mumbai is on the coast and enjoys the moderating influence of the sea. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "3(d)",
+   "marks": 3.0,
+   "answer": "Summer monsoon: June–September; retreating monsoon: October–November. [1]\nSummer monsoon winds blow from the south-west (sea to land); retreating monsoon winds blow from the north-east (land to sea). [1]\nSummer monsoon brings rain to most of India; retreating monsoon brings rain mainly to the Coromandel (Tamil Nadu) coast. [1]",
+   "marking": "",
+   "chapter": "Climate of India",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(a)",
+   "marks": 2.0,
+   "answer": "(i) It is deposited by rivers; coarse particles settle near the hills and fine ones near the plains and deltas, and old (bhangar) and new (khadar) alluvium differ. [1]\n(ii) Any two: sugarcane, jute, cotton (also wheat, rice). [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(b)",
+   "marks": 2.0,
+   "answer": "(i) Cotton. [1]\n(ii) Rich in lime, iron, magnesium and potash (poor in nitrogen, phosphorus and humus). [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(c)",
+   "marks": 3.0,
+   "answer": "(i) Red soil is porous and has low water-holding capacity, and is found in low-rainfall areas. [1]\n(ii) Tree roots bind the soil and leaves reduce the force of rain, so soil is not washed away. [1]\n(iii) It is rich in iron oxide. [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "4(d)",
+   "marks": 3.0,
+   "answer": "(i) Soil erosion is the removal of the top layer of soil by agents such as running water and wind. [1]\n(ii) Any two: deforestation; overgrazing; [1]\nfaulty methods of agriculture; heavy rainfall and floods (strong winds in dry areas). [1]",
+   "marking": "",
+   "chapter": "Soil Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(a)",
+   "marks": 2.0,
+   "answer": "(i) Any one: Madhya Pradesh, Jharkhand, Odisha, the eastern slopes of the Western Ghats. [1]\n(ii) It provides valuable hardwood timber such as teak and sal (and bamboo, sandalwood). [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 2.0,
+   "answer": "(i) The soil is waterlogged and lacks oxygen, so the trees grow breathing (aerial) roots. [1]\n(ii) The Sundarbans (Ganga delta) / Mahanadi, Godavari, Krishna deltas. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 3.0,
+   "answer": "(i) Rajasthan (or Gujarat). [1]\n(ii) Long roots to reach groundwater; [1]\nsmall, thick or thorny leaves (spines) to reduce loss of water. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "5(d)",
+   "marks": 3.0,
+   "answer": "(i) Forests prevent soil erosion and floods and help bring rainfall; [1]\nthey provide timber, fuel, raw materials and habitat for wildlife. [1]\n(ii) Any one: afforestation / social forestry, Van Mahotsav, Chipko movement, Forest Conservation Act. [1]",
+   "marking": "",
+   "chapter": "Natural Vegetation",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 2.0,
+   "answer": "Rainfall is seasonal: it occurs only in 3–4 months, and crops need water all year. [1]\nRainfall is uncertain and unevenly distributed; some crops (rice, sugarcane) need a lot of water. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 2.0,
+   "answer": "(i) Wells, tanks and inundation canals (also the Persian wheel). [1]\n(ii) They are cheap, simple to build and suit the small, scattered landholdings of farmers. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 3.0,
+   "answer": "(i) Surface water is found on the surface in rivers, lakes and ponds; groundwater is stored below the surface in rocks and soil. [1]\n(ii) Any two: growing population and demand; [1]\nover-use of groundwater, pollution of water bodies, uneven rainfall. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "6(d)",
+   "marks": 3.0,
+   "answer": "(i) Collecting and storing rainwater (from rooftops and surfaces) for use or to recharge groundwater. [1]\n(ii) It raises the water table, reduces water shortage and floods, and provides water in the dry season. [1]\n(iii) Any two: rooftop rainwater harvesting, kuls/guls, tankas, johads, bundhis. [1]",
+   "marking": "",
+   "chapter": "Water Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 2.0,
+   "answer": "They are renewable and will not get exhausted. [1]\nThey cause little or no pollution (cheap and available locally). [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 2.0,
+   "answer": "(i) It is a clean fuel: burns without smoke or ash and is easy to transport through pipelines. [1]\n(ii) Mumbai High (or Bassein). [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 3.0,
+   "answer": "(i) Making electric wires and cables (or electrical equipment). [1]\n(ii) It is cheap and smokeless; the slurry is good manure. [1]\n(iii) Manganese (or chromium/nickel for stainless steel). [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "7(d)",
+   "marks": 3.0,
+   "answer": "(i) Aluminium; [1]\nused in aircraft, utensils or electric wires (any one). [1]\n(ii) Bhakra Nangal Project. [1]",
+   "marking": "",
+   "chapter": "Mineral & Energy Resources",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(a)",
+   "marks": 2.0,
+   "answer": "(i) Tea needs well-drained soil; water must not collect at the roots, and slopes provide good drainage. [1]\n(ii) Pruning keeps the bushes at a convenient height for plucking and encourages new leaves (shoots). [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(b)",
+   "marks": 2.0,
+   "answer": "(i) Transplanting of seedlings, weeding, harvesting and threshing are done by hand. [1]\n(ii) High temperature (above 24°C) and heavy rainfall (above 100 cm) / fertile clayey alluvial soil (any two). [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(c)",
+   "marks": 3.0,
+   "answer": "(i) Sowing, weeding, picking of cotton bolls and ginning need many hands. [1]\n(ii) Retting (soaking in water) loosens the fibres from the stalks so they can be separated. [1]\n(iii) Pulses are the main source of protein for India's largely vegetarian population, and they fix nitrogen in the soil. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "8(d)",
+   "marks": 3.0,
+   "answer": "(i) It provides food, employs about two-thirds of the people and supplies raw materials to industries (and exports). [1]\n(ii) Kharif and Rabi. [1]\n(iii) Mixed farming is growing crops along with rearing animals (livestock) on the same farm. [1]",
+   "marking": "",
+   "chapter": "Agriculture",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(a)",
+   "marks": 2.0,
+   "answer": "(i) TISCO (Tata Iron and Steel Company), Jamshedpur. [1]\n(ii) 1. Iron ore: Noamundi (Singhbhum), Gurumahisani (Mayurbhanj); 2. Manganese: Joda (Keonjhar); 3. Coal: Jharia and Raniganj. [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(b)",
+   "marks": 2.0,
+   "answer": "Any two: shortage of good-quality long-staple cotton; [1]\nold machinery, competition from synthetic fibres and other countries, power shortages. [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(c)",
+   "marks": 3.0,
+   "answer": "(i) Mulberry grows well there, there is a long sericulture tradition, skilled labour and government support. [1]\n(ii) They are cheap, durable, light and versatile (plastics, synthetic fibres, rubber). [1]\n(iii) Computers and electronic devices are used for teaching, e-learning, distance education and research. [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "9(d)",
+   "marks": 3.0,
+   "answer": "(i) Bengaluru. [1]\n(ii) Rourkela (Odisha). [1]\n(iii) Pressmud. [1]",
+   "marking": "",
+   "chapter": "Manufacturing Industries",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(a)",
+   "marks": 2.0,
+   "answer": "They carry raw materials to industries and finished goods to markets. [1]\nThey link producers and consumers, help trade and move people for work. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(b)",
+   "marks": 2.0,
+   "answer": "Railways carry heavy and bulky goods and many passengers over long distances cheaply. [1]\nThey help in times of emergencies and famines and give employment. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(c)",
+   "marks": 3.0,
+   "answer": "(i) Cheapest means for heavy and bulky goods; causes little pollution. [1]\n(ii) Door-to-door service / reaches remote and hilly areas. [1]\n(iii) It is slow (and depends on navigable rivers). [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "10(d)",
+   "marks": 3.0,
+   "answer": "It is the fastest means of transport. [1]\nIt reaches remote and inaccessible areas (mountains, islands, forests). [1]\nIt is useful in emergencies and for international travel; more cheap airlines have made it affordable. [1]",
+   "marking": "",
+   "chapter": "Transport",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(a)",
+   "marks": 2.0,
+   "answer": "Unsafe disposal pollutes air, water and land. [1]\nIt spreads diseases and harms human health and animals. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(b)",
+   "marks": 2.0,
+   "answer": "Waste can be used again for another purpose without processing. [1]\nExample: glass bottles used as storage containers / old clothes used as dusters / old paper used for packing. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(c)",
+   "marks": 3.0,
+   "answer": "(i) Aquatic life: waste reduces oxygen in water and toxic substances kill fish. [1]\n(ii) Terrestrial life: animals eat plastic and die; toxic chemicals enter food chains. [1]\n(iii) Landscape: heaps of garbage spoil the beauty of the land. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  },
+  {
+   "q": "11(d)",
+   "marks": 3.0,
+   "answer": "(i) Segregation: separating waste into biodegradable, non-biodegradable (recyclable) and hazardous types at the source. [1]\n(ii) Composting: turning biodegradable waste into manure by decomposition with microbes. [1]\n(iii) Dumping: throwing waste in open low-lying areas or landfills. [1]",
+   "marking": "",
+   "chapter": "Waste Management",
+   "choice": "Part II: attempt any five questions"
+  }
+ ]
+}

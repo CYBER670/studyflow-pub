@@ -1,0 +1,408 @@
+{
+ "paper_id": "icse-2026-523",
+ "source": "ai",
+ "generated_at": "2026-12-06T13:17:44",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(b) R and S [1]\n(Malaria and cholera are infectious diseases, not genetic disorders.)",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(a) P – close and Q – open [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(a) (A) is true and (R) is false. [1]\n(Desert plants have small, thick leaves, often reduced to spines, to cut down transpiration.)",
+   "marking": "",
+   "chapter": "Transpiration",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(d) 75 [1]\n(G = C = 75, so A + T = 300 − 150 = 150 and A = T = 75.)",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(c) Both (A) and (R) are true and (R) is the correct explanation of (A). [1]",
+   "marking": "",
+   "chapter": "Transpiration",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(b) (A) is false and (R) is true. [1]\n(Blood cancer is leukaemia; leukoderma is a skin condition.)",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(a) P, R and S [1]\n(Loudspeakers are audio, not visual.)",
+   "marking": "",
+   "chapter": "Population",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(b) 50% [1]\n(Sons get X from the mother: Xᶜ or X, each with a probability of ½.)",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(d) Bronchodilation [1]\n(Sympathetic stimulation widens the airways and speeds up the heart and breathing.)",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(a) Right Atrium → Right Ventricle → Lungs → Left Atrium → Left Ventricle → Body tissues [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(b) Medulla oblongata [1]\n(The pupil reflex is controlled by the brain stem.)",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(c) Albuminuria [1]",
+   "marking": "",
+   "chapter": "Excretory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(c) Improved sanitation and solid waste management. [1]",
+   "marking": "",
+   "chapter": "Pollution",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(d) B and D [1]\n(The salt makes a hypertonic medium that draws water out of microbes by exosmosis, so they cannot grow.)",
+   "marking": "",
+   "chapter": "Absorption by Roots",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(c) Menstrual phase [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 5.0,
+   "answer": "(a) Thigmotropism (haptotropism) [1]\n(b) Astigmatism [1]\n(c) Biomedical waste [1]\n(d) Tubectomy [1]\n(e) Speciation [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 5.0,
+   "answer": "(a) Acrosome [1]\n(b) Hyaluronidase [1]\n(c) 23 [1]\n(d) Mitochondria [1]\n(e) Semen [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 5.0,
+   "answer": "(a) Odd one: Oxytocin. Others: plant hormones (phytohormones / plant growth regulators). [1]\n(b) Odd one: Vasopressin. Others: hormones of the anterior pituitary. [1]\n(c) Odd one: Nucleic acid. Others: constituents (excretory products) of urine. [1]\n(d) Odd one: Cervix. Others: parts of the human heart. [1]\n(e) Odd one: Oviduct. Others: stages of development of the embryo. [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iv)",
+   "marks": 5.0,
+   "answer": "(a) Diabetes mellitus [1]\n(b) Insulin (its deficiency) [1]\n(c) Pancreas (β-cells of the islets of Langerhans) [1]\n(d) Any one: frequent urination / excessive thirst / glucose in the urine / tiredness, slow healing of wounds [1]\n(e) Any one: regular exercise (an active lifestyle) / less sugar and refined food in the diet [1]",
+   "marking": "",
+   "chapter": "Endocrine System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(v)",
+   "marks": 5.0,
+   "answer": "Renal medulla — (d) Has Henle's loops [1]\nRenal cortex — (a) Has Malpighian capsules [1]\nRenal artery — (b) Carries oxygenated blood [1]\nRenal vein — (e) Carries deoxygenated blood [1]\nUreter — (c) Transports urine to urinary bladder [1]",
+   "marking": "",
+   "chapter": "Excretory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 1.0,
+   "answer": "Interphase [1]",
+   "marking": "",
+   "chapter": "Cell Cycle & Cell Division",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 2.0,
+   "answer": "Binocular vision gives depth perception (a three-dimensional view) [1]\nso the eagle can judge the distance of its prey accurately. [1]",
+   "marking": "",
+   "chapter": "Sense Organs: Eye & Ear",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 2.0,
+   "answer": "Autosomes: 44 (22 pairs) [1]\nAllosomes (sex chromosomes): 2 (1 pair) [1]",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 2.0,
+   "answer": "(a) Transpiration (excessive loss of water vapour from the leaves) [1]\n(b) Temperature [1]",
+   "marking": "",
+   "chapter": "Transpiration",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "3(v)",
+   "marks": 3.0,
+   "answer": "Animal cell with a nuclear membrane breaking down and the nucleolus disappearing; four condensed chromosomes, each with two chromatids joined at a centromere; two centrioles moving to opposite poles with asters / spindle fibres starting to form. [1]\nLabels (any four): chromosome, chromatid, centromere, centriole / aster, disappearing nuclear membrane, cell membrane. [2]",
+   "marking": "Diagram: one mark for the correct stage, two for four correct labels.",
+   "chapter": "Cell Cycle & Cell Division",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(i)",
+   "marks": 1.0,
+   "answer": "Homo sapiens (sapiens) [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 2.0,
+   "answer": "(a) Cerebrum: cytons in the outer region (cortex, grey matter), axons in the inner region (white matter). [1]\n(b) Spinal cord: cytons in the inner region (H-shaped grey matter), axons in the outer region (white matter). [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 2.0,
+   "answer": "(a) Charles Darwin [1]\n(b) Peppered moth (Biston betularia) [1]",
+   "marking": "",
+   "chapter": null,
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(iv)",
+   "marks": 2.0,
+   "answer": "Plasmolysis: the protoplasm shrinks away from the cell wall when the cell is placed in a hypertonic solution, due to exosmosis. [1]\nDeplasmolysis: a plasmolysed cell regains its original state (becomes turgid) when placed in water or a hypotonic solution, due to endosmosis. [1]",
+   "marking": "",
+   "chapter": "Absorption by Roots",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "4(v)",
+   "marks": 3.0,
+   "answer": "(a) Just below the urinary bladder, surrounding the first part of the urethra. [1]\n(b) The alkaline secretion neutralises the acidity of the urethra (traces of urine) and of the female tract, keeping the sperms alive and active. [1]\n(c) Sphincter muscle (urethral sphincter) [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(i)",
+   "marks": 1.0,
+   "answer": "Without a nucleus there is more space for haemoglobin, so each RBC can carry more oxygen. [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 2.0,
+   "answer": "(a) Algae → Mosquito larvae → Small fish → Kingfisher [1]\n(b) Green leaves → Snail → Frog → Crow [1]",
+   "marking": "",
+   "chapter": "Pollution",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 2.0,
+   "answer": "(a) Any one: passes oxygen and nutrients from the mother's blood to the foetus / removes CO₂ and wastes / produces hormones (e.g. progesterone) [1]\n(b) Umbilical cord [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(iv)",
+   "marks": 2.0,
+   "answer": "Any two: growth of beard and moustache / deepening (cracking) of the voice / broadening of shoulders and muscular body / growth of pubic and underarm hair [1 + 1]",
+   "marking": "",
+   "chapter": "Endocrine System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "5(v)",
+   "marks": 3.0,
+   "answer": "(a) Presbyopia [1]\n(b) Using spectacles with convex lenses (bifocal lenses for near and far) [1]\n(c) Behind the retina [1]",
+   "marking": "",
+   "chapter": "Sense Organs: Eye & Ear",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(i)",
+   "marks": 1.0,
+   "answer": "Population density is the number of people living per unit area (e.g. per square kilometre) at a given time. [1]",
+   "marking": "",
+   "chapter": "Population",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 2.0,
+   "answer": "(a) Sex corticoids (adrenal androgens) from the adrenal cortex [1]\n(b) Any one: growth of facial hair (beard and moustache) / deep voice / masculine features [1]",
+   "marking": "",
+   "chapter": "Endocrine System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 2.0,
+   "answer": "Plant cell: cytokinesis by cell plate formation, which starts in the centre and grows outward. [1]\nAnimal cell: cytokinesis by furrowing (a cleavage furrow) that starts at the periphery and deepens inward. [1]",
+   "marking": "",
+   "chapter": "Cell Cycle & Cell Division",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(iv)",
+   "marks": 2.0,
+   "answer": "(a) To destarch the leaves: the stored starch is used up, so any starch found later must have been made during the experiment. [1]\n(b) Boiling in alcohol removes the chlorophyll (decolourises the leaf), so the blue-black colour with iodine can be seen clearly. [1]",
+   "marking": "",
+   "chapter": "Photosynthesis",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "6(v)",
+   "marks": 3.0,
+   "answer": "(a) Transverse section (T.S.) of the spinal cord [1]\n(b) Grey matter: the inner H (butterfly)-shaped region [1]\nWhite matter: the outer region surrounding the grey matter [1]",
+   "marking": "Diagram question.",
+   "chapter": "Nervous System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(i)",
+   "marks": 1.0,
+   "answer": "6CO₂ + 12H₂O –(sunlight, chlorophyll)→ C₆H₁₂O₆ + 6O₂ + 6H₂O [1]",
+   "marking": "",
+   "chapter": "Photosynthesis",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 2.0,
+   "answer": "(a) Nicotinamide Adenine Dinucleotide Phosphate [1]\n(b) Adenosine Diphosphate [1]",
+   "marking": "",
+   "chapter": "Photosynthesis",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 2.0,
+   "answer": "(a) A synapse is the junction (point of contact) between the axon ending of one neuron and the dendrite of the next, across which the impulse is passed chemically. [1]\n(b) Acetylcholine [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(iv)",
+   "marks": 2.0,
+   "answer": "(a) Leydig (interstitial) cells secrete the male hormone testosterone. [1]\n(b) Seminiferous tubules produce sperms. [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "7(v)",
+   "marks": 3.0,
+   "answer": "(a) Any one: more air pollution / higher city temperatures (heat islands) / less oxygen / loss of habitat for birds [1]\n(b) They absorb CO₂ and release O₂ in photosynthesis, and their leaves trap dust and pollutants. [1]\n(c) Any one: plant and look after trees / avoid cutting trees / join tree-planting drives and protect parks / report illegal felling [1]",
+   "marking": "",
+   "chapter": "Pollution",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(i)",
+   "marks": 1.0,
+   "answer": "Turgor pressure [1]",
+   "marking": "",
+   "chapter": "Absorption by Roots",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 2.0,
+   "answer": "(a) Cerebrospinal fluid (CSF) [1]\n(b) It protects the spinal cord from shocks (acts as a cushion) and keeps it moist and nourished. [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 2.0,
+   "answer": "Vacuole: the large clear central space in the middle of the cell [1]\nPlasma membrane: the thin layer lying just inside and pressed against the cell wall [1]",
+   "marking": "Diagram question.",
+   "chapter": "Absorption by Roots",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(iv)",
+   "marks": 2.0,
+   "answer": "Decaying fruits [1]\nNewspapers [1]",
+   "marking": "",
+   "chapter": "Pollution",
+   "choice": "Attempt any four questions from Section B"
+  },
+  {
+   "q": "8(v)",
+   "marks": 3.0,
+   "answer": "(a) Membranous labyrinth [1]\n(b) Organ of Corti [1]\n(c) Noise pollution (also air pollution from dust) [1]",
+   "marking": "",
+   "chapter": "Sense Organs: Eye & Ear",
+   "choice": "Attempt any four questions from Section B"
+  }
+ ]
+}

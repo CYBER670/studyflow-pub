@@ -1,0 +1,408 @@
+{
+ "paper_id": "icse-2023-523",
+ "source": "ai",
+ "generated_at": "2026-12-05T08:58:30",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(i)",
+   "marks": 1.0,
+   "answer": "(a) X chromosome [1]",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ii)",
+   "marks": 1.0,
+   "answer": "(d) Flowers [1]",
+   "marking": "",
+   "chapter": "Pollution",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iii)",
+   "marks": 1.0,
+   "answer": "(c) Semilunar valves close [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(iv)",
+   "marks": 1.0,
+   "answer": "(b) Tap water (hypotonic) [1]",
+   "marking": "",
+   "chapter": "Absorption by Roots",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(v)",
+   "marks": 1.0,
+   "answer": "(c) Glucagon [1]",
+   "marking": "",
+   "chapter": "Endocrine System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vi)",
+   "marks": 1.0,
+   "answer": "(d) Sperms [1]",
+   "marking": "",
+   "chapter": "Cell Cycle & Cell Division",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(vii)",
+   "marks": 1.0,
+   "answer": "(a) 120 days [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(viii)",
+   "marks": 1.0,
+   "answer": "(b) Demography [1]",
+   "marking": "",
+   "chapter": "Population",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(ix)",
+   "marks": 1.0,
+   "answer": "(c) Urochrome [1]",
+   "marking": "",
+   "chapter": "Excretory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(x)",
+   "marks": 1.0,
+   "answer": "(a) Accelerates heartbeat [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xi)",
+   "marks": 1.0,
+   "answer": "(b) Grana of chloroplast [1]",
+   "marking": "",
+   "chapter": "Photosynthesis",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xii)",
+   "marks": 1.0,
+   "answer": "(d) Cobalt chloride paper [1]",
+   "marking": "",
+   "chapter": "Transpiration",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiii)",
+   "marks": 1.0,
+   "answer": "(b) Lens and Retina [1]",
+   "marking": "",
+   "chapter": "Sense Organs: Eye & Ear",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xiv)",
+   "marks": 1.0,
+   "answer": "(a) Hepatic artery [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "1(xv)",
+   "marks": 1.0,
+   "answer": "(c) DNA is synthesised [1]",
+   "marking": "",
+   "chapter": "Cell Cycle & Cell Division",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(i)",
+   "marks": 5.0,
+   "answer": "(a) Centrosome (centrioles) [1]\n(b) Haemophilia [1]\n(c) Menopause [1]\n(d) Lenticels [1]\n(e) Ethylene [1]",
+   "marking": "",
+   "chapter": "Cell Cycle & Cell Division",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(ii)",
+   "marks": 5.0,
+   "answer": "(a) Cabbage → Rabbit → Snake → Hawk [1]\n(b) Soil water → Root hair → Cortical cells → Xylem [1]\n(c) Receptor → Spinal cord → Effector → Response [1]\n(d) Conjunctiva → Cornea → Lens → Fovea [1]\n(e) Testis → Epididymis → Sperm duct → Urethra [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iii)",
+   "marks": 5.0,
+   "answer": "(a) Hyposecretion of thyroxine in adults — 2. Myxedema [1]\n(b) Hyposecretion of insulin — 5. Diabetes mellitus [1]\n(c) Hypersecretion of growth hormone in childhood — 4. Gigantism [1]\n(d) Hyposecretion of ADH — 1. Diabetes insipidus [1]\n(e) Hypersecretion of thyroxine — 6. Exophthalmic goitre [1]",
+   "marking": "",
+   "chapter": "Endocrine System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(iv)",
+   "marks": 5.0,
+   "answer": "(a) Odd one: Pesticides; others are biomedical (hospital) wastes [1]\n(b) Odd one: Effluents; others are air pollutants [1]\n(c) Odd one: Uterus; others are parts of the urinary (excretory) system [1]\n(d) Odd one: Telophase; others are phases of the menstrual cycle [1]\n(e) Odd one: Cochlea; others are ear ossicles (middle ear bones) [1]",
+   "marking": "",
+   "chapter": "Pollution",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "2(v)",
+   "marks": 5.0,
+   "answer": "(a) Thyroid gland: in the neck, on either side of the trachea, just below the larynx [1]\n(b) Dura mater: outermost meninx, lining the inner side of the cranium / covering the brain and spinal cord [1]\n(c) Amniotic fluid: inside the amnion (amniotic cavity) surrounding the foetus in the uterus [1]\n(d) Papillary muscles: on the inner walls of the ventricles, attached to the chordae tendineae [1]\n(e) Islets of Langerhans: scattered in the pancreas, among its acini [1]",
+   "marking": "",
+   "chapter": "Endocrine System",
+   "choice": "Section A is compulsory"
+  },
+  {
+   "q": "3(i)",
+   "marks": 1.0,
+   "answer": "6CO₂ + 12H₂O —(sunlight, chlorophyll)→ C₆H₁₂O₆ + 6O₂ + 6H₂O [1]",
+   "marking": "",
+   "chapter": "Photosynthesis",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "3(ii)",
+   "marks": 2.0,
+   "answer": "Transports O₂, CO₂, digested food, hormones and wastes (any one) [1]\nDefence against disease (WBCs, antibodies) / clotting / regulates body temperature (any one) [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "3(iii)",
+   "marks": 2.0,
+   "answer": "Karyokinesis: division of the nucleus [1]\nCytokinesis: division of the cytoplasm (cell plate in plants, furrowing in animals) [1]",
+   "marking": "",
+   "chapter": "Cell Cycle & Cell Division",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "3(iv)",
+   "marks": 2.0,
+   "answer": "Excess fertilizer makes the soil water hypertonic to the root hair cell sap [1]\nWater moves out of root cells by exosmosis, so the plant wilts (plasmolysis) and yield falls [1]",
+   "marking": "",
+   "chapter": "Absorption by Roots",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "3(v)",
+   "marks": 3.0,
+   "answer": "(a) Phototropism (shoot bending towards light) [1]\n(b) Auxin [1]\n(c) phototropism; geotropism [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(i)",
+   "marks": 1.0,
+   "answer": "Deoxyribonucleic acid [1]",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(ii)",
+   "marks": 2.0,
+   "answer": "Movement of molecules/ions across a cell membrane from lower to higher concentration (against the gradient) [1]\nusing energy from ATP (e.g. absorption of mineral ions by root hairs) [1]",
+   "marking": "",
+   "chapter": "Absorption by Roots",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(iii)",
+   "marks": 2.0,
+   "answer": "Adenine pairs with Thymine (A = T) [1]\nGuanine pairs with Cytosine (G ≡ C) [1]",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(iv)",
+   "marks": 2.0,
+   "answer": "The two factors (alleles) of a character in an individual separate (segregate) during gamete formation [1]\nso each gamete receives only one factor of each pair (gametes are pure) [1]",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "4(v)",
+   "marks": 3.0,
+   "answer": "Diagram of human sperm with head, neck, middle piece and tail [1]\nLabels: acrosome, nucleus, centriole(s), mitochondria (in middle piece), tail (any four) [2]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(i)",
+   "marks": 1.0,
+   "answer": "Number of individuals per unit area at a given time [1]",
+   "marking": "",
+   "chapter": "Population",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(ii)",
+   "marks": 2.0,
+   "answer": "Vasectomy (males) [1]\nTubectomy (females) [1]",
+   "marking": "",
+   "chapter": "Population",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(iii)",
+   "marks": 2.0,
+   "answer": "Decline in death rate due to better medical facilities [1]\nIlliteracy / desire for a male child / early marriage (any one) [1]",
+   "marking": "",
+   "chapter": "Population",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(iv)",
+   "marks": 2.0,
+   "answer": "Land / housing [1]\nWater / food / fuel / forests (any one) [1]",
+   "marking": "",
+   "chapter": "Population",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "5(v)",
+   "marks": 3.0,
+   "answer": "(a) Global warming (enhanced greenhouse effect) [1]\n(b) Increase in greenhouse gases such as CO₂ and methane from burning fossil fuels / deforestation [1]\n(c) Reduce burning of fossil fuels, use renewable energy, plant more trees (afforestation) [1]",
+   "marking": "",
+   "chapter": "Pollution",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(i)",
+   "marks": 1.0,
+   "answer": "Loss of water in the form of water vapour from the aerial parts of a plant, mainly through stomata [1]",
+   "marking": "",
+   "chapter": "Transpiration",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(ii)",
+   "marks": 2.0,
+   "answer": "Fewer stomata / sunken stomata / stomata on the lower surface [1]\nThick cuticle / leaves reduced to spines / rolling of leaves (any one) [1]",
+   "marking": "",
+   "chapter": "Transpiration",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(iii)",
+   "marks": 2.0,
+   "answer": "Exchange of food and oxygen from mother to foetus [1]\nRemoval of CO₂ and wastes from foetus / acts as an endocrine gland (progesterone, oestrogen) / passes antibodies (any one) [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(iv)",
+   "marks": 2.0,
+   "answer": "Sperms need a temperature about 2–3 °C lower than body temperature to develop [1]\nThe scrotum keeps the testes cooler than the abdomen [1]",
+   "marking": "",
+   "chapter": "Reproductive System",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "6(v)",
+   "marks": 3.0,
+   "answer": "Diagram of Bowman's capsule (double-walled cup) enclosing the glomerulus [1]\nLabels: Bowman's capsule, glomerulus, afferent arteriole, efferent arteriole, proximal convoluted tubule (any four) [2]",
+   "marking": "",
+   "chapter": "Excretory System",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(i)",
+   "marks": 1.0,
+   "answer": "A quick, automatic and involuntary response to a stimulus, controlled by the spinal cord [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(ii)",
+   "marks": 2.0,
+   "answer": "Cortex is dotted because of the Malpighian capsules (glomeruli) present there [1]\nMedulla is striped because of the straight tubules (loops of Henle, collecting ducts) forming the pyramids [1]",
+   "marking": "",
+   "chapter": "Excretory System",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(iii)",
+   "marks": 2.0,
+   "answer": "Maintains balance (equilibrium) of the body [1]\nCoordinates voluntary muscular movements [1]",
+   "marking": "",
+   "chapter": "Nervous System",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(iv)",
+   "marks": 2.0,
+   "answer": "Semicircular canals: dynamic balance, balance during movement/rotation of the head [1]\nUtriculus: static balance, balance of the body with respect to gravity [1]",
+   "marking": "",
+   "chapter": "Sense Organs: Eye & Ear",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "7(v)",
+   "marks": 3.0,
+   "answer": "(a) Chlorophyll is necessary for photosynthesis [1]\n(b) To destarch the leaves [1]\n(c) Green part turns blue-black (chlorophyll present, starch formed); yellow part stays brown/yellow with iodine (no chlorophyll, no starch) [1]",
+   "marking": "",
+   "chapter": "Photosynthesis",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(i)",
+   "marks": 1.0,
+   "answer": "A sudden heritable change in the genetic material (gene or chromosome) [1]",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(ii)",
+   "marks": 2.0,
+   "answer": "F₁ all Rr (red); F₂ Punnett square of Rr × Rr gives RR, Rr, Rr, rr [1]\nPhenotypic ratio 3 red : 1 white; genotypic ratio 1 RR : 2 Rr : 1 rr [1]",
+   "marking": "",
+   "chapter": "Genetics: Basic Fundamentals",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(iii)",
+   "marks": 2.0,
+   "answer": "On a hot sunny day transpiration is very high and the plant loses a lot of water [1]\nRolling of leaves reduces the surface exposed and keeps stomata inside, so water loss is reduced [1]",
+   "marking": "",
+   "chapter": "Transpiration",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(iv)",
+   "marks": 2.0,
+   "answer": "A membrane that allows only solvent (water) molecules to pass through it, not solute molecules [1]\nPlasma membrane (cell membrane) / tonoplast [1]",
+   "marking": "",
+   "chapter": "Absorption by Roots",
+   "choice": "Section B: attempt any four questions"
+  },
+  {
+   "q": "8(v)",
+   "marks": 3.0,
+   "answer": "(a) The ventricles [1]\n(b) The arrows show blood leaving the ventricles into the aorta and pulmonary artery through the open semilunar valves (ventricular systole) [1]\n(c) Systole: contraction of the heart chambers; Diastole: relaxation of the heart chambers [1]",
+   "marking": "",
+   "chapter": "Circulatory System",
+   "choice": "Section B: attempt any four questions"
+  }
+ ]
+}

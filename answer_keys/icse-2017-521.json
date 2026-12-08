@@ -1,0 +1,312 @@
+{
+ "paper_id": "icse-2017-521",
+ "source": "ai",
+ "generated_at": "2026-12-05T19:07:43",
+ "max_marks": 80,
+ "questions": [
+  {
+   "q": "1(a)",
+   "marks": 2.0,
+   "answer": "Diagram: on the ball, its weight W acts vertically downwards and the tension T in the thread acts vertically upwards (T = W). [1]\nOn the thread, the ball pulls it downwards at its lower end and the support pulls it upwards at the upper end (tension along the thread). [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(b)",
+   "marks": 2.0,
+   "answer": "F ∝ 1/d²; when d is doubled, F becomes 1/(2)² of its value, [1]\ni.e. the gravitational force becomes one-fourth. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(c)",
+   "marks": 2.0,
+   "answer": "A long arm increases the effort arm (perpendicular distance of effort from the axis), [1]\nso a small effort produces a large turning moment and heavy loads (cars) can be lifted easily; M.A. is large. [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(d)",
+   "marks": 2.0,
+   "answer": "P = F × v ⇒ v = P/F = 100 000 / 50 000 [1]\nv = 2 m s⁻¹ [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "1(e)",
+   "marks": 2.0,
+   "answer": "Class II lever. [1]\nThe load lies between the fulcrum and the effort, so the effort arm is always longer than the load arm, giving MA > 1. [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(a)",
+   "marks": 2.0,
+   "answer": "Heat capacity is the amount of heat energy required to raise the temperature of the entire body by 1 °C (1 K). [1]\nSI unit: J K⁻¹ [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(b)",
+   "marks": 2.0,
+   "answer": "A thick base has a large heat capacity, so it absorbs and stores more heat [1]\nand gives it to the food slowly and uniformly, keeping the food warm and preventing it from getting burnt. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(c)",
+   "marks": 2.0,
+   "answer": "Heat lost by solid = heat gained by water: 50 × c × (150 − 20) = 100 × 4.2 × (20 − 11) [1]\n6500 c = 3780 ⇒ c ≈ 0.58 J g⁻¹ °C⁻¹ [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(d)",
+   "marks": 2.0,
+   "answer": "(i) μ = real depth / apparent depth [1]\n(ii) μ = velocity of light in vacuum (air) / velocity of light in the medium [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "2(e)",
+   "marks": 2.0,
+   "answer": "Light must travel from an optically denser medium to an optically rarer medium. [1]\nThe angle of incidence in the denser medium must be greater than the critical angle for the pair of media. [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(a)",
+   "marks": 2.0,
+   "answer": "Diagram: a ray incident on the first face is refracted inside the prism parallel to the base, [1]\nand emerges symmetrically from the second face, so the angle of incidence equals the angle of emergence (i₁ = i₂), with δmin marked. [1]",
+   "marking": "",
+   "chapter": "Light: Prisms & Dispersion",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(b)",
+   "marks": 2.0,
+   "answer": "λ = v/f; for 20 Hz, λ = 330/20 = 16.5 m [1]\nfor 20 000 Hz, λ = 330/20 000 = 0.0165 m (1.65 cm) [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(c)",
+   "marks": 2.0,
+   "answer": "t = 2d/v = (2 × 300 × 10³) / (3 × 10⁸) [1]\nt = 2 × 10⁻³ s (2 ms) [1]",
+   "marking": "Radar detects the reflected wave, so the wave travels to the plane and back.",
+   "chapter": "Sound",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(d)",
+   "marks": 2.0,
+   "answer": "(i) f ∝ 1/l (frequency is inversely proportional to the length) [1]\n(ii) f ∝ √T (frequency is directly proportional to the square root of the tension) [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "3(e)",
+   "marks": 2.0,
+   "answer": "Specific resistance (resistivity) of a material is the resistance of a wire of that material of unit length and unit area of cross-section. [1]\nSI unit: ohm metre (Ω m) [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(a)",
+   "marks": 2.0,
+   "answer": "P = I²R = (0.4)² × 500 = 80 W [1]\nV = IR = 0.4 × 500 = 200 V [1]",
+   "marking": "",
+   "chapter": "Current Electricity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(b)",
+   "marks": 2.0,
+   "answer": "Any two: eddy currents in the iron core; hysteresis loss in the core; [1]\nheating (I²R / copper loss) in the windings; leakage of magnetic flux; humming (vibration) of the core. [1]",
+   "marking": "",
+   "chapter": "Electromagnetism",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(c)",
+   "marks": 2.0,
+   "answer": "Low work function, so electrons are emitted easily. [1]\nHigh melting point, so it can be heated to a high temperature without melting. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(d)",
+   "marks": 2.0,
+   "answer": "Any two: temperature of the metal surface; [1]\nnature of the metal (its work function); surface area of the metal. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "4(e)",
+   "marks": 2.0,
+   "answer": "When the nucleus is unstable: the number of neutrons is much larger than the number of protons (high n/p ratio), [1]\nusually in heavy nuclei with atomic number greater than 82. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section I is compulsory"
+  },
+  {
+   "q": "5(a)",
+   "marks": 3.0,
+   "answer": "(i) Diagram: half metre rule (0–50 cm) on a knife edge at 29 cm, its weight W acting at the 25 cm mark (centre of gravity), and 20 gf hanging at the 50 cm end. [1]\n(ii) Principle of moments about the knife edge: W × (29 − 25) = 20 × (50 − 29) [1]\n4W = 420 ⇒ W = 105 gf [1]",
+   "marking": "",
+   "chapter": "Force",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(b)",
+   "marks": 3.0,
+   "answer": "(i) Fixed pulley: effort = 50 kgf (MA = 1); movable pulley: effort = 25 kgf (MA = 2), so efforts are in the ratio 2 : 1 (ignoring friction and pulley weight). [1]\n(ii) In uniform linear motion the velocity is constant (no acceleration); in uniform circular motion the speed is constant but the direction, and so the velocity, changes continuously (accelerated motion). [1]\n(iii) Nuclear fission (controlled chain reaction in a nuclear reactor). [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "5(c)",
+   "marks": 4.0,
+   "answer": "(i) Distance moved by effort = VR × load distance = 4 × 15 = 60 m [1]\n(ii) Work done by effort = 50 × 10 × 60 = 30 000 J [1]\n(iii) M.A. = L/E = 175/50 = 3.5 [1]\n(iv) Efficiency = MA/VR × 100 = 3.5/4 × 100 = 87.5 % [1]",
+   "marking": "",
+   "chapter": "Work, Energy & Power",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(a)",
+   "marks": 3.0,
+   "answer": "(i) The calorimeter's surfaces are highly polished (bright), which reduces radiation; it is kept in an insulating jacket. [1]\n(ii) Metal B (380 J kg⁻¹ °C⁻¹). [1]\nIt has the lowest specific heat capacity, so the calorimeter takes the least heat from its contents and readings are more accurate. [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(b)",
+   "marks": 3.0,
+   "answer": "Heat lost by water and calorimeter = 150 × 4.2 × 27 + 50 × 0.4 × 27 = 17 010 + 540 = 17 550 J [1]\nHeat gained by ice (at 0 °C) = m × 330 + m × 4.2 × 5 = 351 m [1]\n351 m = 17 550 ⇒ m = 50 g [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "6(c)",
+   "marks": 4.0,
+   "answer": "(i) Infrared radiations (long-wavelength heat radiations re-emitted by the earth). [1]\n(ii) Infrared radiation. [1]\n(iii) Any two: mass of the body; [1]\nspecific heat capacity of its material; fall in its temperature (for radiation: temperature and surface area/nature of the surface). [1]",
+   "marking": "",
+   "chapter": "Calorimetry",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(a)",
+   "marks": 3.0,
+   "answer": "(i) Concave lens. [1]\n(ii) Ray diagram: object at F; a ray parallel to the axis diverges as if from F, and a ray towards the optical centre goes straight; [1]\nproduced backwards they meet between F and the lens, giving a virtual, upright, diminished image on the same side as the object. [1]",
+   "marking": "",
+   "chapter": "Light: Lenses",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(b)",
+   "marks": 3.0,
+   "answer": "(i) The angle of incidence (48°) equals the critical angle, [1]\nso the refracted ray grazes along the water–air surface (angle of refraction = 90°). [1]\n(ii) The angle of incidence in water must be greater than 48° (the critical angle). [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "7(c)",
+   "marks": 4.0,
+   "answer": "(i) Ray A (along the normal) passes into air undeviated; ray B (i < 48°) is refracted into air bending away from the normal. [1]\nRay C (i = 48°) grazes along the surface; ray D (i > 48°) is totally internally reflected back into the water. [1]\n(ii) Ray B: refraction. [1]\nRay D: total internal reflection. [1]",
+   "marking": "",
+   "chapter": "Light: Refraction at Plane Surfaces",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(a)",
+   "marks": 3.0,
+   "answer": "(i) Amplitude [1]\n(ii) Waveform (number and relative intensity of overtones/harmonics) [1]\n(iii) Frequency [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(b)",
+   "marks": 3.0,
+   "answer": "(i) Vibrations whose amplitude decreases with time (due to friction/resistance of the medium) are damped vibrations. [1]\n(ii) A simple pendulum oscillating in air / a tuning fork vibrating in air (any one). [1]\n(iii) Forced vibrations (the table top is forced to vibrate with a large area). [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "8(c)",
+   "marks": 4.0,
+   "answer": "(i) f ∝ 1/l ⇒ l₂ = l₁ f₁/f₂ = 80 × 256/1024 = 20 cm [1]\n(ii) 1. v = fλ = 256 × 1.3 [1]\nv = 332.8 m s⁻¹ [1]\n2. With λ = 2.6 m, f = 332.8/2.6 = 128 Hz, so the second sound has a lower pitch (sounds flatter/grave). [1]",
+   "marking": "",
+   "chapter": "Sound",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(a)",
+   "marks": 3.0,
+   "answer": "(i) Green (or yellow-green): the earth wire. [1]\n(ii) Diagram: two two-way switches S₁ and S₂ joined by two connecting wires, the live wire to the common terminal of S₁ and the bulb between S₂'s common terminal and neutral, [1]\nboth switches on the same connecting wire so the circuit is complete and the bulb is ON. [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(b)",
+   "marks": 3.0,
+   "answer": "(i) Free electrons. [1]\n(ii) The earth wire. [1]\n(iii) The live wire. [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "9(c)",
+   "marks": 4.0,
+   "answer": "(i) The fuse wire will melt (and break the circuit) if a current of more than 5 A flows through it; [1]\nit allows a maximum safe current of 5 A. [1]\n(ii) For the same power P = VI, a higher voltage means a smaller current, [1]\nso the power loss (I²R) as heat in the transmission lines is reduced. [1]",
+   "marking": "",
+   "chapter": "Electrical Power & Household Circuits",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(a)",
+   "marks": 3.0,
+   "answer": "(i) Electrons (cathode rays). [1]\n(ii) About 6 V. [1]\n(iii) The beam is deflected towards the positive plate. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(b)",
+   "marks": 3.0,
+   "answer": "Nature of the metal surface (work function). [1]\nTemperature of the surface. [1]\nSurface area of the metal. [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section II: attempt any four questions"
+  },
+  {
+   "q": "10(c)",
+   "marks": 4.0,
+   "answer": "(i) Free electrons are loosely bound outermost (valence) electrons that move freely within the metal. [1]\n(ii) They are held back by the attractive forces of the positive ions (nuclei) at the surface; they lack the energy (work function) needed to escape. [1]\n(iii) Any two: by heating the metal (thermionic emission); [1]\nby shining light of suitable frequency on it (photoelectric emission); by a strong electric field (field emission). [1]",
+   "marking": "",
+   "chapter": "Radioactivity",
+   "choice": "Section II: attempt any four questions"
+  }
+ ]
+}
